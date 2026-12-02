@@ -136,6 +136,12 @@ collections:
                   - { label: "Thursday", value: 4 }
                   - { label: "Friday", value: 5 }
                   - { label: "Saturday", value: 6 }
+              - label: "Fixed departure dates (only for one-off or special departures)"
+                name: "fixedDates"
+                widget: "list"
+                required: false
+                hint: "Leave empty for tours that run every week. If you add dates, the booking calendar offers ONLY these dates and ignores 'Days it runs'. Use the format YYYY-MM-DD, e.g. 2027-04-09."
+                field: { label: "Date (YYYY-MM-DD)", name: "date", widget: "string", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD, e.g. 2027-04-09"] }
               - { label: "Duration (e.g. 8–9 hours)", name: "duration", widget: "string" }
               - { label: "Price (CAD, per person; leave blank to show 'Price on request')", name: "price", widget: "number", value_type: "int", required: false }
               - { label: "Single Supplement (CAD, multi-day tours only; leave blank if not applicable)", name: "singleSupplement", widget: "number", value_type: "int", required: false }

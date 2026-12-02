@@ -96,7 +96,7 @@ eleventyComputed:
             {% endfor %}
           </ul>
           <div class="info-panel-days">
-            <strong>{% if tour.bookingMethod == "email" %}Selected departures{% else %}Runs every week{% endif %}</strong>
+            <strong>{% if tour.bookingMethod == "email" or tour.fixedDates.length %}Selected departures{% else %}Runs every week{% endif %}</strong>
             <span>{{ tour.scheduleFull }}</span>
           </div>
           {% if tour.bookingMethod == "email" %}

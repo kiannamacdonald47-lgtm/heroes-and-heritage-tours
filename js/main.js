@@ -249,7 +249,7 @@ if (bookingForm) {
   const TOURS = {};
   const RUN_DAYS = {};
   TOUR_LIST.forEach((t) => {
-    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays };
+    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [] };
     RUN_DAYS[t.slug] = t.runDays;
   });
 
@@ -320,6 +320,16 @@ if (bookingForm) {
   const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const formatDisplay = (date) => `${DAY_NAMES[date.getDay()]}, ${MONTH_NAMES[date.getMonth()]} ${date.getDate()}, ${date.getFullYear()}`;
 
+  // A tour with exactly one upcoming fixed departure (e.g. a one-off
+  // anniversary day) has nothing to pick, so the date is preselected.
+  const singleFixedDate = (tour) => {
+    if (!tour || !tour.fixedDates) return null;
+    const todayStart = new Date();
+    todayStart.setHours(0, 0, 0, 0);
+    const upcoming = tour.fixedDates.filter((iso) => new Date(`${iso}T00:00:00`) >= todayStart);
+    return upcoming.length === 1 ? upcoming[0] : null;
+  };
+
   const getSelectedTour = () => {
     const checked = Array.from(tourRadios).find((r) => r.checked);
     return checked ? checked.value : null;
@@ -366,7 +376,12 @@ if (bookingForm) {
     if (dateHint) {
       const effectiveRunDays = (isParis && tour.parisRunDays && tour.parisRunDays.length) ? tour.parisRunDays : RUN_DAYS[tourKey];
       const days = effectiveRunDays.map((d) => DAY_NAMES[d]).join(", ");
-      dateHint.textContent = `${tour.name} departs ${isParis ? "Paris" : tour.departureCity} every ${days}. Other days available on request; we'll confirm your exact date by email.`;
+      const onlyDate = singleFixedDate(tour);
+      dateHint.textContent = onlyDate
+        ? `${tour.name} departs ${tour.departureCity} on ${formatDisplay(new Date(`${onlyDate}T00:00:00`))} only. This date is selected for you.`
+        : (tour.fixedDates && tour.fixedDates.length)
+        ? `${tour.name} runs on fixed departure dates from ${tour.departureCity}. Choose one on the calendar below.`
+        : `${tour.name} departs ${isParis ? "Paris" : tour.departureCity} every ${days}. Other days available on request; we'll confirm your exact date by email.`;
     }
   };
 
@@ -424,9 +439,39 @@ if (bookingForm) {
         .then((res) => (res.ok ? res.json() : null))
         .then((json) => {
           if (json) availabilityCache[tourKey] = json;
+          if (tourKey === getSelectedTour()) showNextDeparture();
           renderCalendar();
+          updateSummary();
         })
         .catch(() => {});
+    };
+
+    // Fixed-date tours (e.g. a one-off anniversary departure): open the
+    // calendar on the month of the next departure instead of today's.
+    // A tour with a single departure skips the calendar entirely and has
+    // its date selected, unless an admin has closed that date.
+    const calendarBox = calGrid.closest(".booking-calendar");
+    const showNextDeparture = () => {
+      const tourKey = getSelectedTour();
+      const tour = TOURS[tourKey];
+      const next = tour && tour.fixedDates && tour.fixedDates.filter((iso) => new Date(`${iso}T00:00:00`) >= today).sort()[0];
+      if (next) {
+        viewYear = Number(next.slice(0, 4));
+        viewMonth = Number(next.slice(5, 7)) - 1;
+      }
+      const only = singleFixedDate(tour);
+      const closedDates = (availabilityCache[tourKey] && availabilityCache[tourKey].closed) || [];
+      const preselect = only && !closedDates.includes(only);
+      if (calendarBox) calendarBox.style.display = preselect ? "none" : "";
+      if (preselect) {
+        selectedISO = only;
+        dateInput.value = formatDisplay(new Date(`${only}T00:00:00`));
+        dateInput.dataset.iso = only;
+      } else if (only && selectedISO === only) {
+        selectedISO = null;
+        dateInput.value = "";
+        delete dateInput.dataset.iso;
+      }
     };
 
     const renderCalendar = () => {
@@ -454,7 +499,10 @@ if (bookingForm) {
         const iso = `${viewYear}-${String(viewMonth + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
         const isPast = date < today;
         const isClosedDate = closedDates.includes(iso);
-        const available = runDays.includes(date.getDay()) && !isPast && !isClosedDate;
+        const onSchedule = (tour && tour.fixedDates && tour.fixedDates.length)
+          ? tour.fixedDates.includes(iso)
+          : runDays.includes(date.getDay());
+        const available = onSchedule && !isPast && !isClosedDate;
 
         const btn = document.createElement("button");
         btn.type = "button";
@@ -500,6 +548,7 @@ if (bookingForm) {
       dateInput.value = "";
       delete dateInput.dataset.iso;
       fetchAvailability(getSelectedTour());
+      showNextDeparture();
       renderCalendar();
       updateSummary();
     }));
@@ -516,6 +565,7 @@ if (bookingForm) {
     }));
 
     fetchAvailability(getSelectedTour());
+    showNextDeparture();
     renderCalendar();
   } else if (dateInput && dateInput.type === "date") {
     // Appointment-booking page: the date has already been agreed by

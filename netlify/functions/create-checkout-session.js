@@ -59,8 +59,12 @@ exports.handler = async (event) => {
   // already prevents picking an unavailable date, but this is the only
   // place that can't be bypassed by a direct API call (e.g. Flanders
   // Fields from Paris only runs Tuesdays).
+  if (Array.isArray(tour.fixedDates) && tour.fixedDates.length && !tour.fixedDates.includes(data.preferredDateISO)) {
+    return { statusCode: 400, body: "This tour only runs on its scheduled departure date." };
+  }
   const effectiveRunDays = (isParis && tour.parisRunDays && tour.parisRunDays.length) ? tour.parisRunDays : tour.runDays;
-  if (effectiveRunDays && effectiveRunDays.length && !effectiveRunDays.includes(parsedDate.getDay())) {
+  const isFixedDate = Array.isArray(tour.fixedDates) && tour.fixedDates.length > 0;
+  if (!isFixedDate && effectiveRunDays && effectiveRunDays.length && !effectiveRunDays.includes(parsedDate.getDay())) {
     return { statusCode: 400, body: "This tour doesn't run on the selected date for this departure city." };
   }
 

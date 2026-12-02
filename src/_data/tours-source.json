@@ -1404,6 +1404,7 @@
       "name": "Vimy 110 Anniversary Day Tour",
       "slug": "vimy-110-day-tour",
       "appointmentOnly": false,
+      "fixedDates": ["2027-04-09"],
       "intro": [
         "On April 9, 2027, join fellow Canadians at Vimy Ridge to mark the 110th anniversary of the battle. Departing from Arras, this special coach tour brings together historical storytelling and a shared day of remembrance at one of Canada’s most significant overseas memorials.",
         "Your guide, Joe MacDonald, is a Canadian military history researcher and Vimy battle guide. Through soldiers’ stories, letters and battlefield accounts, Joe will explore the preparations, fighting and human experiences behind the Canadian Corps’ victory in April 1917.",
@@ -1423,7 +1424,7 @@
         "Packed lunch and bottled water, subject to event security rules"
       ],
       "cardAlt": "Canadian National Vimy Memorial at Vimy Ridge, France",
-      "bookingMethod": "email",
+      "bookingMethod": "calendar",
       "parisAvailable": false,
       "departureCity": "Arras"
     }
