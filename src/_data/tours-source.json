@@ -1344,7 +1344,7 @@
       "departureCity": "Dieppe"
     },
     {
-      "footnote": "This tour operates on April 9, 2027 only. Advance registration is required for the official ceremony. The visitor centre, tunnels and trenches will be closed that day. Timings, access, lunch arrangements and transport procedures are subject to the official event programme. Guests should stay locally in Arras the night before and allow flexibility for their return. Please discuss mobility and dietary requirements before booking.",
+      "footnote": "This tour operates on April 9, 2027 only. The visitor centre, tunnels and trenches will be closed that day. Timings, access, lunch arrangements and transport procedures are subject to the official event programme. Guests should stay locally in Arras the night before and allow flexibility for their return. Please discuss mobility and dietary requirements before booking.",
       "heroImage": "/photos/image-chatgpt-25-sept.-2026-16_22_03.png",
       "cardDesc": "Mark Vimy’s 110th anniversary with Canadian guide Joe MacDonald. Depart Arras by coach for a day of remembrance, with historical commentary, packed lunch and return transport included.",
       "singleSupplement": "",
@@ -1404,18 +1404,19 @@
       "name": "Vimy 110 Anniversary Day Tour",
       "slug": "vimy-110-day-tour",
       "appointmentOnly": false,
-      "fixedDates": ["2027-04-09"],
       "intro": [
         "On April 9, 2027, join fellow Canadians at Vimy Ridge to mark the 110th anniversary of the battle. Departing from Arras, this special coach tour brings together historical storytelling and a shared day of remembrance at one of Canada’s most significant overseas memorials.",
-        "Your guide, Joe MacDonald, is a Canadian military history researcher and Vimy battle guide. Through soldiers’ stories, letters and battlefield accounts, Joe will explore the preparations, fighting and human experiences behind the Canadian Corps’ victory in April 1917.",
-        "Return coach transport, a packed lunch and historical commentary are included for $249 CAD per person. The day will centre on the official anniversary commemoration at the Vimy Ridge National Memorial."
+        "Your guide, Joe MacDonald, is a Canadian military history researcher and Vimy battle guide. Through soldiers’ stories, letters and battlefield accounts, Joe will explore the preparations, fighting and human experiences behind the Canadian Corps’ victory in April 1917."
       ],
       "combo": false,
       "tagline": "A day of Canadian remembrance at Vimy Ridge — April 9, 2027",
       "heroAlt": "Twin pylons of the Canadian National Vimy Memorial in northern France",
+      "fixedDates": [
+        "2027-04-09"
+      ],
       "normandyRegion": false,
       "duration": "7 hours",
-      "enquiryNote": "Enquire about our April 9, 2027 departure. Please include your party size and any dietary or mobility requirements. Departure times and ceremony arrangements will be confirmed closer to the event.",
+      "enquiryNote": "",
       "schedule": "April 9, 2027 only",
       "inclusions": [
         "Return coach transport from a central meeting point in Arras",
