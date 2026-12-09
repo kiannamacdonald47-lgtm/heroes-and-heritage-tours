@@ -1344,9 +1344,9 @@
       "departureCity": "Dieppe"
     },
     {
-      "footnote": "April 9, 2027 only. Maximum 8 guests. Book by March 1, 2027. Once we receive your deposit, we send you the official form to complete for your ceremony reservation. Bring your e-ticket and photo ID (passport): no one can enter without them. Mostly standing, outdoors; dress for the weather. Tell us about any mobility needs when booking. The Vimy visitor centre, tunnels and trenches are closed that day.",
+      "footnote": "This tour runs on April 9, 2027 only, for a maximum of 8 guests. Book by March 1, 2027. Once we receive your deposit, we send you the official form to complete for your ceremony reservation. On the day, bring your e-ticket and photo ID (passport): no one can enter without them. The ceremony is outdoors and mostly standing, so dress for April weather and tell us about any mobility needs when booking. The Vimy visitor centre, tunnels and trenches are closed that day.",
       "heroImage": "/photos/image-chatgpt-25-sept.-2026-16_22_03.png",
-      "cardDesc": "Explore the Vimy rear areas and Notre-Dame de Lorette, then attend the 3:00 PM Vimy 110 ceremony. We arrange your ceremony reservation and transport. Max 8 guests. Book by March 1, 2027.",
+      "cardDesc": "Spend the morning in the Vimy rear areas, where the Canadian Corps planned and trained for the battle, and at Notre-Dame de Lorette. After a picnic lunch in Arras, attend Canada’s official 3:00 PM Vimy 110 ceremony. We arrange your ceremony reservation and transport. Small group of 8 guests maximum. Book by March 1, 2027.",
       "singleSupplement": "",
       "runDays": [
         5
@@ -1378,35 +1378,35 @@
         {
           "isPrefaceNote": false,
           "heading": "9:00 AM: Vimy Rear Areas",
-          "note": "Visit the command posts and training areas behind Vimy Ridge, including General Sir Arthur Currie’s headquarters and graffiti left by Canadian soldiers."
+          "note": "Meet Joe in Arras and set out for the rear areas behind Vimy Ridge, where the four Canadian divisions spent the winter of 1916–17 preparing for the attack, rehearsing it again and again on full-scale practice courses. Visit General Sir Arthur Currie’s headquarters for the battle, and see graffiti left by Canadian soldiers: a remarkably personal trace of the men who waited here to go into the line."
         },
         {
           "isPrefaceNote": false,
           "heading": "Late Morning: Notre-Dame de Lorette",
-          "note": "The French captured these heights in 1915 but failed to take Vimy Ridge. Today it is home to the largest French military cemetery."
+          "note": "Climb to the heights of Notre-Dame de Lorette, scene of some of the bloodiest fighting of 1915. The French Army captured this spur after months of struggle but failed to take Vimy Ridge, at the cost of tens of thousands of men. Today it is home to the largest French military cemetery, and the view across to the ridge shows exactly why it mattered so much."
         },
         {
           "isPrefaceNote": false,
           "heading": "Midday: Picnic Lunch in Arras",
-          "note": "Lunch in Arras, then drop-off at the official shuttle buses to the memorial."
+          "note": "Return to Arras for a relaxed picnic lunch and a chance to rest before the afternoon. No private vehicles can drive to the memorial on April 9, so after lunch the coach drops you at the official shuttle boarding point. Joe stays with the group through security screening and onto the shuttle buses, so there is nothing to figure out on your own."
         },
         {
           "isPrefaceNote": false,
           "heading": "3:00 PM: Vimy 110 Ceremony",
-          "note": "Canada’s official commemoration at the Canadian National Vimy Memorial."
+          "note": "Join Canadians from across the country and around the world at the Canadian National Vimy Memorial for Canada’s official Vimy 110 Signature Ceremony. The commemoration includes the Act of Remembrance, the Commitment to Remember, Indigenous cultural elements and a wreath laying. Afterwards there is time for photographs and quiet reflection beneath the twin pylons, as the official programme allows."
         },
         {
           "isPrefaceNote": false,
           "heading": "6:00 PM: Return to Arras",
-          "note": "Shuttle back to the coach and return to Arras."
+          "note": "Take the shuttle back to the coach for the short drive to Arras, arriving around 6:00 PM. On the way, Joe reflects on what the victory meant for Canada, and what it cost: more than 10,600 Canadians killed or wounded in four days of fighting. A fitting close to a day spent walking in their footsteps."
         }
       ],
       "name": "Vimy 110 Anniversary Day Tour",
       "slug": "vimy-110-day-tour",
       "appointmentOnly": false,
       "intro": [
-        "Mark the 110th anniversary of Vimy Ridge with a small group of up to 8 guests. Spend the morning where the Canadians planned and trained for the battle, then attend Canada’s official ceremony at 3:00 PM. You book, we handle the rest. Book by March 1, 2027.",
-        "Your guide, Joe MacDonald, is a bilingual, native English-speaking Canadian military historian and former Vimy guide."
+        "Mark the 110th anniversary of the Battle of Vimy Ridge on the day itself, with a small group of no more than 8 guests. Spend the morning in the villages and command posts behind the ridge, where the Canadian Corps planned and rehearsed its attack, then join Canada’s official ceremony at the memorial at 3:00 PM. You book, we handle the rest. Book by March 1, 2027.",
+        "Your guide, Joe MacDonald, is a bilingual, native English-speaking Canadian military historian and former Vimy guide. Through soldiers’ letters, diaries and battlefield accounts, Joe brings the men of the Canadian Corps to life: who they were, how they prepared, and what they faced on April 9, 1917. Expect personal stories as much as strategy, told on the ground where they happened."
       ],
       "combo": false,
       "tagline": "A day of Canadian remembrance at Vimy Ridge — April 9, 2027",
