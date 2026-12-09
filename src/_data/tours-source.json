@@ -1344,9 +1344,9 @@
       "departureCity": "Dieppe"
     },
     {
-      "footnote": "This tour operates on April 9, 2027 only. The booking deadline is March 1, 2027. You book, and we handle the rest: Joe registers our whole group for the ceremony (we’ll just ask for each guest’s details when you book), and we’ll send you your meeting point and time once the official transport instructions are issued. On the day, all you need is your e-ticket and photo ID (passport or national photo ID card), as no one can enter without them. The Signature Ceremony begins at 3:00 PM local time; other times are estimates. There is no public seating apart from limited seats for people with mobility limitations, so please tell us about any mobility needs when booking. The Visitor Education Centre, tunnels and trenches are closed that day, and only service and guide dogs are permitted. Dress for cold, wet April weather, stay in Arras the night before, and allow flexibility for your return that evening.",
+      "footnote": "This tour operates on April 9, 2027 only. The booking deadline is March 1, 2027. You book, and we handle the rest: once we receive your deposit, Joe will send you the official information form that each guest needs to fill out for the ceremony registration, and we’ll send you your meeting point and time once the official transport instructions are issued. On the day, all you need is your e-ticket and photo ID (passport or national photo ID card), as no one can enter without them. The Signature Ceremony begins at 3:00 PM local time; other times are estimates. There is no public seating apart from limited seats for people with mobility limitations, so please tell us about any mobility needs when booking. The Visitor Education Centre, tunnels and trenches are closed that day, and only service and guide dogs are permitted. Dress for cold, wet April weather, stay in Arras the night before, and allow flexibility for your return that evening.",
       "heroImage": "/photos/image-chatgpt-25-sept.-2026-16_22_03.png",
-      "cardDesc": "Be at Vimy Ridge for the 110th anniversary without the hassle. You book, and Joe MacDonald handles the rest: your ceremony registration, return coach from Arras, the official shuttle, a sandwich snack lunch and commentary all day from a bilingual, native English-speaking guide. Book by March 1, 2027.",
+      "cardDesc": "Be at Vimy Ridge for the 110th anniversary without the hassle. You book, and Joe MacDonald handles the rest: guidance on your ceremony registration, return coach from Arras, the official shuttle, a sandwich snack lunch and commentary all day from a bilingual, native English-speaking guide. Book by March 1, 2027.",
       "singleSupplement": "",
       "runDays": [
         5
@@ -1405,7 +1405,7 @@
       "slug": "vimy-110-day-tour",
       "appointmentOnly": false,
       "intro": [
-        "On April 9, 2027, Canadians will gather at Vimy Ridge for the 110th anniversary of the battle, with Canada’s official Signature Ceremony beginning at 3:00 PM. Getting there takes planning: mandatory registration, security screening and official shuttles. With this tour, you simply book and we take care of the rest. Joe registers our whole group for the ceremony, plans the day around the official arrangements, and gets you from Arras to the memorial and back. Book by March 1, 2027, and all you need to do on the day is bring your passport and dress for the weather.",
+        "On April 9, 2027, Canadians will gather at Vimy Ridge for the 110th anniversary of the battle, with Canada’s official Signature Ceremony beginning at 3:00 PM. Getting there takes planning: mandatory registration, security screening and official shuttles. With this tour, you simply book and we take care of the rest. Once we receive your deposit, Joe sends you the official information form to fill out for your ceremony registration, then plans the day around the official arrangements, and gets you from Arras to the memorial and back. Book by March 1, 2027, and all you need to do on the day is bring your passport and dress for the weather.",
         "Your guide, Joe MacDonald, is a bilingual, native English-speaking Canadian military history researcher and former Vimy guide. Through soldiers’ stories, letters and battlefield accounts, Joe will explore the preparations, fighting and human experiences behind the Canadian Corps’ victory in April 1917."
       ],
       "combo": false,
@@ -1420,7 +1420,7 @@
       "schedule": "April 9, 2027 only",
       "inclusions": [
         "Return coach between central Arras and the official Vimy 110 shuttle area",
-        "Ceremony registration handled by Joe: our whole group is registered together",
+        "Ceremony registration made simple: once we receive your deposit, Joe sends you the official registration form to complete",
         "Guiding and commentary all day from Joe MacDonald, a bilingual, native English-speaking former Vimy guide",
         "Sandwich snack lunch and bottled water"
       ],
