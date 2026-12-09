@@ -1344,15 +1344,15 @@
       "departureCity": "Dieppe"
     },
     {
-      "footnote": "This tour operates on April 9, 2027 only. The booking deadline is March 1, 2027. You book, and we handle the rest: once we receive your deposit, Joe will send you the official information form that each guest needs to fill out for the ceremony registration, and we’ll send you your meeting point and time once the official transport instructions are issued. On the day, all you need is your e-ticket and photo ID (passport or national photo ID card), as no one can enter without them. The Signature Ceremony begins at 3:00 PM local time; other times are estimates. There is no public seating apart from limited seats for people with mobility limitations, so please tell us about any mobility needs when booking. The Visitor Education Centre, tunnels and trenches are closed that day, and only service and guide dogs are permitted. Dress for cold, wet April weather, stay in Arras the night before, and allow flexibility for your return that evening.",
+      "footnote": "April 9, 2027 only. Maximum 8 guests. Book by March 1, 2027. Once we receive your deposit, we send you the official form to complete for your ceremony reservation. Bring your e-ticket and photo ID (passport): no one can enter without them. Mostly standing, outdoors; dress for the weather. Tell us about any mobility needs when booking. The Vimy visitor centre, tunnels and trenches are closed that day.",
       "heroImage": "/photos/image-chatgpt-25-sept.-2026-16_22_03.png",
-      "cardDesc": "Be at Vimy Ridge for the 110th anniversary without the hassle. You book, and Joe MacDonald handles the rest: guidance on your ceremony registration, return coach from Arras, the official shuttle, a sandwich snack lunch and commentary all day from a bilingual, native English-speaking guide. Book by March 1, 2027.",
+      "cardDesc": "Explore the Vimy rear areas and Notre-Dame de Lorette, then attend the 3:00 PM Vimy 110 ceremony. We arrange your ceremony reservation and transport. Max 8 guests. Book by March 1, 2027.",
       "singleSupplement": "",
       "runDays": [
         5
       ],
       "badge": "Special Event Day Tour",
-      "scheduleFull": "This special commemorative tour departs from Arras on Friday, April 9, 2027, for the 3:00 PM Vimy 110 Signature Ceremony at the Canadian National Vimy Memorial.",
+      "scheduleFull": "Friday, April 9, 2027, 9:00 AM to 6:00 PM, from Arras.",
       "shortName": "Vimy 110 Anniversary",
       "price": 249,
       "galleryImages": [
@@ -1377,36 +1377,36 @@
       "itinerary": [
         {
           "isPrefaceNote": false,
-          "heading": "1. Late Morning: Depart Arras",
-          "note": "Meet Joe at a central meeting point in Arras and board the coach. Your introduction begins on the journey: Arras as the Canadian Corps’ base, the tunnels and preparations of the winter of 1916–17, and what the men faced at dawn on April 9, 1917. The meeting point and departure time will be confirmed before travel, once the official transport instructions are issued."
+          "heading": "9:00 AM: Vimy Rear Areas",
+          "note": "Visit the command posts and training areas behind Vimy Ridge, including General Sir Arthur Currie’s headquarters and graffiti left by Canadian soldiers."
         },
         {
           "isPrefaceNote": false,
-          "heading": "2. Sandwich Snack Lunch and Official Shuttle",
-          "note": "Enjoy a sandwich snack lunch with bottled water, then Joe guides the group through security screening and onto the official event shuttle, the only way into the memorial on April 9. No need to work out the logistics: just follow your guide."
+          "heading": "Late Morning: Notre-Dame de Lorette",
+          "note": "The French captured these heights in 1915 but failed to take Vimy Ridge. Today it is home to the largest French military cemetery."
         },
         {
           "isPrefaceNote": false,
-          "heading": "3. Early Afternoon: Arrival at the Memorial",
-          "note": "Settle into the public area at the Canadian National Vimy Memorial. While we wait for the ceremony, Joe shares the stories behind the monument and the Canadians it honours."
+          "heading": "Midday: Picnic Lunch in Arras",
+          "note": "Lunch in Arras, then drop-off at the official shuttle buses to the memorial."
         },
         {
           "isPrefaceNote": false,
-          "heading": "4. 3:00 PM: Vimy 110 Signature Ceremony",
-          "note": "Take part in Canada’s official commemoration marking 110 years since the Battle of Vimy Ridge, including the Act of Remembrance, the Commitment to Remember, Indigenous cultural elements and a wreath laying. Time for photographs and personal reflection will follow, as the official programme allows."
+          "heading": "3:00 PM: Vimy 110 Ceremony",
+          "note": "Canada’s official commemoration at the Canadian National Vimy Memorial."
         },
         {
           "isPrefaceNote": false,
-          "heading": "5. Evening: Return to Arras",
-          "note": "Take the official shuttle back to our coach for the return journey to Arras, arriving in the early evening. Exact timing will depend on shuttle queues and traffic."
+          "heading": "6:00 PM: Return to Arras",
+          "note": "Shuttle back to the coach and return to Arras."
         }
       ],
       "name": "Vimy 110 Anniversary Day Tour",
       "slug": "vimy-110-day-tour",
       "appointmentOnly": false,
       "intro": [
-        "On April 9, 2027, Canadians will gather at Vimy Ridge for the 110th anniversary of the battle, with Canada’s official Signature Ceremony beginning at 3:00 PM. Getting there takes planning: mandatory registration, security screening and official shuttles. With this tour, you simply book and we take care of the rest. Once we receive your deposit, Joe sends you the official information form to fill out for your ceremony registration, then plans the day around the official arrangements, and gets you from Arras to the memorial and back. Book by March 1, 2027, and all you need to do on the day is bring your passport and dress for the weather.",
-        "Your guide, Joe MacDonald, is a bilingual, native English-speaking Canadian military history researcher and former Vimy guide. Through soldiers’ stories, letters and battlefield accounts, Joe will explore the preparations, fighting and human experiences behind the Canadian Corps’ victory in April 1917."
+        "Mark the 110th anniversary of Vimy Ridge with a small group of up to 8 guests. Spend the morning where the Canadians planned and trained for the battle, then attend Canada’s official ceremony at 3:00 PM. You book, we handle the rest. Book by March 1, 2027.",
+        "Your guide, Joe MacDonald, is a bilingual, native English-speaking Canadian military historian and former Vimy guide."
       ],
       "combo": false,
       "tagline": "A day of Canadian remembrance at Vimy Ridge — April 9, 2027",
@@ -1415,14 +1415,14 @@
         "2027-04-09"
       ],
       "normandyRegion": false,
-      "duration": "9–10 hours",
+      "duration": "9 AM – 6 PM",
       "enquiryNote": "",
       "schedule": "April 9, 2027 only",
       "inclusions": [
-        "Return coach between central Arras and the official Vimy 110 shuttle area",
-        "Ceremony registration made simple: once we receive your deposit, Joe sends you the official registration form to complete",
-        "Guiding and commentary all day from Joe MacDonald, a bilingual, native English-speaking former Vimy guide",
-        "Sandwich snack lunch and bottled water"
+        "Coach from Arras, with drop-off at the ceremony shuttle buses",
+        "Ceremony reservation arranged for you",
+        "Bilingual, native English-speaking guide Joe MacDonald",
+        "Picnic lunch in Arras"
       ],
       "cardAlt": "Canadian National Vimy Memorial at Vimy Ridge, France",
       "bookingMethod": "calendar",
