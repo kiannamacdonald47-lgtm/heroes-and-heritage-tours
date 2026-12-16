@@ -1,5 +1,6 @@
 const { Resend } = require("resend");
 const { balanceStore, listBalanceRecords, markReminderSent } = require("./lib/bookings");
+const { sendEmail } = require("./lib/emails");
 
 // Balance is due 21 days before the tour. Reminder 1 fires a week
 // before that deadline (28 days out); reminder 2 (a follow-up, only if
@@ -56,7 +57,7 @@ async function sendReminder(resend, record, which) {
     ? `Just a friendly reminder that the remaining balance for your upcoming tour is due on ${due}.`
     : `This is a follow-up: your balance is due on ${due}, and we haven't received it yet. Please arrange payment as soon as you can so your booking stays confirmed.`;
 
-  await resend.emails.send({
+  await sendEmail(resend, {
     from: FROM_ADDRESS,
     to: record.email,
     cc: BUSINESS_EMAIL,

@@ -1,4 +1,6 @@
 const Stripe = require("stripe");
+const { Resend } = require("resend");
+const { bookingConfirmationEmail, sendEmail } = require("./lib/emails");
 const { bookingsStore, addBooking, balanceStore, createBalanceRecord, markBalancePaid, tourReminderStore, createTourReminderRecord } = require("./lib/bookings");
 
 const encodeForm = (data) =>
@@ -53,6 +55,20 @@ async function notifyBalancePaid(siteUrl, record) {
   });
 }
 
+// Never throws: a failed email must not stop the booking being recorded.
+async function emailConfirmation(sessionId, metadata) {
+  if (!process.env.RESEND_API_KEY || !metadata.email) {
+    console.error(`No confirmation email sent for session ${sessionId}: missing API key or customer email.`);
+    return;
+  }
+  try {
+    const resend = new Resend(process.env.RESEND_API_KEY);
+    await sendEmail(resend, bookingConfirmationEmail(metadata), { idempotencyKey: `booking-confirmation/${sessionId}` });
+  } catch (err) {
+    console.error(`Confirmation email failed for session ${sessionId}:`, err);
+  }
+}
+
 exports.handler = async (event) => {
   if (event.httpMethod !== "POST") {
     return { statusCode: 405, body: "Method Not Allowed" };
@@ -102,6 +118,8 @@ exports.handler = async (event) => {
     console.error("checkout.session.completed missing required metadata:", metadata);
     return { statusCode: 200, body: "Ignored (missing booking metadata)." };
   }
+
+  await emailConfirmation(session.id, metadata);
 
   try {
     const store = bookingsStore();

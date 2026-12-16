@@ -1,34 +1,17 @@
 const { Resend } = require("resend");
 const { tourReminderStore, listTourReminderRecords, markTourReminderSent } = require("./lib/bookings");
+const { BUSINESS_EMAIL, FROM_ADDRESS, meetingInstructions, sendEmail } = require("./lib/emails");
 
 // Reminders fire 5 days out, then a final reminder 1 day out. Uses <=
 // window comparisons (not exact matches) so a missed daily run never
 // silently skips a guest — same pattern as send-balance-reminders.js.
 const REMINDER_5DAY_WINDOW_DAYS = 5;
 const REMINDER_1DAY_WINDOW_DAYS = 1;
-const BUSINESS_EMAIL = "Bookings@heroesandheritagetours.ca";
-const FROM_ADDRESS = "Heroes and Heritage Tours <bookings@heroesandheritagetours.ca>";
-
-// These are the only tours with an Arras/Paris departure choice — every
-// other tour gets the generic fallback instructions below.
-const WESTERN_FRONT_DAY_TOUR_SLUGS = ["vimy-to-victory", "in-flanders-fields", "somme-front"];
-
 function daysUntil(dateISO) {
   const target = new Date(`${dateISO}T00:00:00`);
   const today = new Date();
   today.setHours(0, 0, 0, 0);
   return Math.round((target - today) / 86400000);
-}
-
-function meetingInstructions(record) {
-  const isWesternFrontDayTour = WESTERN_FRONT_DAY_TOUR_SLUGS.includes(record.tourSlug);
-  if (isWesternFrontDayTour && record.departureCity === "Paris") {
-    return "Please arrive at Paris Gare du Nord for the morning TGV train to Arras. Once you arrive at Arras, proceed to the main entrance of the train station, where your battlefield guide will meet you.";
-  }
-  if (isWesternFrontDayTour) {
-    return "Pick up is in front of the Arras train station at 9:00 A.M.";
-  }
-  return "Please see your booking confirmation email for meeting details, or get in touch if you have any questions.";
 }
 
 function emailHtml({ heading, intro, record }) {
@@ -53,7 +36,7 @@ async function sendReminder(resend, record, which) {
     ? `Just a friendly reminder that your tour is coming up on ${record.preferredDate}.`
     : `Your tour is tomorrow, ${record.preferredDate}. We're looking forward to seeing you.`;
 
-  await resend.emails.send({
+  await sendEmail(resend, {
     from: FROM_ADDRESS,
     to: record.email,
     cc: BUSINESS_EMAIL,
