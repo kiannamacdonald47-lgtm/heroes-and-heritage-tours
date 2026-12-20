@@ -157,6 +157,8 @@ collections:
                   - { label: "Online calendar booking", value: "calendar" }
                   - { label: "Enquire by email", value: "email" }
               - { label: "Enquiry Note (shown instead of the calendar when Booking Method is Email)", name: "enquiryNote", widget: "text", required: false }
+              - { label: "Meeting point (shown in booking confirmation and reminder emails)", name: "meetingPoint", widget: "text", required: false, hint: "e.g. Pick up is in front of the Arras train station at 9:00 A.M. If left blank, the email says we will confirm the meeting point later. Tours that can depart from Paris always show the Paris train instructions to Paris guests." }
+              - { label: "Extra note for guests in those emails (optional)", name: "emailNote", widget: "text", required: false, hint: "e.g. Lunch is not included on this tour, so please eat before the tour." }
               - { label: "Available on the private appointment-booking page", name: "appointmentOnly", widget: "boolean", default: false, required: false, hint: "Turn this on to let this tour be booked online through the unlisted /normandy-by-appointment.html link, without it showing up on the public booking page." }
               - { label: "Hero Image", name: "heroImage", widget: "image" }
               - { label: "Hero Image Alt Text", name: "heroAlt", widget: "string" }

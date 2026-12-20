@@ -95,7 +95,8 @@
       ],
       "cardAlt": "Canadian National Vimy Memorial on a Vimy Ridge battlefield tour",
       "parisAvailable": true,
-      "departureCity": "Arras"
+      "departureCity": "Arras",
+      "meetingPoint": "Pick up is in front of the Arras train station at 9:00 A.M."
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate traffic, museum opening times, commemorative events, site accessibility or the interests of guests travelling on the day. Dinner is not included in the tour price. Private and customised battlefield tours are available on request.",
@@ -194,7 +195,9 @@
       ],
       "cardAlt": "Tyne Cot Cemetery overlooking the Passchendaele battlefield in Belgium.",
       "parisAvailable": false,
-      "departureCity": "Arras"
+      "departureCity": "Arras",
+      "meetingPoint": "Pick up is in front of the Arras train station at 12:00 P.M.",
+      "emailNote": "Lunch is not included on this tour, so please eat before the tour."
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate museum opening times, traffic, commemorative events, site accessibility or the interests of guests travelling on the day. Lunch is not included in the tour price. Private and customised battlefield tours are available on request.",
@@ -290,7 +293,8 @@
       ],
       "cardAlt": "The Beaumont-Hamel Newfoundland Memorial caribou statue",
       "parisAvailable": true,
-      "departureCity": "Arras"
+      "departureCity": "Arras",
+      "meetingPoint": "Pick up is in front of the Arras train station at 9:00 A.M."
     },
     {
       "footnote": "Accommodation and meals are not included. Tour itineraries may be adjusted to accommodate museum opening times, traffic, commemorative events, site accessibility or the interests of guests travelling on the day. Private and customised battlefield tours are available on request.",
@@ -391,7 +395,8 @@
         "Pick-up and drop-off at Arras Train Station"
       ],
       "cardAlt": "Canadians at the grave side of a relative during a battlefield tour near Ypres Belgium",
-      "departureCity": "Arras"
+      "departureCity": "Arras",
+      "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour."
     },
     {
       "footnote": "Accommodation and meals are not included. Tour itineraries may be adjusted to accommodate museum opening times, traffic, commemorative events, site accessibility or the interests of guests travelling on the day. Private and customised battlefield tours are also available on request.",
@@ -527,7 +532,8 @@
         "Pick-up / drop-off at Arras Train Station"
       ],
       "cardAlt": "Canadian National Vimy Memorial on a three-day Canadian Western Front battlefield tour",
-      "departureCity": "Arras"
+      "departureCity": "Arras",
+      "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour."
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of traffic, weather, museum opening times, battlefield access, commemorative events or other operational requirements. Accommodation is based on double or twin occupancy. Prices are per person; a single supplement applies to guests requesting their own room. Private and customised versions of this tour are available on request.",
@@ -692,7 +698,8 @@
       ],
       "cardAlt": "Aerial view of Juno Beach, Normandy",
       "bookingMethod": "email",
-      "departureCity": "Arras"
+      "departureCity": "Arras",
+      "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour."
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate weather, traffic, museum schedules, site availability or the interests of guests. Private and customised battlefield tours are available upon request.",
@@ -790,7 +797,8 @@
       ],
       "cardAlt": "Aerial view of Juno Beach, with the Canadian memorial and preserved bunker in the foreground",
       "bookingMethod": "email",
-      "departureCity": "Paris"
+      "departureCity": "Paris",
+      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour."
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate weather, traffic, site availability, commemorative events or the interests of guests. Private and customised battlefield tours are available upon request.",
@@ -889,7 +897,8 @@
       ],
       "cardAlt": "A Canadian memorial reading 'À tous nos morts' overlooking Juno Beach",
       "bookingMethod": "email",
-      "departureCity": "Bayeux"
+      "departureCity": "Bayeux",
+      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour."
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of weather, traffic, tides, site access, commemorative events or operational requirements. Private and customised battlefield tours are available upon request.",
@@ -990,7 +999,8 @@
       ],
       "cardAlt": "Aerial view of Juno Beach with a preserved German bunker and Canadian memorial",
       "bookingMethod": "email",
-      "departureCity": "Bayeux"
+      "departureCity": "Bayeux",
+      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour."
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of weather, traffic, tides, site access or operational requirements. Private and customised battlefield tours are available upon request.",
@@ -1105,7 +1115,8 @@
       ],
       "cardAlt": "Mont-Saint-Michel rising above its tidal bay",
       "bookingMethod": "email",
-      "departureCity": "Bayeux"
+      "departureCity": "Bayeux",
+      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour."
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of weather, traffic, tides, opening times, battlefield access or other operational requirements. Private and customised battlefield tours are available upon request. Prices are per person.",
@@ -1251,7 +1262,8 @@
       ],
       "cardAlt": "The timber-framed houses and flower-filled streets of Beuvron-en-Auge in the Pays d'Auge",
       "bookingMethod": "email",
-      "departureCity": "Caen"
+      "departureCity": "Caen",
+      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour."
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate weather, traffic, site accessibility, commemorative events or the interests of guests. Private and customised battlefield tours are available upon request.",
@@ -1341,7 +1353,8 @@
       ],
       "cardAlt": "The shingle beach, seafront lawns and town of Dieppe seen from the clifftop above the promenade",
       "bookingMethod": "email",
-      "departureCity": "Dieppe"
+      "departureCity": "Dieppe",
+      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour."
     },
     {
       "footnote": "This tour runs on April 9, 2027 only, for a maximum of 8 guests. Book by March 1, 2027. Once we receive your deposit, we send you the official form to complete for your ceremony reservation. On the day, bring your e-ticket and photo ID (passport): no one can enter without them. The ceremony is outdoors and mostly standing, so dress for April weather and tell us about any mobility needs when booking. The Vimy visitor centre, tunnels and trenches are closed that day.",
@@ -1427,7 +1440,8 @@
       "cardAlt": "Canadian National Vimy Memorial at Vimy Ridge, France",
       "bookingMethod": "calendar",
       "parisAvailable": false,
-      "departureCity": "Arras"
+      "departureCity": "Arras",
+      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour."
     }
   ]
 }

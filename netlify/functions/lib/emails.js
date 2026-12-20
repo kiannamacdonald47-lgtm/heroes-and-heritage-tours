@@ -5,8 +5,8 @@ const FROM_ADDRESS = "Heroes and Heritage Tours <bookings@heroesandheritagetours
 const SITE_URL = "https://heroesandheritagetours.ca";
 const BALANCE_DUE_DAYS_BEFORE_TOUR = 21;
 
-// These are the only tours with an Arras/Paris departure choice.
-const WESTERN_FRONT_DAY_TOUR_SLUGS = ["vimy-to-victory", "in-flanders-fields", "somme-front"];
+const PARIS_TRAIN_INSTRUCTIONS = "Please arrive at Paris Gare du Nord for the morning TGV train to Arras. Once you arrive at Arras, proceed to the main entrance of the train station, where your battlefield guide will meet you.";
+const FALLBACK_MEETING_POINT = "We will confirm your meeting point and departure time by email before your tour. If you have any questions in the meantime, just reply to this email.";
 
 const escapeHtml = (value) =>
   String(value == null ? "" : value)
@@ -15,15 +15,14 @@ const escapeHtml = (value) =>
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
+// The meeting point and extra note come from each tour in the CMS. Only
+// tours that offer a Paris departure get the Paris train instructions
+// instead, when the guest chose Paris.
 function meetingInstructions(record) {
-  const isWesternFrontDayTour = WESTERN_FRONT_DAY_TOUR_SLUGS.includes(record.tourSlug);
-  if (isWesternFrontDayTour && record.departureCity === "Paris") {
-    return "Please arrive at Paris Gare du Nord for the morning TGV train to Arras. Once you arrive at Arras, proceed to the main entrance of the train station, where your battlefield guide will meet you.";
-  }
-  if (isWesternFrontDayTour) {
-    return "Pick up is in front of the Arras train station at 9:00 A.M.";
-  }
-  return "We will confirm your meeting point and departure time by email before your tour. If you have any questions in the meantime, just reply to this email.";
+  const tour = tours.find((t) => t.slug === record.tourSlug) || {};
+  const isParisDeparture = tour.parisAvailable && record.departureCity === "Paris";
+  const point = isParisDeparture ? PARIS_TRAIN_INSTRUCTIONS : (tour.meetingPoint || FALLBACK_MEETING_POINT);
+  return tour.emailNote ? `${point} ${tour.emailNote}` : point;
 }
 
 const money = (value) => `$${Number(value || 0).toLocaleString("en-CA")} CAD`;
