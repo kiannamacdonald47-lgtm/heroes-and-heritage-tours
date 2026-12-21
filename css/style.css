@@ -1952,7 +1952,11 @@ html.js [data-reveal="true"] {
 @media (min-width: 1080px) { .included ul { grid-template-columns: repeat(4, 1fr); } }
 
 .special-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); }
-.special-strip h2 { margin: 8px 0 0; font-size: 1.75rem; }
+.special-strip { padding-block: var(--space-3); border-top: 1px solid var(--line); }
+.special-strip:last-child { border-bottom: 1px solid var(--line); }
+.special-strip h3 { margin: 4px 0; font-size: 1.5rem; }
+.special-strip p { margin: 0; font-size: 16px; color: var(--foreground-muted); }
+.special-strip .special-strip-date { color: var(--red); font-weight: 700; }
 
 /* ============================================================
    Special tours: feature card and full itinerary page

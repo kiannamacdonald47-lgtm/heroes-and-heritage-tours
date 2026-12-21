@@ -204,6 +204,416 @@
         "Single room supplement"
       ],
       "footnote": "Price is per person in CAD, sharing a room, and is based on at least 25 paying travellers. The single supplement is an estimate. The order of visits may change for traffic, weather, opening hours or site access. Plan to land at Schiphol on the morning of September 8 and fly home on September 21; please wait for us to confirm the departure before you book flights."
+    },
+    {
+      "slug": "vimy-111-canadian-battlefield-tour",
+      "name": "Vimy 111: Canadian Battlefield Tour",
+      "dateLabel": "April 2–15, 2028",
+      "tagline": "Stand at Vimy Ridge on April 9, 2028, the 111th anniversary of the battle, on a 14-day journey through Canada’s two world wars.",
+      "heroImage": "/photos/vimy/vimy-11.jpg",
+      "heroAlt": "The Canadian National Vimy Memorial under a bright, cloudy sky",
+      "summary": "A 14-day coach tour with Vimy Ridge at its centre: be there on April 9, the 111th anniversary, and follow Canadians from Ypres and Juno Beach to the Netherlands.",
+      "status": "This tour runs with a minimum of 25 travellers. Send us a message to request a place, and we’ll reply with availability and how to pay your deposit.",
+      "duration": "14 days / 13 nights",
+      "price": 5000,
+      "deposit": 1500,
+      "balance": 3500,
+      "balanceDue": "February 2, 2028",
+      "singleSupplement": 1400,
+      "startEnd": "Starts and ends at Amsterdam Schiphol Airport",
+      "groupSize": "Minimum 25 travellers",
+      "mapImage": "/photos/special/ultimate-route-map.png",
+      "mapAlt": "Route map: Schiphol, Ypres (2 nights), Dieppe (1), Caen (3), Amiens (1), Arras (2), Mons (1), Arnhem (2) and Schiphol (1)",
+      "intro": [
+        "On April 9, 1917, all four Canadian divisions attacked Vimy Ridge together. On this tour you’ll be at the memorial on the same date, 111 years later.",
+        "The anniversary falls in the middle of a 14-day route that follows Canadians through both world wars. You’ll stand under the Menin Gate for the Last Post, walk the beaches at Dieppe and Juno, and follow the last hundred days of the First World War to Mons. The tour ends in the Netherlands, where thousands of Canadians are buried.",
+        "If someone in your family served, tell us their name when you get in touch. We’ll look for their grave or memorial and tell you whether it can be part of the route."
+      ],
+      "chapters": [
+        {
+          "title": "Flanders, Dieppe and Juno Beach",
+          "photos": [
+            {
+              "src": "/photos/homeslides/homeslide-3.jpg",
+              "alt": "The Last Post ceremony beneath the Menin Gate in Ypres"
+            },
+            {
+              "src": "/photos/dieppe/dieppe-cover.jpg",
+              "alt": "The beach and town of Dieppe seen from the clifftop"
+            },
+            {
+              "src": "/photos/juno-bayeux/juno-bayeux-02.jpg",
+              "alt": "A Heroes and Heritage group with their guide at the Juno Beach Centre"
+            }
+          ],
+          "days": [
+            {
+              "day": 1,
+              "date": "Sun, Apr 2",
+              "heading": "Arrival in Ypres",
+              "text": "We meet at Schiphol and drive to Ypres, about three hours. The town was flattened in the First World War and rebuilt afterwards, Cloth Hall and all. After a welcome dinner we attend the Last Post under the Menin Gate, which carries the names of nearly 7,000 Canadians with no known grave.",
+              "overnight": "Ypres"
+            },
+            {
+              "day": 2,
+              "date": "Mon, Apr 3",
+              "heading": "The Ypres Salient",
+              "text": "We start at Hill 62 in Sanctuary Wood, where Canadians fought the Battle of Mount Sorrel in June 1916. Then come the St. Julien memorial to the 1915 gas attack and Essex Farm, where John McCrae wrote “In Flanders Fields”. In the afternoon we go up to Passchendaele and Crest Farm, and finish at Tyne Cot, the largest Commonwealth war cemetery in the world.",
+              "overnight": "Ypres"
+            },
+            {
+              "day": 3,
+              "date": "Tue, Apr 4",
+              "heading": "Down the coast to Dieppe",
+              "text": "On the way we stop at Étaples, the main British base camp of the First World War. Its cemetery has more than 10,000 graves. In Dieppe we visit the Canadian War Cemetery, where the Germans buried the Raid’s dead back to back.",
+              "overnight": "Dieppe"
+            },
+            {
+              "day": 4,
+              "date": "Wed, Apr 5",
+              "heading": "The Dieppe Raid",
+              "text": "About 5,000 Canadians took part in the raid of August 19, 1942. More than 900 were killed and nearly 2,000 taken prisoner. With a local guide we walk Puys, the main beach and Pourville, where Lt-Col Cecil Merritt won his Victoria Cross on the bridge. On the drive to Caen we stop at the Abbaye d’Ardenne, where the 12th SS murdered 20 Canadian prisoners in June 1944.",
+              "overnight": "Caen"
+            },
+            {
+              "day": 5,
+              "date": "Thu, Apr 6",
+              "heading": "Juno Beach",
+              "text": "About 14,000 Canadians came ashore at Juno on June 6, 1944. We start at the Juno Beach Centre and its bunkers, walk the beaches at Courseulles, Bernières and Saint-Aubin, and visit Bény-sur-Mer Canadian War Cemetery. On the way back to Caen we stop at Putot-en-Bessin and Carpiquet.",
+              "overnight": "Caen"
+            }
+          ]
+        },
+        {
+          "title": "Normandy, Amiens and the Vimy anniversary",
+          "photos": [
+            {
+              "src": "/photos/juno-bayeux/juno-bayeux-03.jpg",
+              "alt": "Headstones and flowers at Bény-sur-Mer Canadian War Cemetery"
+            },
+            {
+              "src": "/photos/normandy2day/normandy2day-01.jpg",
+              "alt": "The cliffs of the Normandy coast at sunset"
+            },
+            {
+              "src": "/photos/vimy/vimy-18.jpg",
+              "alt": "A visitor finds a name carved on the Vimy Memorial"
+            }
+          ],
+          "days": [
+            {
+              "day": 6,
+              "date": "Fri, Apr 7",
+              "heading": "The American sector",
+              "text": "Pointe du Hoc, where US Rangers climbed the cliffs on D-Day, then Omaha Beach and the American cemetery at Colleville. We come back along the coast through Arromanches to see what is left of the Mulberry harbour.",
+              "overnight": "Caen"
+            },
+            {
+              "day": 7,
+              "date": "Sat, Apr 8",
+              "heading": "Verrières Ridge, Falaise and Amiens",
+              "text": "South of Caen is Verrières Ridge, where the Black Watch of Canada was almost wiped out on July 25, 1944. We visit Bretteville-sur-Laize Canadian War Cemetery, then Saint-Lambert-sur-Dive, where Major David Currie won the Victoria Cross helping to close the Falaise Gap. We reach Amiens in time to see the cathedral in the evening.",
+              "overnight": "Amiens"
+            },
+            {
+              "day": 8,
+              "date": "Sun, Apr 9",
+              "heading": "Vimy Ridge, 111 years on",
+              "text": "We spend the anniversary at the Canadian National Vimy Memorial, which carries the names of 11,285 Canadians missing in France. We plan to attend the anniversary ceremony if one is open to the public; details are usually announced closer to the date. Close by is Cabaret-Rouge British Cemetery and the original grave of Canada’s Unknown Soldier, who was brought home to Ottawa in 2000.",
+              "overnight": "Arras"
+            }
+          ]
+        },
+        {
+          "title": "The Somme and the Hundred Days",
+          "photos": [
+            {
+              "src": "/photos/somme/somme-cover.jpg",
+              "alt": "The Newfoundland caribou memorial at Beaumont-Hamel"
+            },
+            {
+              "src": "/photos/special/arras-grand-place.jpg",
+              "alt": "Cafés and gabled houses on the main square in Arras"
+            },
+            {
+              "src": "/photos/vimy/vimy-19.jpg",
+              "alt": "A marker for seven Victoria Crosses on the road of the Hundred Days"
+            }
+          ],
+          "days": [
+            {
+              "day": 9,
+              "date": "Mon, Apr 10",
+              "heading": "Courcelette and the Somme",
+              "text": "Canadians took Courcelette on September 15, 1916. The next day Pte Chip Kerr, already wounded, worked his way along a German trench until 62 of the enemy surrendered, and was awarded the Victoria Cross. We visit the Canadian memorial, Regina Trench and Adanac cemeteries, the Newfoundland Memorial at Beaumont-Hamel, and Thiepval.",
+              "overnight": "Arras"
+            },
+            {
+              "day": 10,
+              "date": "Tue, Apr 11",
+              "heading": "Hill 70, Bourlon Wood and Mons",
+              "text": "We start with the preserved trenches at Vimy, which may be closed on the anniversary itself, and Notre-Dame-de-Lorette with its Ring of Remembrance, then the Hill 70 memorial outside Lens. From there we follow the 1918 advance to the Canal du Nord and Bourlon Wood. We end in Mons, which the Canadians entered on the last morning of the war. At St. Symphorien we visit Pte George Price, killed at 10:58 on November 11, 1918.",
+              "overnight": "Mons"
+            }
+          ]
+        },
+        {
+          "title": "The Netherlands",
+          "photos": [],
+          "days": [
+            {
+              "day": 11,
+              "date": "Wed, Apr 12",
+              "heading": "Groesbeek and Nijmegen",
+              "text": "Into the Netherlands to Groesbeek Canadian War Cemetery, where more than 2,300 Canadians are buried. Afterwards we visit the Freedom Museum and the Waal bridge at Nijmegen.",
+              "overnight": "Arnhem"
+            },
+            {
+              "day": 12,
+              "date": "Thu, Apr 13",
+              "heading": "Arnhem and Oosterbeek",
+              "text": "The John Frost Bridge, the Airborne Museum at Hartenstein and the Oosterbeek war cemetery. Down by the Rhine we hear how the Royal Canadian Engineers ferried paratroopers back across the river on the night of September 25, 1944.",
+              "overnight": "Arnhem"
+            },
+            {
+              "day": 13,
+              "date": "Fri, Apr 14",
+              "heading": "Holten, the IJssel and Apeldoorn",
+              "text": "Holten Canadian War Cemetery in the morning, then the IJssel near Gorssel, where Canadians crossed on April 11, 1945. We stop at the Canadian Liberation Monument in Apeldoorn, freed on April 17, then head to our hotel near Schiphol for the farewell dinner.",
+              "overnight": "Schiphol"
+            },
+            {
+              "day": 14,
+              "date": "Sat, Apr 15",
+              "heading": "Departure",
+              "text": "Transfer to Schiphol for flights home.",
+              "overnight": ""
+            }
+          ]
+        }
+      ],
+      "inclusions": [
+        "Bilingual battlefield guide throughout",
+        "Private coach and driver, with Schiphol transfers",
+        "13 nights in central hotels, in a twin or double room",
+        "Breakfast daily, plus welcome, farewell and two group dinners",
+        "Local guide at Dieppe",
+        "All scheduled admissions and tours",
+        "Hotel city taxes"
+      ],
+      "exclusions": [
+        "Flights to and from Amsterdam",
+        "Travel insurance (required)",
+        "Lunches, other meals and drinks",
+        "Personal expenses and gratuities",
+        "Single room supplement"
+      ],
+      "footnote": "Price is per person in CAD, sharing a room, and is based on at least 25 paying travellers. The single supplement is an estimate. The order of visits may change for traffic, weather, opening hours or site access. Plan to land at Schiphol on the morning of April 2 and fly home on April 15; please wait for us to confirm the departure before you book flights."
+    },
+    {
+      "slug": "ultimate-canadian-battlefield-tour-2028",
+      "name": "The Ultimate Canadian Battlefield Tour 2028",
+      "dateLabel": "September 7–20, 2028",
+      "tagline": "Fourteen days with Canada’s soldiers through two world wars, from Ypres to Juno Beach, Vimy Ridge and the liberation of the Netherlands.",
+      "heroImage": "/photos/juno-paris/juno-paris-cover.jpg",
+      "heroAlt": "Aerial view of Juno Beach with the Canadian memorial and a preserved bunker",
+      "summary": "Our 14-day coach tour returns in September 2028: Ypres, Dieppe, Juno Beach, Vimy Ridge, Mons and the Netherlands, with a day at Courcelette on the anniversary of the battle.",
+      "status": "This tour runs with a minimum of 25 travellers. Send us a message to request a place, and we’ll reply with availability and how to pay your deposit.",
+      "duration": "14 days / 13 nights",
+      "price": 5000,
+      "deposit": 1500,
+      "balance": 3500,
+      "balanceDue": "July 9, 2028",
+      "singleSupplement": 1400,
+      "startEnd": "Starts and ends at Amsterdam Schiphol Airport",
+      "groupSize": "Minimum 25 travellers",
+      "mapImage": "/photos/special/ultimate-route-map.png",
+      "mapAlt": "Route map: Schiphol, Ypres (2 nights), Dieppe (1), Caen (3), Amiens (1), Arras (2), Mons (1), Arnhem (2) and Schiphol (1)",
+      "intro": [
+        "Most battlefield tours cover one war or one region. This one follows Canadians through both, on one route from the Ypres Salient to the Dutch towns they liberated in 1945.",
+        "You’ll stand under the Menin Gate for the Last Post, walk the beaches at Dieppe and Juno, spend a full day at Vimy Ridge, and follow the last hundred days of the First World War to Mons. The tour ends in the Netherlands, where thousands of Canadians are buried.",
+        "If someone in your family served, tell us their name when you get in touch. We’ll look for their grave or memorial and tell you whether it can be part of the route."
+      ],
+      "chapters": [
+        {
+          "title": "Flanders, Dieppe and Juno Beach",
+          "photos": [
+            {
+              "src": "/photos/homeslides/homeslide-3.jpg",
+              "alt": "The Last Post ceremony beneath the Menin Gate in Ypres"
+            },
+            {
+              "src": "/photos/dieppe/dieppe-cover.jpg",
+              "alt": "The beach and town of Dieppe seen from the clifftop"
+            },
+            {
+              "src": "/photos/juno-bayeux/juno-bayeux-02.jpg",
+              "alt": "A Heroes and Heritage group with their guide at the Juno Beach Centre"
+            }
+          ],
+          "days": [
+            {
+              "day": 1,
+              "date": "Thu, Sept 7",
+              "heading": "Arrival in Ypres",
+              "text": "We meet at Schiphol and drive to Ypres, about three hours. The town was flattened in the First World War and rebuilt afterwards, Cloth Hall and all. After a welcome dinner we attend the Last Post under the Menin Gate, which carries the names of nearly 7,000 Canadians with no known grave.",
+              "overnight": "Ypres"
+            },
+            {
+              "day": 2,
+              "date": "Fri, Sept 8",
+              "heading": "The Ypres Salient",
+              "text": "We start at Hill 62 in Sanctuary Wood, where Canadians fought the Battle of Mount Sorrel in June 1916. Then come the St. Julien memorial to the 1915 gas attack and Essex Farm, where John McCrae wrote “In Flanders Fields”. In the afternoon we go up to Passchendaele and Crest Farm, and finish at Tyne Cot, the largest Commonwealth war cemetery in the world.",
+              "overnight": "Ypres"
+            },
+            {
+              "day": 3,
+              "date": "Sat, Sept 9",
+              "heading": "Down the coast to Dieppe",
+              "text": "On the way we stop at Étaples, the main British base camp of the First World War. Its cemetery has more than 10,000 graves. In Dieppe we visit the Canadian War Cemetery, where the Germans buried the Raid’s dead back to back.",
+              "overnight": "Dieppe"
+            },
+            {
+              "day": 4,
+              "date": "Sun, Sept 10",
+              "heading": "The Dieppe Raid",
+              "text": "About 5,000 Canadians took part in the raid of August 19, 1942. More than 900 were killed and nearly 2,000 taken prisoner. With a local guide we walk Puys, the main beach and Pourville, where Lt-Col Cecil Merritt won his Victoria Cross on the bridge. On the drive to Caen we stop at the Abbaye d’Ardenne, where the 12th SS murdered 20 Canadian prisoners in June 1944.",
+              "overnight": "Caen"
+            },
+            {
+              "day": 5,
+              "date": "Mon, Sept 11",
+              "heading": "Juno Beach",
+              "text": "About 14,000 Canadians came ashore at Juno on June 6, 1944. We start at the Juno Beach Centre and its bunkers, walk the beaches at Courseulles, Bernières and Saint-Aubin, and visit Bény-sur-Mer Canadian War Cemetery. On the way back to Caen we stop at Putot-en-Bessin and Carpiquet.",
+              "overnight": "Caen"
+            }
+          ]
+        },
+        {
+          "title": "Normandy, Amiens and Vimy Ridge",
+          "photos": [
+            {
+              "src": "/photos/juno-bayeux/juno-bayeux-03.jpg",
+              "alt": "Headstones and flowers at Bény-sur-Mer Canadian War Cemetery"
+            },
+            {
+              "src": "/photos/normandy2day/normandy2day-01.jpg",
+              "alt": "The cliffs of the Normandy coast at sunset"
+            },
+            {
+              "src": "/photos/vimy/vimy-13.jpg",
+              "alt": "Guests in the preserved trenches at Vimy Ridge"
+            }
+          ],
+          "days": [
+            {
+              "day": 6,
+              "date": "Tue, Sept 12",
+              "heading": "The American sector",
+              "text": "Pointe du Hoc, where US Rangers climbed the cliffs on D-Day, then Omaha Beach and the American cemetery at Colleville. We come back along the coast through Arromanches to see what is left of the Mulberry harbour.",
+              "overnight": "Caen"
+            },
+            {
+              "day": 7,
+              "date": "Wed, Sept 13",
+              "heading": "Verrières Ridge, Falaise and Amiens",
+              "text": "South of Caen is Verrières Ridge, where the Black Watch of Canada was almost wiped out on July 25, 1944. We visit Bretteville-sur-Laize Canadian War Cemetery, then Saint-Lambert-sur-Dive, where Major David Currie won the Victoria Cross helping to close the Falaise Gap. We reach Amiens in time to see the cathedral in the evening.",
+              "overnight": "Amiens"
+            },
+            {
+              "day": 8,
+              "date": "Thu, Sept 14",
+              "heading": "Vimy Ridge",
+              "text": "All four Canadian divisions attacked Vimy Ridge together on April 9, 1917. We spend the day there: the trenches, the Grange tunnel, and the memorial with the names of 11,285 Canadians missing in France. Close by is Cabaret-Rouge British Cemetery and the original grave of Canada’s Unknown Soldier, who was brought home to Ottawa in 2000.",
+              "overnight": "Arras"
+            }
+          ]
+        },
+        {
+          "title": "The Somme and the Hundred Days",
+          "photos": [
+            {
+              "src": "/photos/somme/somme-cover.jpg",
+              "alt": "The Newfoundland caribou memorial at Beaumont-Hamel"
+            },
+            {
+              "src": "/photos/special/arras-grand-place.jpg",
+              "alt": "Cafés and gabled houses on the main square in Arras"
+            },
+            {
+              "src": "/photos/vimy/vimy-19.jpg",
+              "alt": "A marker for seven Victoria Crosses on the road of the Hundred Days"
+            }
+          ],
+          "days": [
+            {
+              "day": 9,
+              "date": "Fri, Sept 15",
+              "heading": "Courcelette and the Somme",
+              "text": "We’re at Courcelette on the anniversary of the day Canadians took it, September 15, 1916. The next day Pte Chip Kerr, already wounded, worked his way along a German trench until 62 of the enemy surrendered, and was awarded the Victoria Cross. We visit the Canadian memorial, Regina Trench and Adanac cemeteries, the Newfoundland Memorial at Beaumont-Hamel, and Thiepval.",
+              "overnight": "Arras"
+            },
+            {
+              "day": 10,
+              "date": "Sat, Sept 16",
+              "heading": "Hill 70, Bourlon Wood and Mons",
+              "text": "Notre-Dame-de-Lorette and the Ring of Remembrance come first, then the Hill 70 memorial outside Lens. From there we follow the 1918 advance to the Canal du Nord and Bourlon Wood. We end in Mons, which the Canadians entered on the last morning of the war. At St. Symphorien we visit Pte George Price, killed at 10:58 on November 11, 1918.",
+              "overnight": "Mons"
+            }
+          ]
+        },
+        {
+          "title": "The Netherlands",
+          "photos": [],
+          "days": [
+            {
+              "day": 11,
+              "date": "Sun, Sept 17",
+              "heading": "Groesbeek and Nijmegen",
+              "text": "Into the Netherlands to Groesbeek Canadian War Cemetery, where more than 2,300 Canadians are buried. Afterwards we visit the Freedom Museum and the Waal bridge at Nijmegen.",
+              "overnight": "Arnhem"
+            },
+            {
+              "day": 12,
+              "date": "Mon, Sept 18",
+              "heading": "Arnhem and Oosterbeek",
+              "text": "The John Frost Bridge, the Airborne Museum at Hartenstein and the Oosterbeek war cemetery. Down by the Rhine we hear how the Royal Canadian Engineers ferried paratroopers back across the river on the night of September 25, 1944.",
+              "overnight": "Arnhem"
+            },
+            {
+              "day": 13,
+              "date": "Tue, Sept 19",
+              "heading": "Holten, the IJssel and Apeldoorn",
+              "text": "Holten Canadian War Cemetery in the morning, then the IJssel near Gorssel, where Canadians crossed on April 11, 1945. We stop at the Canadian Liberation Monument in Apeldoorn, freed on April 17, then head to our hotel near Schiphol for the farewell dinner.",
+              "overnight": "Schiphol"
+            },
+            {
+              "day": 14,
+              "date": "Wed, Sept 20",
+              "heading": "Departure",
+              "text": "Transfer to Schiphol for flights home.",
+              "overnight": ""
+            }
+          ]
+        }
+      ],
+      "inclusions": [
+        "Bilingual battlefield guide throughout",
+        "Private coach and driver, with Schiphol transfers",
+        "13 nights in central hotels, in a twin or double room",
+        "Breakfast daily, plus welcome, farewell and two group dinners",
+        "Local guide at Dieppe",
+        "All scheduled admissions and tours",
+        "Hotel city taxes"
+      ],
+      "exclusions": [
+        "Flights to and from Amsterdam",
+        "Travel insurance (required)",
+        "Lunches, other meals and drinks",
+        "Personal expenses and gratuities",
+        "Single room supplement"
+      ],
+      "footnote": "Price is per person in CAD, sharing a room, and is based on at least 25 paying travellers. The single supplement is an estimate. The order of visits may change for traffic, weather, opening hours or site access. Plan to land at Schiphol on the morning of September 7 and fly home on September 20; please wait for us to confirm the departure before you book flights."
     }
   ]
 }

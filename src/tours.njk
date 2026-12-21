@@ -106,20 +106,26 @@ permalink: "/tours.html"
   </div>
 </section>
 
-{% for tour in specialTours %}
-<section class="section section--tight">
+<section class="section" id="specialTours">
   <div class="container">
-    <div class="special-strip" data-reveal>
-      <div>
-        <span class="eyebrow">Special tour &middot; {{ tour.dateLabel }}</span>
-        <h2>{{ tour.name }}</h2>
-        {% if tour.price %}<p class="body-text" style="margin-top: 8px;">{{ tour.duration }}, from Ypres to Juno Beach, Vimy Ridge and the Netherlands. ${{ tour.price | currency }} CAD per person.</p>{% endif %}
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Special tours</span>
+      <h2>Fourteen days, two world wars.</h2>
+    </div>
+    <div data-reveal>
+      {% for tour in specialTours %}
+      <div class="special-strip">
+        <div>
+          <p class="special-strip-date">{{ tour.dateLabel }}</p>
+          <h3>{{ tour.name }}</h3>
+          {% if tour.price %}<p>{{ tour.duration }} &middot; ${{ tour.price | currency }} CAD per person, land only</p>{% endif %}
+        </div>
+        <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-ghost" aria-label="See {{ tour.name }}">See the Tour</a>
       </div>
-      <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-primary">See the Full Tour</a>
+      {% endfor %}
     </div>
   </div>
 </section>
-{% endfor %}
 
 <section class="section section--alt">
   <div class="container">
