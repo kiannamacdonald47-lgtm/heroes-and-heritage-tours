@@ -30,3 +30,64 @@
   to = "/booking/"
   status = 301
   force = true
+
+# Tours withdrawn December 2026
+[[redirects]]
+  from = "/tours/somme-front"
+  to = "/tours"
+  status = 301
+
+[[redirects]]
+  from = "/tours/somme-front.html"
+  to = "/tours"
+  status = 301
+
+[[redirects]]
+  from = "/tours/ultimate-3-day"
+  to = "/tours/signature-2-day"
+  status = 301
+
+[[redirects]]
+  from = "/tours/ultimate-3-day.html"
+  to = "/tours/signature-2-day"
+  status = 301
+
+[[redirects]]
+  from = "/tours/juno-beach-paris"
+  to = "/tours/juno-beach-bayeux"
+  status = 301
+
+[[redirects]]
+  from = "/tours/juno-beach-paris.html"
+  to = "/tours/juno-beach-bayeux"
+  status = 301
+
+[[redirects]]
+  from = "/tours/normandy-2-day"
+  to = "/normandy"
+  status = 301
+
+[[redirects]]
+  from = "/tours/normandy-2-day.html"
+  to = "/normandy"
+  status = 301
+
+[[redirects]]
+  from = "/tours/normandy-3-day"
+  to = "/normandy"
+  status = 301
+
+[[redirects]]
+  from = "/tours/normandy-3-day.html"
+  to = "/normandy"
+  status = 301
+
+[[redirects]]
+  from = "/tours/normandy-explorer-5day"
+  to = "/normandy"
+  status = 301
+
+[[redirects]]
+  from = "/tours/normandy-explorer-5day.html"
+  to = "/normandy"
+  status = 301

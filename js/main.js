@@ -241,9 +241,7 @@ if (bookingForm) {
   const TOUR_LIST = window.TOUR_DATA || [
     { slug: "vimy-to-victory", name: "Vimy to Victory Day Tour", price: 320, runDays: [2, 5, 0], departureCity: "Arras" },
     { slug: "in-flanders-fields", name: "In Flanders Fields Tour", price: 420, runDays: [1, 4], departureCity: "Arras" },
-    { slug: "somme-front", name: "The Somme Front Day Tour", price: 320, runDays: [3, 6], departureCity: "Arras" },
     { slug: "signature-2-day", name: "The Signature: 2 Day Canadian Tour", price: 740, runDays: [1, 4], departureCity: "Arras" },
-    { slug: "ultimate-3-day", name: "The Ultimate: 3 Day Canadian Tour", price: 1380, runDays: [1, 4], departureCity: "Arras" },
   ];
 
   const TOURS = {};

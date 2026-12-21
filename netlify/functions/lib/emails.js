@@ -1,4 +1,7 @@
-const tours = require("../../../src/_data/tours.js");
+const currentTours = require("../../../src/_data/tours.js");
+const retiredTours = require("./retired-tours.js");
+
+const tours = [...currentTours, ...retiredTours];
 
 const BUSINESS_EMAIL = "Bookings@heroesandheritagetours.ca";
 const FROM_ADDRESS = "Heroes and Heritage Tours <bookings@heroesandheritagetours.ca>";
