@@ -6,6 +6,8 @@ activeNav: tours
 permalink: "/tours.html"
 ---
 {% from "partials/macros.njk" import tourCard %}
+{# Day tours shown first, in this order. Any other day tour appears under "More day tours". #}
+{% set featuredDaySlugs = ["vimy-to-victory", "juno-beach-bayeux", "dieppe-raid"] %}
 
 <header class="hero hero--compact">
   <div class="hero-media">
@@ -13,9 +15,9 @@ permalink: "/tours.html"
   </div>
   <div class="container">
     <div class="hero-content">
-      <span class="eyebrow">Western Front tours</span>
+      <span class="eyebrow">Canadian battlefield tours</span>
       <h1>Many ways to walk in their footsteps.</h1>
-      <p class="lede">Every day tour departs from Arras and can be booked alone, or combined into a multi-day journey across the full Canadian story on the Western Front. All tours are led personally by our guide.</p>
+      <p class="lede">Spend a single day on the battlefields of the Western Front, Juno Beach or Dieppe, or take a multi-day journey through the Canadian story. All tours are led personally by our guide.</p>
     </div>
   </div>
 </header>
@@ -24,11 +26,11 @@ permalink: "/tours.html"
   <div class="container">
     <div class="section-head" data-reveal>
       <span class="eyebrow">Day tours</span>
-      <h2>Choose a single day, or combine two.</h2>
+      <h2>Vimy, Juno Beach and Dieppe.</h2>
     </div>
 
     <div class="tours-grid" data-reveal>
-      {% for tour in tours %}{% if not tour.combo and not tour.normandyRegion %}{{ tourCard(tour) }}{% endif %}{% endfor %}
+      {% for slug in featuredDaySlugs %}{% for tour in tours %}{% if tour.slug == slug %}{{ tourCard(tour) }}{% endif %}{% endfor %}{% endfor %}
     </div>
   </div>
 </section>
@@ -58,20 +60,16 @@ permalink: "/tours.html"
   </div>
 </section>
 
-<section class="section" id="normandy">
+<section class="section" id="moreDayTours">
   <div class="container">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">Normandy</span>
-      <h2>Juno Beach and Dieppe.</h2>
-      <p class="lede">Single-day tours of Juno Beach and the Dieppe battlefield.</p>
+      <span class="eyebrow">More day tours</span>
+      <h2>Flanders Fields and Vimy 110.</h2>
+      <p class="lede">Passchendaele and Ypres in a day, or the 110th anniversary ceremony at Vimy Ridge on April 9, 2027.</p>
     </div>
 
     <div class="tours-grid" data-reveal>
-      {% for tour in tours %}{% if tour.normandyRegion %}{{ tourCard(tour) }}{% endif %}{% endfor %}
-    </div>
-
-    <div style="text-align: center; margin-top: var(--space-5);">
-      <a href="/normandy.html" class="btn btn-primary">See All Normandy Tours</a>
+      {% for tour in tours %}{% if not tour.combo and tour.slug not in featuredDaySlugs %}{{ tourCard(tour) }}{% endif %}{% endfor %}
     </div>
   </div>
 </section>
