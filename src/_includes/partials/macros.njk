@@ -9,7 +9,7 @@
     <div class="tour-card-meta">
       <span>{{ tour.schedule }}</span>
       <span>{{ tour.duration }}</span>
-      {% if tour.parisAvailable %}<span>Departs Arras or Paris</span>{% endif %}
+      <span>Departs {% if tour.parisAvailable %}Arras or Paris{% else %}{{ tour.departureCity }}{% endif %}</span>
     </div>
     <p class="tour-card-desc">{{ tour.cardDesc }}</p>
     <div class="tour-card-footer">

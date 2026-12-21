@@ -1898,3 +1898,58 @@ html.js [data-reveal="true"] {
 @media (min-width: 900px) {
   .tour-layout { grid-template-columns: 1.6fr 1fr; }
 }
+
+/* ============================================================
+   Tours page: event banner, wide day cards, multi-day journeys
+   ============================================================ */
+.event-section { padding-top: var(--space-5); }
+.event-section + .section { padding-top: var(--space-6); }
+.event-banner { border-radius: var(--radius-lg); position: relative; background: var(--black-deep); color: #FFF; overflow: hidden; }
+.event-banner-img { display: block; width: 100%; height: 260px; object-fit: cover; object-position: 50% 45%; }
+.event-banner-content { position: relative; padding: var(--space-3) var(--space-3) var(--space-4); }
+.event-banner-label { display: block; color: #E3BE6E; font-weight: 700; font-size: 16px; margin-bottom: var(--space-1); }
+.event-banner h2 { color: #FFF; margin: 0 0 var(--space-2); }
+.event-banner p { color: rgba(244, 238, 225, 0.88); line-height: 1.6; }
+.event-banner-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-block: var(--space-3) var(--space-2); }
+.event-banner-link { color: #FFF; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; padding-block: 10px; }
+.event-banner-note { font-size: 16px; }
+.event-banner-note strong { color: #FFF; }
+@media (min-width: 900px) {
+  .event-banner-img { position: absolute; inset: 0 0 0 auto; width: 62%; height: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%); mask-image: linear-gradient(90deg, transparent, #000 45%); }
+  .event-banner-content { padding: var(--space-5); max-width: 600px; }
+}
+
+@media (min-width: 1080px) {
+  .tours-grid--rows { grid-template-columns: repeat(2, 1fr); }
+  .tours-grid--rows .tour-card { flex-direction: row; }
+  .tours-grid--rows .tour-card-media { flex: 0 0 42%; aspect-ratio: auto; min-height: 320px; }
+  .tours-grid--rows .tour-card-media img { position: absolute; inset: 0; }
+}
+
+.review-band { margin: 0 auto; max-width: 900px; text-align: center; }
+.review-band blockquote { margin: 0; font-family: var(--font-display); font-size: clamp(1.3rem, 2.4vw, 1.75rem); line-height: 1.45; color: #FFF; }
+.review-band figcaption { margin-top: var(--space-2); font-size: 16px; color: var(--cream-text-muted); }
+.review-band a { color: #FFF; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; margin-left: 12px; white-space: nowrap; }
+
+.journeys { display: grid; gap: var(--space-4); }
+@media (min-width: 900px) { .journeys { grid-template-columns: repeat(2, 1fr); } }
+.journey-card { background: var(--surface); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card); display: flex; flex-direction: column; }
+.journey-card-media { position: relative; display: block; flex-shrink: 0; overflow: hidden; aspect-ratio: 16 / 10; }
+.journey-card-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.journey-card-body { padding: var(--space-4); display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.journey-card-body h3 { margin: 0; font-size: 1.75rem; }
+.journey-route { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; font-weight: 600; font-size: 15px; color: var(--red); }
+.journey-route li:not(:last-child)::after { content: "\2192"; margin-inline: 8px; color: var(--foreground-faint); font-weight: 400; }
+.journey-card-when { font-size: 15px; font-weight: 600; margin: 0; }
+
+.included { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--line); }
+.included ul { list-style: none; margin: var(--space-2) 0; padding: 0; display: grid; gap: var(--space-2) var(--space-4); }
+.included li { font-weight: 600; font-size: 16px; line-height: 1.45; padding-left: 28px; position: relative; }
+.included li::before { content: "\2713"; position: absolute; left: 0; color: var(--red); font-weight: 700; }
+.included p { font-size: 15px; color: var(--foreground-muted); }
+.included a { color: var(--red); font-weight: 600; }
+@media (min-width: 680px) { .included ul { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1080px) { .included ul { grid-template-columns: repeat(4, 1fr); } }
+
+.special-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.special-strip h2 { margin: 8px 0 0; font-size: 1.75rem; }
