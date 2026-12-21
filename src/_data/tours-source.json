@@ -5,11 +5,11 @@
       "heroImage": "/photos/vimy/vimy-cover.jpg",
       "cardDesc": "Explore Beaumont-Hamel, Courcelette and Vimy Ridge on a full-day Canadian First World War battlefield tour, departing from Arras or Paris.",
       "runDays": [
-        6,
+        0,
         2
       ],
       "badge": "Day Tour",
-      "scheduleFull": "Departs Arras every Saturday and Tuesday. Other days available on request.",
+      "scheduleFull": "Departs Arras every Sunday and Tuesday.",
       "shortName": "Vimy Ridge & The Somme",
       "price": 300,
       "galleryImages": [
@@ -85,7 +85,7 @@
       "tagline": "Two of Canada’s most important First World War battlefields in one unforgettable day.",
       "heroAlt": "Canadian National Vimy Memorial on Vimy Ridge in France",
       "duration": "8–9 hours",
-      "schedule": "Sat, Tue",
+      "schedule": "Sun, Tue",
       "inclusions": [
         "Expert Canadian First World War battlefield guide",
         "Comfortable, air-conditioned 8/9-seat minibus",
@@ -310,7 +310,7 @@
         1
       ],
       "badge": "5 Day Tour",
-      "scheduleFull": "Selected five-day departures begin in Arras on Monday and conclude in Bayeux on Friday. Additional dates are available on request.",
+      "scheduleFull": "Departs Arras every Monday and concludes in Bayeux on Friday.",
       "shortName": "Western Front & Normandy (5 Day)",
       "price": 3685,
       "galleryImages": [
@@ -443,7 +443,7 @@
       ],
       "name": "5-Day Canadian Western Front & Normandy Battlefield Tour",
       "slug": "western-front-normandy-5day",
-      "appointmentOnly": true,
+      "appointmentOnly": false,
       "intro": [
         "Journey across two world wars on an unforgettable five-day battlefield tour through France and Belgium. Beginning in historic Arras, follow the Canadian and Newfoundland experience from the Somme and Vimy Ridge into the battlefields of Flanders and Passchendaele before travelling west to Normandy and the beaches of D-Day.",
         "Walk preserved First World War trenches at Beaumont-Hamel and Vimy Ridge, stand among the graves at Tyne Cot and trace the Canadian advance at Passchendaele. In Normandy, follow British airborne troops to Pegasus Bridge, American paratroopers through the fields behind Utah Beach, and Canadian soldiers ashore at Juno Beach. With fully arranged accommodation, small-group transportation and expert battlefield interpretation included, this journey offers a comprehensive introduction to the Canadian experience of both world wars."
@@ -453,7 +453,7 @@
       "heroAlt": "Juno Beach in Normandy on a five-day Canadian battlefield tour of France and Belgium",
       "duration": "5 days / 4 nights",
       "enquiryNote": "",
-      "schedule": "Selected Monday departures",
+      "schedule": "Every Monday",
       "inclusions": [
         "Expert English-speaking First and Second World War battlefield guide",
         "Comfortable, air-conditioned touring vehicle throughout the five-day journey",
@@ -463,7 +463,7 @@
         "Pick-up in Arras and final drop-off in Bayeux"
       ],
       "cardAlt": "Aerial view of Juno Beach, Normandy",
-      "bookingMethod": "email",
+      "bookingMethod": "calendar",
       "departureCity": "Arras",
       "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour."
     },

@@ -247,7 +247,7 @@ if (bookingForm) {
   const TOURS = {};
   const RUN_DAYS = {};
   TOUR_LIST.forEach((t) => {
-    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [] };
+    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [], otherDaysOnRequest: /on request/i.test(t.scheduleFull || "") };
     RUN_DAYS[t.slug] = t.runDays;
   });
 
@@ -379,7 +379,7 @@ if (bookingForm) {
         ? `${tour.name} departs ${tour.departureCity} on ${formatDisplay(new Date(`${onlyDate}T00:00:00`))} only. This date is selected for you.`
         : (tour.fixedDates && tour.fixedDates.length)
         ? `${tour.name} runs on fixed departure dates from ${tour.departureCity}. Choose one on the calendar below.`
-        : `${tour.name} departs ${isParis ? "Paris" : tour.departureCity} every ${days}. Other days available on request; we'll confirm your exact date by email.`;
+        : `${tour.name} departs ${isParis ? "Paris" : tour.departureCity} every ${days}. ${tour.otherDaysOnRequest ? "Other days available on request; we'll" : "We'll"} confirm your exact date by email.`;
     }
   };
 
