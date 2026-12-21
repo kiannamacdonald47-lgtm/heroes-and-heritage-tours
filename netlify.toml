@@ -91,3 +91,13 @@
   from = "/tours/normandy-explorer-5day.html"
   to = "/normandy"
   status = 301
+
+[[redirects]]
+  from = "/special-tours/loyal-edmonton-regiment-association-tour"
+  to = "/special-tours/ultimate-canadian-battlefield-tour"
+  status = 301
+
+[[redirects]]
+  from = "/special-tours/loyal-edmonton-regiment-association-tour.html"
+  to = "/special-tours/ultimate-canadian-battlefield-tour"
+  status = 301

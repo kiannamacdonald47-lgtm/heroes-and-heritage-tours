@@ -317,7 +317,7 @@ collections:
             field: { label: "Paragraph", name: "paragraph", widget: "text" }
 
   - name: "specialTours"
-    label: "Special Tours (Coming Soon)"
+    label: "Special Tours"
     files:
       - name: "specialTours"
         label: "Special Tours"
@@ -335,6 +335,57 @@ collections:
               - { label: "Hero Image Alt Text", name: "heroAlt", widget: "string" }
               - { label: "Summary", name: "summary", widget: "text" }
               - { label: "Status Note (shown as a highlighted callout)", name: "status", widget: "text" }
+              - { label: "Tagline", name: "tagline", widget: "text", required: false }
+              - { label: "Duration", name: "duration", widget: "string", required: false }
+              - { label: "Price (CAD, per person)", name: "price", widget: "number", required: false, value_type: "int" }
+              - { label: "Deposit (CAD)", name: "deposit", widget: "number", required: false, value_type: "int" }
+              - { label: "Balance (CAD)", name: "balance", widget: "number", required: false, value_type: "int" }
+              - { label: "Balance due date", name: "balanceDue", widget: "string", required: false }
+              - { label: "Single supplement (CAD)", name: "singleSupplement", widget: "number", required: false, value_type: "int" }
+              - { label: "Start and end", name: "startEnd", widget: "string", required: false }
+              - { label: "Group size", name: "groupSize", widget: "string", required: false }
+              - { label: "Route map", name: "mapImage", widget: "image", required: false }
+              - { label: "Route map alt text", name: "mapAlt", widget: "text", required: false }
+              - label: "Intro paragraphs"
+                name: "intro"
+                widget: "list"
+                required: false
+                field: { label: "Paragraph", name: "item", widget: "text" }
+              - label: "Itinerary sections (leave empty to show a Coming Soon page)"
+                name: "chapters"
+                widget: "list"
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { label: "Section title", name: "title", widget: "string" }
+                  - label: "Photos (3 look best)"
+                    name: "photos"
+                    widget: "list"
+                    required: false
+                    fields:
+                      - { label: "Image", name: "src", widget: "image" }
+                      - { label: "Alt Text", name: "alt", widget: "string" }
+                  - label: "Days"
+                    name: "days"
+                    widget: "list"
+                    summary: "Day {{fields.day}}: {{fields.heading}}"
+                    fields:
+                      - { label: "Day number", name: "day", widget: "number", value_type: "int" }
+                      - { label: "Date", name: "date", widget: "string" }
+                      - { label: "Heading", name: "heading", widget: "string" }
+                      - { label: "Description", name: "text", widget: "text" }
+                      - { label: "Overnight", name: "overnight", widget: "string", required: false }
+              - label: "Included"
+                name: "inclusions"
+                widget: "list"
+                required: false
+                field: { label: "Item", name: "item", widget: "text" }
+              - label: "Not included"
+                name: "exclusions"
+                widget: "list"
+                required: false
+                field: { label: "Item", name: "item", widget: "text" }
+              - { label: "Small print", name: "footnote", widget: "text", required: false }
 
   - name: "gallery"
     label: "Photo Gallery"

@@ -113,8 +113,9 @@ permalink: "/tours.html"
       <div>
         <span class="eyebrow">Special tour &middot; {{ tour.dateLabel }}</span>
         <h2>{{ tour.name }}</h2>
+        {% if tour.price %}<p class="body-text" style="margin-top: 8px;">{{ tour.duration }}, from Ypres to Juno Beach, Vimy Ridge and the Netherlands. ${{ tour.price | currency }} CAD per person.</p>{% endif %}
       </div>
-      <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-ghost">Register Your Interest</a>
+      <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-primary">See the Full Tour</a>
     </div>
   </div>
 </section>

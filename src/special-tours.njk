@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Special Tours | Heroes and Heritage Tours"
-description: "Commemorative departures, planned as they're confirmed."
+description: "Set-date Canadian battlefield tours, including The Ultimate Canadian Battlefield Tour, 14 days from Ypres to Juno Beach, Vimy Ridge and the Netherlands in September 2027."
 activeNav: special-tours
 permalink: "/special-tours.html"
 ---
@@ -13,32 +13,26 @@ permalink: "/special-tours.html"
   <div class="container">
     <div class="hero-content">
       <span class="eyebrow">Special tours</span>
-      <h1>Commemorative departures on the horizon.</h1>
-      <p class="lede">Beyond our regular Western Front and Normandy tours, we run occasional commemorative departures tied to significant anniversaries. One is currently in the works.</p>
+      <h1>Longer journeys, on set dates.</h1>
+      <p class="lede">Alongside our weekly tours, we run a small number of special departures that cover more ground and more history.</p>
     </div>
   </div>
 </header>
 
 <section class="section">
   <div class="container">
-    <div class="tours-grid" data-reveal>
-      {% for tour in specialTours %}
-      <article class="tour-card">
-        <a href="/special-tours/{{ tour.slug }}.html" class="tour-card-media">
-          <img src="{{ tour.heroImage }}" alt="{{ tour.heroAlt }}" width="800" height="600">
-          <span class="tour-card-badge tour-card-badge--combo">Coming Soon</span>
-        </a>
-        <div class="tour-card-body">
-          <h3><a href="/special-tours/{{ tour.slug }}.html">{{ tour.name }}</a></h3>
-          <div class="tour-card-meta"><span>{{ tour.dateLabel }}</span></div>
-          <p class="tour-card-desc">{{ tour.summary }}</p>
-          <div class="tour-card-footer">
-            <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-ghost btn-sm">Learn more</a>
-          </div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
+    {% for tour in specialTours %}
+    <article class="feature-tour" data-reveal>
+      <a href="/special-tours/{{ tour.slug }}.html" class="feature-tour-media"><img src="{{ tour.heroImage }}" alt="{{ tour.heroAlt }}" width="1200" height="800"></a>
+      <div class="feature-tour-body">
+        <span class="eyebrow">{{ tour.dateLabel }}</span>
+        <h2><a href="/special-tours/{{ tour.slug }}.html">{{ tour.name }}</a></h2>
+        <p class="body-text">{{ tour.summary }}</p>
+        {% if tour.price %}<p class="feature-tour-facts"><strong>${{ tour.price | currency }} CAD</strong> per person, land only &middot; {{ tour.duration }}</p>{% endif %}
+        <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-primary">See the Full Tour</a>
+      </div>
+    </article>
+    {% endfor %}
   </div>
 </section>
 
