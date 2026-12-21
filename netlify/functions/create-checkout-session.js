@@ -76,6 +76,9 @@ exports.handler = async (event) => {
   const today = new Date();
   today.setHours(0, 0, 0, 0);
   const daysUntilTour = Math.round((parsedDate - today) / 86400000);
+  if (tour.minNoticeDays && daysUntilTour < tour.minNoticeDays) {
+    return { statusCode: 400, body: `This tour needs at least ${tour.minNoticeDays} days' notice. Please choose a later date or contact us.` };
+  }
   const fullPaymentRequired = daysUntilTour < 21;
   const deposit = fullPaymentRequired ? subtotal : Math.round(subtotal * 0.3);
 

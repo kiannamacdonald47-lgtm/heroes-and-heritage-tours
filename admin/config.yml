@@ -122,6 +122,7 @@ collections:
                   - { label: "Thursday", value: 4 }
                   - { label: "Friday", value: 5 }
                   - { label: "Saturday", value: 6 }
+              - { label: "Minimum notice for online bookings, in days (leave blank for none)", name: "minNoticeDays", widget: "number", value_type: "int", required: false }
               - { label: "Also available departing from Paris (+$100 CAD flat, calculated automatically)", name: "parisAvailable", widget: "boolean", default: false, required: false }
               - label: "Days it runs from PARIS ONLY (leave empty to use the same days as the Arras schedule above)"
                 name: "parisRunDays"

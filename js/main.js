@@ -247,7 +247,7 @@ if (bookingForm) {
   const TOURS = {};
   const RUN_DAYS = {};
   TOUR_LIST.forEach((t) => {
-    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [], otherDaysOnRequest: /on request/i.test(t.scheduleFull || "") };
+    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [], minNoticeDays: t.minNoticeDays || 0, otherDaysOnRequest: /on request/i.test(t.scheduleFull || "") };
     RUN_DAYS[t.slug] = t.runDays;
   });
 
@@ -495,7 +495,9 @@ if (bookingForm) {
       for (let d = 1; d <= daysInMonth; d++) {
         const date = new Date(viewYear, viewMonth, d);
         const iso = `${viewYear}-${String(viewMonth + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
-        const isPast = date < today;
+        const earliest = new Date(today);
+        earliest.setDate(earliest.getDate() + ((tour && tour.minNoticeDays) || 0));
+        const isPast = date < earliest;
         const isClosedDate = closedDates.includes(iso);
         const onSchedule = (tour && tour.fixedDates && tour.fixedDates.length)
           ? tour.fixedDates.includes(iso)
