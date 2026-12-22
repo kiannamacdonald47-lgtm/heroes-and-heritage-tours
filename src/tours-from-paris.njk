@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Canadian Battlefield Tours from Paris | Heroes and Heritage Tours"
-description: "Vimy Ridge, Flanders Fields, and Canada's Hundred Days: Canadian First World War battlefield tours departing central Paris, 7:30 AM from Gare du Nord."
+description: "Vimy Ridge and the Somme in one day: a Canadian First World War battlefield tour departing central Paris, 7:30 AM from Gare du Nord."
 activeNav: tours
 permalink: "/tours-from-paris.html"
 ---
@@ -14,7 +14,7 @@ permalink: "/tours-from-paris.html"
     <div class="hero-content">
       <span class="eyebrow">Departing from Paris</span>
       <h1>Canadian Battlefield Tours from Paris.</h1>
-      <p class="lede">Vimy Ridge, Flanders Fields, and Canada's Hundred Days, all reachable in a single day from central Paris: a 7:30 AM departure from Gare du Nord, a $100 CAD supplement on top of our Arras pricing, and a battlefield guide waiting for you the moment you step off the train in Arras.</p>
+      <p class="lede">Vimy Ridge and the Somme, reachable in a single day from central Paris: a 7:30 AM departure from Gare du Nord, a $100 CAD supplement on top of our Arras pricing, and a battlefield guide waiting for you the moment you step off the train in Arras.</p>
     </div>
   </div>
 </header>
@@ -31,7 +31,7 @@ permalink: "/tours-from-paris.html"
       <ul class="info-panel-list">
         <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Meet at Paris Gare du Nord Train Station at 7:30 AM for the morning TGV to Arras. Your battlefield guide meets you at the main entrance of Arras station the moment you arrive.</li>
         <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>A flat $100 CAD supplement is added to our usual Arras pricing, to cover the return TGV fare and the earlier start.</li>
-        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Vimy Ridge &amp; The Somme and Canada's Hundred Days run from Paris on the same days they run from Arras. Flanders Fields &amp; Passchendaele runs Tuesdays only from Paris.</li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Vimy Ridge &amp; The Somme runs from Paris on the same days it runs from Arras: Sundays and Tuesdays.</li>
         <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>You'll return to Paris Gare du Nord by approximately 8:00 PM the same day.</li>
       </ul>
       <p class="body-text" style="font-size: 14px;">Every tour includes an expert, English-speaking Western Front guide, a comfortable air-conditioned minibus once in Arras, and all entry fees. Prices are quoted in CAD.</p>
@@ -43,13 +43,12 @@ permalink: "/tours-from-paris.html"
   <div class="container">
     <div class="section-head" data-reveal>
       <span class="eyebrow">Choose your tour</span>
-      <h2>Three ways to walk in their footsteps from Paris.</h2>
+      <h2>Walk in their footsteps from Paris.</h2>
     </div>
 
     {% set parisTourDescriptions = {
       "vimy-to-victory": "Beaumont-Hamel, Courcelette and Vimy Ridge, on a full-day battlefield tour reachable in one trip from central Paris.",
-      "in-flanders-fields": "Ypres and Passchendaele, including Essex Farm, Tyne Cot and the Passchendaele Museum, reachable in one trip from central Paris.",
-      "somme-front": "The Canadian Corps' advance from Arras to Cambrai, including the Drocourt-Quéant Line and Canal du Nord, reachable in one trip from central Paris."
+      "in-flanders-fields": "Ypres and Passchendaele, including Essex Farm, Tyne Cot and the Passchendaele Museum, reachable in one trip from central Paris."
     } %}
     {% set parisTours = [] %}
     {% for tour in tours %}{% if tour.parisAvailable %}{% set noop = parisTours.push(tour) %}{% endif %}{% endfor %}

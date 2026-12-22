@@ -1,11 +1,13 @@
 ---
 layout: base.njk
 title: "All Battlefield Tours | Heroes and Heritage Tours"
-description: "Every Western Front and Normandy tour we run: Vimy to Victory, In Flanders Fields, The Bloody Somme, Juno Beach, Dieppe, and our multi-day Canadian and Normandy journeys."
+description: "Every Western Front and Normandy tour we run: Vimy Ridge and the Somme, Flanders Fields and Passchendaele, Juno Beach, Dieppe, and our multi-day Canadian journeys."
 activeNav: tours
 permalink: "/tours.html"
 ---
 {% from "partials/macros.njk" import tourCard %}
+{# Day tours shown first, in this order. Any other day tour follows; Vimy 110 has its own banner. #}
+{% set featuredDaySlugs = ["vimy-to-victory", "juno-beach-bayeux", "dieppe-raid"] %}
 
 <header class="hero hero--compact">
   <div class="hero-media">
@@ -13,90 +15,114 @@ permalink: "/tours.html"
   </div>
   <div class="container">
     <div class="hero-content">
-      <span class="eyebrow">Western Front tours</span>
+      <span class="eyebrow">Canadian battlefield tours</span>
       <h1>Many ways to walk in their footsteps.</h1>
-      <p class="lede">Every day tour departs from Arras and can be booked alone, or combined into a multi-day journey across the full Canadian story on the Western Front. All tours are led personally by our guide.</p>
+      <p class="lede">Spend a single day on the battlefields of the Western Front, Juno Beach or Dieppe, or take a multi-day journey through the Canadian story. Every tour is led by an expert guide.</p>
     </div>
   </div>
 </header>
+
+{% for tour in tours %}{% if tour.slug == "vimy-110-day-tour" %}
+<section class="event-section" aria-labelledby="eventBannerTitle">
+  <div class="container">
+  <div class="event-banner">
+  <img class="event-banner-img" src="/photos/vimy/vimy-new-4.jpg" alt="The Canadian National Vimy Memorial lit up at night" width="1800" height="1351">
+    <div class="event-banner-content">
+      <span class="event-banner-label">One day only &middot; April 9, 2027</span>
+      <h2 id="eventBannerTitle">Vimy 110 Anniversary</h2>
+      <p>Follow the Canadian Corps behind the lines in the morning, then stand at Vimy Ridge for Canada's official 3:00 PM ceremony. Ceremony reservation and transport from {{ tour.departureCity }} included.</p>
+      <div class="event-banner-actions">
+        <a href="/booking/?tour={{ tour.slug }}" class="btn btn-primary btn-lg">Reserve Your Place</a>
+        <a href="/tours/{{ tour.slug }}.html" class="event-banner-link">See the full day</a>
+      </div>
+      <p class="event-banner-note"><strong>${{ tour.price | currency }} CAD</strong> per person &middot; Book by March 1, 2027</p>
+    </div>
+  </div>
+  </div>
+</section>
+{% endif %}{% endfor %}
 
 <section class="section" id="dayTours">
   <div class="container">
     <div class="section-head" data-reveal>
       <span class="eyebrow">Day tours</span>
-      <h2>Choose a single day, or combine all three.</h2>
+      <h2>One day on the battlefields.</h2>
     </div>
-
-    <div class="tours-grid" data-reveal>
-      {% for tour in tours %}{% if not tour.combo and not tour.normandyRegion %}{{ tourCard(tour) }}{% endif %}{% endfor %}
+    <div class="tours-grid tours-grid--rows" data-reveal>
+      {% for slug in featuredDaySlugs %}{% for tour in tours %}{% if tour.slug == slug %}{{ tourCard(tour) }}{% endif %}{% endfor %}{% endfor %}
+      {% for tour in tours %}{% if not tour.combo and tour.slug not in featuredDaySlugs and tour.slug != "vimy-110-day-tour" %}{{ tourCard(tour) }}{% endif %}{% endfor %}
     </div>
   </div>
 </section>
 
-<section class="section section--alt">
+<section class="section section--dark section--tight">
+  <div class="container">
+    <figure class="review-band" data-reveal>
+      <blockquote>&ldquo;Our guide was waiting for us and had discovered where my uncle was killed, showed us the footsteps he walked, where he waited for battle orders&hellip; Our family is so grateful.&rdquo;</blockquote>
+      <figcaption>{{ testimonials[4].name }}, {{ testimonials[4].role | lower }} <a href="/testimonials.html">Read more reviews</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--alt" id="multiDay">
   <div class="container">
     <div class="section-head" data-reveal>
       <span class="eyebrow">Multi-day tours</span>
       <h2>The complete Canadian story.</h2>
-      <p class="lede">Our two most popular day tours, or all three, combined into one seamless journey, with accommodation recommendations in the old town of Arras.</p>
+      <p class="lede">Two days across the Western Front, or five days from Flanders to the Normandy beaches.</p>
     </div>
-
-    <div class="tours-grid" data-reveal>
-      {% for tour in tours %}{% if tour.combo and not tour.normandyRegion %}{{ tourCard(tour) }}{% endif %}{% endfor %}
-    </div>
-
-    <div class="info-panel" style="position: static; margin-top: var(--space-5); max-width: 760px;" data-reveal>
-      <h3>Every tour includes</h3>
-      <ul class="info-panel-list">
-        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>An expert, English-speaking Western Front guide</li>
-        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>A comfortable, air-conditioned 8/9 seat minibus</li>
-        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Pick-up and drop-off at Arras Train Station or your Arras accommodation</li>
-        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>All entry fees</li>
-      </ul>
-      <p class="body-text" style="font-size: 14px;">Prices are quoted in CAD. Itineraries may be varied by consensus of the guests travelling on the day. Customised and private tours are available on request; <a href="/contact.html" style="color: var(--red); font-weight: 600;">get in touch</a>.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="normandy">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <span class="eyebrow">Normandy</span>
-      <h2>Juno Beach, Dieppe, and the D-Day landing beaches.</h2>
-      <p class="lede">From single-day tours of Juno Beach and Dieppe to multi-day journeys across the full American, British and Canadian D-Day story.</p>
-    </div>
-
-    <div class="tours-grid" data-reveal>
-      {% for tour in tours %}{% if tour.normandyRegion %}{{ tourCard(tour) }}{% endif %}{% endfor %}
-    </div>
-
-    <div style="text-align: center; margin-top: var(--space-5);">
-      <a href="/normandy.html" class="btn btn-primary">See All Normandy Tours</a>
-    </div>
-  </div>
-</section>
-
-<section class="section section--alt">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <span class="eyebrow">Looking for something else?</span>
-      <h2>After a commemorative departure?</h2>
-    </div>
-
-    <div class="tours-grid" data-reveal>
-      <article class="tour-card">
-        <a href="/special-tours.html" class="tour-card-media">
-          <img src="/photos/vimy/vimy-cover.jpg" alt="The Canadian National Vimy Memorial against a blue sky" width="800" height="600">
-          <span class="tour-card-badge tour-card-badge--combo">Coming Soon</span>
-        </a>
-        <div class="tour-card-body">
-          <h3><a href="/special-tours.html">Special Tours</a></h3>
-          <p class="tour-card-desc">Commemorative departures, planned as they're confirmed.</p>
+    {% set routes = {
+      "signature-2-day": ["Arras", "The Somme", "Vimy Ridge", "Ypres", "Passchendaele"],
+      "western-front-normandy-5day": ["Passchendaele", "Vimy Ridge", "Dieppe", "Pegasus Bridge", "Juno Beach"]
+    } %}
+    <div class="journeys" data-reveal>
+      {% for tour in tours %}{% if tour.combo and not tour.normandyRegion %}
+      <article class="journey-card">
+        <a href="/tours/{{ tour.slug }}.html" class="journey-card-media"><img src="{{ tour.cardImage }}" alt="{{ tour.cardAlt }}" width="1200" height="750"><span class="tour-card-badge tour-card-badge--combo">{{ tour.duration }}</span></a>
+        <div class="journey-card-body">
+          <h3><a href="/tours/{{ tour.slug }}.html">{{ tour.shortName }}</a></h3>
+          {% if routes[tour.slug] %}<ol class="journey-route" aria-label="Main stops">{% for stop in routes[tour.slug] %}<li>{{ stop }}</li>{% endfor %}</ol>{% endif %}
+          <p class="tour-card-desc">{{ tour.cardDesc }}</p>
+          <p class="journey-card-when">{{ tour.schedule }} &middot; Departs {{ tour.departureCity }}</p>
           <div class="tour-card-footer">
-            <a href="/special-tours.html" class="btn btn-ghost btn-sm">Learn more</a>
+            <div class="tour-card-price"><span class="amount">${{ tour.price | currency }}</span><span class="unit">CAD / person</span></div>
+            <a href="/tours/{{ tour.slug }}.html" class="btn btn-primary">See the Itinerary</a>
           </div>
         </div>
       </article>
+      {% endif %}{% endfor %}
+    </div>
+
+    <div class="included" data-reveal>
+      <h3>Every tour includes</h3>
+      <ul>
+        <li>An expert battlefield guide</li>
+        <li>Comfortable, air-conditioned transport</li>
+        <li>Pick-up and drop-off in your departure town</li>
+        <li>All scheduled entry fees</li>
+      </ul>
+      <p>Prices are in CAD. Private and customised tours are available on request; <a href="/contact.html">get in touch</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="specialTours">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Special tours</span>
+      <h2>Fourteen days, two world wars.</h2>
+    </div>
+    <div data-reveal>
+      {% for tour in specialTours %}
+      <div class="special-strip">
+        <div>
+          <p class="special-strip-date">{{ tour.dateLabel }}</p>
+          <h3>{{ tour.name }}</h3>
+          {% if tour.price %}<p>{{ tour.duration }} &middot; ${{ tour.price | currency }} CAD per person, land only</p>{% endif %}
+        </div>
+        <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-ghost" aria-label="See {{ tour.name }}">See the Tour</a>
+      </div>
+      {% endfor %}
     </div>
   </div>
 </section>

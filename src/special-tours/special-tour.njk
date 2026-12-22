@@ -17,12 +17,95 @@ eleventyComputed:
   </div>
   <div class="container">
     <div class="hero-content">
-      <span class="eyebrow">Special tour · {{ tour.dateLabel }} · Coming soon</span>
+      <span class="eyebrow">Special tour · {{ tour.dateLabel }} {% if tour.chapters %}· {{ tour.duration }}{% else %}· Coming soon{% endif %}</span>
       <h1>{{ tour.name }}</h1>
+      {% if tour.tagline %}<p class="lede">{{ tour.tagline }}</p>{% endif %}
     </div>
   </div>
 </header>
 
+{% if tour.chapters %}
+{% set tick %}<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endset %}
+<section class="section">
+  <div class="container">
+    <p class="mono-label" style="margin-bottom: var(--space-4);"><a href="/index.html" style="color: inherit;">Home</a> / <a href="/special-tours.html" style="color: inherit;">Special Tours</a> / {{ tour.name }}</p>
+    <div class="tour-layout">
+      <div class="stack" style="gap: var(--space-4);">
+        {% for p in tour.intro %}<p class="body-text">{{ p }}</p>{% endfor %}
+        {% if tour.mapImage %}
+        <figure class="route-map">
+          <img src="{{ tour.mapImage }}" alt="{{ tour.mapAlt }}" width="1110" height="796">
+          <figcaption>Red: overnight stops, with the number of nights. Gold: key sites.</figcaption>
+        </figure>
+        {% endif %}
+      </div>
+      <aside class="info-panel">
+        <div class="info-panel-price"><span class="amount">${{ tour.price | currency }}</span> <span class="unit">CAD / person</span></div>
+        <ul class="info-panel-list">
+          <li>{{ tick | safe }}{{ tour.dateLabel }}</li>
+          <li>{{ tick | safe }}{{ tour.startEnd }}</li>
+          <li>{{ tick | safe }}Flights not included</li>
+          <li>{{ tick | safe }}{{ tour.groupSize }}</li>
+        </ul>
+        <div class="info-panel-days"><strong>${{ tour.deposit | currency }} deposit (30%)</strong><span>Balance of ${{ tour.balance | currency }} due {{ tour.balanceDue }}</span></div>
+        <a href="/contact.html?tour={{ tour.slug }}" class="btn btn-primary btn-block btn-lg">Request a Place</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Day by day</span><h2>The route.</h2></div>
+    {% for chapter in tour.chapters %}
+    <div class="chapter">
+      <h3>{{ chapter.title }} <span>{% if chapter.days.length > 1 %}Days {{ chapter.days[0].day }}–{{ chapter.days[chapter.days.length - 1].day }}{% else %}Day {{ chapter.days[0].day }}{% endif %}</span></h3>
+      {% if chapter.photos.length %}
+      <div class="chapter-photos">{% for img in chapter.photos %}<img src="{{ img.src }}" alt="{{ img.alt }}" loading="lazy" width="800" height="600">{% endfor %}</div>
+      {% endif %}
+      {% for d in chapter.days %}
+      <div class="chapter-day">
+        <div class="chapter-day-when"><strong>Day {{ d.day }}</strong><span>{{ d.date }}</span></div>
+        <div>
+          <h4>{{ d.heading }}</h4>
+          <p>{{ d.text }}</p>
+          {% if d.overnight %}<p class="chapter-day-night">Overnight: {{ d.overnight }}</p>{% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="tour-terms">
+      <div><h3>Included</h3><ul class="info-panel-list">{% for x in tour.inclusions %}<li>{{ tick | safe }}{{ x }}</li>{% endfor %}</ul></div>
+      <div><h3>Not included</h3><ul class="plain-list">{% for x in tour.exclusions %}<li>{{ x }}</li>{% endfor %}</ul></div>
+      <div><h3>Price per person</h3>
+        <table class="price-table"><tbody>
+          <tr><th scope="row">Tour, sharing a room</th><td>${{ tour.price | currency }}</td></tr>
+          <tr><th scope="row">Deposit, due on booking</th><td>${{ tour.deposit | currency }}</td></tr>
+          <tr><th scope="row">Balance, due {{ tour.balanceDue }}</th><td>${{ tour.balance | currency }}</td></tr>
+          <tr><th scope="row">Single room, optional</th><td>about ${{ tour.singleSupplement | currency }}</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+    <p class="body-text" style="font-size: 15px; margin-top: var(--space-4); max-width: 80ch;">{{ tour.footnote }} See our <a href="/terms.html" style="color: var(--red); font-weight: 600;">terms</a>.</p>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Join us, {{ tour.dateLabel }}.</h2>
+      <p class="lede">{{ tour.status }}</p>
+      <a href="/contact.html?tour={{ tour.slug }}" class="btn btn-primary btn-lg">Request a Place</a>
+    </div>
+  </div>
+</section>
+{% else %}
 <section class="section">
   <div class="container container--text">
     <p class="mono-label" style="margin-bottom: var(--space-4);"><a href="/index.html" style="color: inherit;">Home</a> / <a href="/tours.html" style="color: inherit;">Tours</a> / {{ tour.name }}</p>
@@ -41,3 +124,4 @@ eleventyComputed:
     </div>
   </div>
 </section>
+{% endif %}

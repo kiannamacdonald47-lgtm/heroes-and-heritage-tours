@@ -241,15 +241,13 @@ if (bookingForm) {
   const TOUR_LIST = window.TOUR_DATA || [
     { slug: "vimy-to-victory", name: "Vimy to Victory Day Tour", price: 320, runDays: [2, 5, 0], departureCity: "Arras" },
     { slug: "in-flanders-fields", name: "In Flanders Fields Tour", price: 420, runDays: [1, 4], departureCity: "Arras" },
-    { slug: "somme-front", name: "The Somme Front Day Tour", price: 320, runDays: [3, 6], departureCity: "Arras" },
     { slug: "signature-2-day", name: "The Signature: 2 Day Canadian Tour", price: 740, runDays: [1, 4], departureCity: "Arras" },
-    { slug: "ultimate-3-day", name: "The Ultimate: 3 Day Canadian Tour", price: 1380, runDays: [1, 4], departureCity: "Arras" },
   ];
 
   const TOURS = {};
   const RUN_DAYS = {};
   TOUR_LIST.forEach((t) => {
-    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [] };
+    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [], minNoticeDays: t.minNoticeDays || 0, otherDaysOnRequest: /on request/i.test(t.scheduleFull || "") };
     RUN_DAYS[t.slug] = t.runDays;
   });
 
@@ -381,7 +379,7 @@ if (bookingForm) {
         ? `${tour.name} departs ${tour.departureCity} on ${formatDisplay(new Date(`${onlyDate}T00:00:00`))} only. This date is selected for you.`
         : (tour.fixedDates && tour.fixedDates.length)
         ? `${tour.name} runs on fixed departure dates from ${tour.departureCity}. Choose one on the calendar below.`
-        : `${tour.name} departs ${isParis ? "Paris" : tour.departureCity} every ${days}. Other days available on request; we'll confirm your exact date by email.`;
+        : `${tour.name} departs ${isParis ? "Paris" : tour.departureCity} every ${days}. ${tour.otherDaysOnRequest ? "Other days available on request; we'll" : "We'll"} confirm your exact date by email.`;
     }
   };
 
@@ -497,7 +495,9 @@ if (bookingForm) {
       for (let d = 1; d <= daysInMonth; d++) {
         const date = new Date(viewYear, viewMonth, d);
         const iso = `${viewYear}-${String(viewMonth + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
-        const isPast = date < today;
+        const earliest = new Date(today);
+        earliest.setDate(earliest.getDate() + ((tour && tour.minNoticeDays) || 0));
+        const isPast = date < earliest;
         const isClosedDate = closedDates.includes(iso);
         const onSchedule = (tour && tour.fixedDates && tour.fixedDates.length)
           ? tour.fixedDates.includes(iso)
