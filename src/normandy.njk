@@ -27,12 +27,28 @@ permalink: "/normandy.html"
       <h2>Explore Juno Beach or Dieppe in a single unforgettable day.</h2>
     </div>
 
-    <div class="tours-grid" data-reveal>
+    <div class="tours-grid tours-grid--rows" data-reveal>
       {% for tour in tours %}{% if tour.normandyRegion and not tour.combo %}{{ tourCard(tour) }}{% endif %}{% endfor %}
     </div>
   </div>
 </section>
 
+<section class="section section--dark section--tight">
+  <div class="container">
+    <figure class="review-band" data-reveal>
+      <blockquote>&ldquo;He brought my Great Grandfather's war experience to life, and completed my own journey with an emotional trip to my Great Uncle's gravesite.&rdquo;</blockquote>
+      <figcaption>{{ testimonials[3].name }}, {{ testimonials[3].role | lower }} <a href="/testimonials.html">Read more reviews</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+{% set journeyDays = [
+  { day: "Monday", place: "Flanders & Passchendaele", text: "Passchendaele, Essex Farm and the Last Post at the Menin Gate.", img: "/photos/normandy5day/thumbs/normandy5day-05.jpg", alt: "The Menin Gate in Ypres lit up at night" },
+  { day: "Tuesday", place: "The Somme & Vimy Ridge", text: "Beaumont-Hamel, Courcelette and the Canadian National Vimy Memorial.", img: "/photos/normandy5day/thumbs/normandy5day-04.jpg", alt: "The twin pylons of the Canadian National Vimy Memorial" },
+  { day: "Wednesday", place: "The Dieppe Raid", text: "Blue Beach at Puys, Green Beach and the Pourville battlefield.", img: "/photos/dieppe/thumbs/dieppe-cover.jpg", alt: "The beach, seafront and town of Dieppe seen from the clifftop" },
+  { day: "Thursday", place: "Airborne D-Day", text: "Varaville, Pegasus Bridge and a free afternoon in Bayeux.", img: "/photos/normandy5day/thumbs/normandy5day-06.jpg", alt: "Pegasus Bridge in Normandy", pos: "100% 50%" },
+  { day: "Friday", place: "Juno Beach to Caen", text: "The landing beaches, Bény-sur-Mer cemetery and the Abbaye d’Ardenne.", img: "/photos/juno-bayeux/thumbs/juno-bayeux-03.jpg", alt: "Bény-sur-Mer Canadian War Cemetery" }
+] %}
 <section class="section section--alt" id="multiDay">
   <div class="container">
     <div class="section-head" data-reveal>
@@ -41,12 +57,44 @@ permalink: "/normandy.html"
       <p class="lede">Follow the Canadian story through both world wars in one five-day journey.</p>
     </div>
 
-    {% set multiDaySlugs = ["western-front-normandy-5day"] %}
-    {% set multiDayTours = [] %}
-    {% for tour in tours %}{% if tour.slug in multiDaySlugs %}{% set noop = multiDayTours.push(tour) %}{% endif %}{% endfor %}
-    <div class="tours-grid" data-reveal>
-      {% for tour in multiDayTours %}{{ tourCard(tour) }}{% endfor %}
-    </div>
+    {% for tour in tours %}{% if tour.slug == "western-front-normandy-5day" %}
+    <article class="feature-tour" data-reveal>
+      <a href="/tours/{{ tour.slug }}.html" class="feature-tour-media">
+        <img src="/photos/juno-bayeux/juno-bayeux-02.jpg" alt="A guide leading guests through the D-Day story at the Juno Beach Centre" width="1800" height="1350" loading="lazy">
+        <span class="tour-card-badge tour-card-badge--combo">{{ tour.badge }}</span>
+      </a>
+      <div class="feature-tour-body">
+        <h3 class="h2"><a href="/tours/{{ tour.slug }}.html">Western Front &amp; Normandy</a></h3>
+        <p class="body-text">{{ tour.cardDesc }}</p>
+        <ul class="plain-list plain-list--ticks">
+          <li>{{ tour.schedule }} from {{ tour.departureCity }}, finishing in Bayeux on Friday</li>
+          <li>Four nights' accommodation: Arras, Dieppe and Bayeux</li>
+          <li>Four breakfasts, one lunch and a group dinner</li>
+          <li>All scheduled admission fees</li>
+          <li>No single supplement for solo travellers</li>
+        </ul>
+        <div class="tour-card-price"><span class="amount amount--lg">${{ tour.price | currency }}</span><span class="unit">CAD / person</span></div>
+        <div class="hero-actions">
+          <a href="/tours/{{ tour.slug }}.html" class="btn btn-primary">See the Itinerary</a>
+          <a href="/booking/?tour={{ tour.slug }}" class="btn btn-ghost">Choose a Date</a>
+        </div>
+      </div>
+    </article>
+    {% endif %}{% endfor %}
+
+    <h3 class="day-strip-title" data-reveal>Your five days</h3>
+    <ol class="day-strip" data-reveal>
+      {% for d in journeyDays %}
+      <li>
+        <img src="{{ d.img }}" alt="{{ d.alt }}"{% if d.pos %} style="object-position: {{ d.pos }}"{% endif %} loading="lazy">
+        <div>
+          <span class="day-strip-when">{{ d.day }}</span>
+          <h4>{{ d.place }}</h4>
+          <p>{{ d.text }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
   </div>
 </section>
 
