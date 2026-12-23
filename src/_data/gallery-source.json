@@ -3,6 +3,13 @@
     {
       "tour": "vimy",
       "label": "Vimy Ridge",
+      "full": "/photos/guests/vimy-flags.jpg",
+      "thumb": "/photos/guests/thumbs/vimy-flags.jpg",
+      "alt": "The Canadian and French flags flying in front of the Vimy Memorial"
+    },
+    {
+      "tour": "vimy",
+      "label": "Vimy Ridge",
       "full": "/photos/guests/vimy-trench-group.jpg",
       "thumb": "/photos/guests/thumbs/vimy-trench-group.jpg",
       "alt": "A group walking through the preserved Canadian front-line trenches at Vimy Ridge"
