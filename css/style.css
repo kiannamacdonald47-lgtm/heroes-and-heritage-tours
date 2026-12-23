@@ -2090,8 +2090,9 @@ html.js [data-reveal="true"] {
 }
 @media (min-width: 980px) { .gallery-grid--thirds { grid-template-columns: repeat(3, 1fr); } }
 
-/* Why Travel With Us: photo features with captions */
+/* Why Travel With Us: captioned photo pair */
 .guide-feature-photo { margin: 0; min-width: 0; }
 .guide-feature-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
 .guide-feature-photo figcaption { margin-top: 12px; font-size: 16px; line-height: 1.45; font-weight: 600; color: var(--foreground-muted); }
-@media (min-width: 900px) { .guide-feature--flip .guide-feature-photo { order: 2; } }
+.guide-pair { display: grid; gap: var(--space-4); }
+@media (min-width: 700px) { .guide-pair { grid-template-columns: 1fr 1fr; } }

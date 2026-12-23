@@ -44,17 +44,17 @@ permalink: "/why-travel-with-us.html"
   </div>
 </section>
 
-<section class="section">
+<section class="section section--tight">
   <div class="container">
-    <div class="two-col-media guide-feature guide-feature--flip" data-reveal>
+    <div class="guide-pair" data-reveal>
       <figure class="guide-feature-photo">
         <img src="{{ guide.lectureImage }}" alt="{{ guide.lectureAlt }}" loading="lazy">
         <figcaption>{{ guide.lectureCaption }}</figcaption>
       </figure>
-      <div class="stack" style="gap: var(--space-2);">
-        <h2>{{ guide.lectureHeading }}</h2>
-        <p class="body-text">{{ guide.lectureParagraph }}</p>
-      </div>
+      <figure class="guide-feature-photo">
+        <img src="{{ guide.rutherfordImage }}" alt="{{ guide.rutherfordAlt }}" loading="lazy">
+        <figcaption>{{ guide.rutherfordCaption }}</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -75,22 +75,6 @@ permalink: "/why-travel-with-us.html"
 
 <section class="section">
   <div class="container">
-    <div class="two-col-media guide-feature" data-reveal>
-      <figure class="guide-feature-photo">
-        <img src="{{ guide.rutherfordImage }}" alt="{{ guide.rutherfordAlt }}" loading="lazy">
-        <figcaption>{{ guide.rutherfordCaption }}</figcaption>
-      </figure>
-      <div class="stack" style="gap: var(--space-2);">
-        <h2>{{ guide.rutherfordHeading }}</h2>
-        {% for p in guide.rutherfordParagraphs %}<p class="body-text">{{ p }}</p>
-        {% endfor %}
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section--alt">
-  <div class="container">
     <div class="guide-story" data-reveal>
       <div class="guide-photo">
         <figure><img src="{{ guide.portraitImage }}" alt="{{ guide.portraitAlt }}" width="828" height="1036"><figcaption>{{ guide.portraitCaption }}</figcaption></figure>
@@ -109,7 +93,7 @@ permalink: "/why-travel-with-us.html"
   </div>
 </section>
 
-<section class="section">
+<section class="section section--alt">
   <div class="container">
     <div class="section-head" data-reveal>
       <h2>In the words of historians, soldiers and guests.</h2>

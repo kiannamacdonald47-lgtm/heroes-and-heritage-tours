@@ -254,13 +254,9 @@ collections:
         fields:
           - { label: "Guide's Name", name: "name", widget: "string" }
           - { label: "Hero Background Image", name: "heroImage", widget: "image" }
-          - { label: "Lecture Section Heading", name: "lectureHeading", widget: "string" }
-          - { label: "Lecture Section Text", name: "lectureParagraph", widget: "text" }
           - { label: "Lecture Photo", name: "lectureImage", widget: "image" }
           - { label: "Lecture Photo Description", name: "lectureAlt", widget: "string" }
           - { label: "Lecture Photo Caption", name: "lectureCaption", widget: "string" }
-          - { label: "Rutherford Section Heading", name: "rutherfordHeading", widget: "string" }
-          - { label: "Rutherford Section Paragraphs", name: "rutherfordParagraphs", widget: "list", field: { label: "Paragraph", name: "paragraph", widget: "text" } }
           - { label: "Rutherford Photo", name: "rutherfordImage", widget: "image" }
           - { label: "Rutherford Photo Description", name: "rutherfordAlt", widget: "string" }
           - { label: "Rutherford Photo Caption", name: "rutherfordCaption", widget: "string" }
