@@ -101,10 +101,10 @@
     "Whether you are following a relative, discovering Canada's wartime story, or visiting these battlefields for the first time, our tours are designed to be informative, personal and unforgettable."
   ],
   "heroTrustLine": "Small groups · Expert Canadian guide · Departures across France and Belgium",
-  "heroLede": "Expert-led battlefield tours through the Western Front and Normandy, created for travellers who want to understand the people, places and stories that shaped Canada.",
+  "heroLede": "Walk Vimy Ridge, the Somme and Juno Beach with Joe MacDonald, a Canadian guide based in France. Small groups, with day tours from $300 CAD.",
   "familyTeaserAlt": "A guest places a Canadian flag at her relative's grave in a Commonwealth war cemetery",
   "introHeading": "More Than a Battlefield Tour",
-  "emailCaptureText": "Receive new tour dates, special departures, battlefield stories and travel-planning advice from Heroes and Heritage Tours.",
+  "emailCaptureText": "Get new tour dates and travel-planning advice by email.",
   "popularTourSlugs": [
     "vimy-to-victory",
     "juno-beach-bayeux",
@@ -112,7 +112,7 @@
   ],
   "emailCaptureHeading": "Planning a Trip to France or Belgium?",
   "introImageAlt": "Archival photograph of Canadian soldiers crossing duckboards through the Passchendaele mud",
-  "familyTeaserParagraph": "Send us your relative's name, and we'll research their service record, the battles they fought in, and the exact ground they stood on, then build it into your tour. Families have found gravesites, uncovered medical histories, and walked the paths their great-grandfathers walked over a century ago.",
+  "familyTeaserParagraph": "Send us your relative's name. We'll research their service record and the battles they fought in, then take you to the ground they stood on.",
   "remembranceImage": "/photos/web/somme-somme-18.jpg",
   "heroSlides": [
     {
@@ -136,5 +136,5 @@
       "alt": "Wild poppies growing among rusted battlefield wire"
     }
   ],
-  "heroTitle": "Walk in the Footsteps of Canada's Heroes."
+  "heroTitle": "Canadian battlefield tours in France and Belgium"
 }

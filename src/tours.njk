@@ -15,8 +15,7 @@ permalink: "/tours.html"
   </div>
   <div class="container">
     <div class="hero-content">
-      <span class="eyebrow">Canadian battlefield tours</span>
-      <h1>Many ways to walk in their footsteps.</h1>
+      <h1>Canadian battlefield tours</h1>
       <p class="lede">Spend a single day on the battlefields of the Western Front, Juno Beach or Dieppe, or take a multi-day journey through the Canadian story. Every tour is led by an expert guide.</p>
     </div>
   </div>
@@ -27,8 +26,7 @@ permalink: "/tours.html"
 <section class="section" id="dayTours">
   <div class="container">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">Day tours</span>
-      <h2>One day on the battlefields.</h2>
+      <h2>Day tours</h2>
     </div>
     <div class="tours-grid tours-grid--rows" data-reveal>
       {% for slug in featuredDaySlugs %}{% for tour in tours %}{% if tour.slug == slug %}{{ tourCard(tour) }}{% endif %}{% endfor %}{% endfor %}
@@ -49,8 +47,7 @@ permalink: "/tours.html"
 <section class="section section--alt" id="multiDay">
   <div class="container">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">Multi-day tours</span>
-      <h2>The complete Canadian story.</h2>
+      <h2>Multi-day tours</h2>
       <p class="lede">Two days across the Western Front, or five days from Flanders to the Normandy beaches.</p>
     </div>
     {% set routes = {
@@ -92,8 +89,7 @@ permalink: "/tours.html"
 <section class="section" id="specialTours">
   <div class="container">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">Special tours</span>
-      <h2>Fourteen days, two world wars.</h2>
+      <h2>Fourteen-day special tours</h2>
     </div>
 {% include "partials/special-strips.njk" %}
   </div>

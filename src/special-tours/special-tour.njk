@@ -56,7 +56,7 @@ eleventyComputed:
 
 <section class="section section--alt">
   <div class="container">
-    <div class="section-head"><span class="eyebrow">Day by day</span><h2>The route.</h2></div>
+    <div class="section-head"><h2>Day by day</h2></div>
     {% for chapter in tour.chapters %}
     <div class="chapter">
       <h3>{{ chapter.title }} <span>{% if chapter.days.length > 1 %}Days {{ chapter.days[0].day }}–{{ chapter.days[chapter.days.length - 1].day }}{% else %}Day {{ chapter.days[0].day }}{% endif %}</span></h3>
