@@ -2072,3 +2072,19 @@ html.js [data-reveal="true"] {
 .discount-fields legend { float: left; width: 100%; padding: 0; font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; }
 .discount-fields > p { clear: both; margin: 4px 0 var(--space-2); font-size: 15px; line-height: 1.5; color: var(--foreground-muted); }
 .booking-summary-row[hidden] { display: none; }
+/* Keep booking fields inside the form on narrow phones */
+#bookingForm .form-grid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 700px) { #bookingForm .form-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+#bookingForm .form-field { min-width: 0; }
+#bookingForm input:not([type="radio"]):not([type="checkbox"]), #bookingForm select { width: 100%; min-width: 0; }
+.booking-summary-row { gap: var(--space-2); }
+.booking-summary-row strong { text-align: right; }
+.booking-summary-total { gap: var(--space-2); }
+.booking-summary-total span:last-child { white-space: nowrap; }
+@media (max-width: 420px) {
+  #bookingForm .booking-calendar { padding: 12px 8px; }
+  #bookingForm .booking-calendar-grid, #bookingForm .booking-calendar-weekdays { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
+  #bookingForm .booking-calendar-day { width: 100%; min-width: 0; padding: 0; }
+  #bookingForm [data-step] > .hero-actions { flex-wrap: wrap; }
+  #bookingForm [data-step] > .hero-actions .btn { white-space: normal; max-width: 100%; }
+}
