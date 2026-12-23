@@ -37,19 +37,7 @@ eleventyComputed:
           {% endfor %}
 
           {% if tour.heritage %}
-          <div class="heritage-panel">
-            {% if tour.heritage == "both" %}
-            <h2 class="h3">Walk two sites of world importance</h2>
-            <p>This tour visits the only two National Historic Sites of Canada found outside the country. Both are also part of a UNESCO World Heritage listing.</p>
-            {% else %}
-            <h2 class="h3">A site of world importance</h2>
-            <p>Vimy is one of only two National Historic Sites of Canada found outside the country, and part of a UNESCO World Heritage listing.</p>
-            {% endif %}
-            <ul>
-              <li><strong>Canadian National Vimy Memorial</strong><span>National Historic Site of Canada</span><span>UNESCO World Heritage</span></li>
-              {% if tour.heritage == "both" %}<li><strong>Beaumont-Hamel Newfoundland Memorial, the Somme</strong><span>National Historic Site of Canada</span><span>UNESCO World Heritage</span></li>{% endif %}
-            </ul>
-          </div>
+          <p class="heritage-panel"><strong>UNESCO World Heritage</strong> {% if tour.heritage == "both" %}The Vimy and Beaumont-Hamel memorials are the only two National Historic Sites of Canada outside the country, and both are UNESCO listed.{% else %}The Vimy Memorial is UNESCO listed, and one of only two National Historic Sites of Canada outside the country.{% endif %}</p>
           {% endif %}
 
           <div class="itinerary">
@@ -81,14 +69,28 @@ eleventyComputed:
             {% endfor %}
           </div>
 
+          <div class="tour-included">
+            <h2 class="h3">What's included</h2>
+          <ul class="info-panel-list">
+            {% for item in tour.inclusions %}
+            <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ item }}</li>
+            {% endfor %}
+          </ul>
+          </div>
+
           <p class="body-text" style="font-size: 14px; color: var(--foreground-faint);">{{ tour.footnote }}</p>
 
           {% if tour.bookingMethod == "email" %}
           <div class="itinerary-note" style="margin-top: var(--space-3);">{{ tour.enquiryNote or "Full online booking for this tour is coming soon; for now, please enquire and our team will confirm availability and full trip details directly." }}</div>
           {% endif %}
+
+          <div class="book-bar">
+            <span class="book-bar-price">{% if tour.price %}<strong>${{ tour.price | currency }}</strong> CAD / person{% else %}Price on request{% endif %}</span>
+            {% if tour.bookingMethod == "email" %}<a href="/contact.html?tour={{ tour.slug }}" class="btn btn-primary btn-sm">Enquire</a>{% else %}<a href="/booking/?tour={{ tour.slug }}" class="btn btn-primary btn-sm">Book This Tour</a>{% endif %}
+          </div>
         </div>
 
-        <aside class="info-panel">
+        <aside class="info-panel info-panel--compact">
           {% if tour.parisAvailable %}
           <div class="departure-toggle">
             <span class="departure-toggle-option is-active">Departs Arras</span>
@@ -106,11 +108,6 @@ eleventyComputed:
           {% if tour.singleSupplement %}
           <p class="body-text" style="font-size: 13px; margin-top: -8px;">Single supplement: ${{ tour.singleSupplement | currency }} CAD</p>
           {% endif %}
-          <ul class="info-panel-list">
-            {% for item in tour.inclusions %}
-            <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ item }}</li>
-            {% endfor %}
-          </ul>
           <div class="info-panel-days">
             <strong>{% if tour.bookingMethod == "email" or tour.fixedDates.length %}Selected departures{% else %}Runs every week{% endif %}</strong>
             <span>{{ tour.scheduleFull }}</span>
