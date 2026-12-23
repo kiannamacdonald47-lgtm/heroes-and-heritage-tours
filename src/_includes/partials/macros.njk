@@ -11,6 +11,7 @@
       <span>{{ tour.duration }}</span>
       <span>Departs {% if tour.parisAvailable %}Arras or Paris{% else %}{{ tour.departureCity }}{% endif %}</span>
     </div>
+    {% if tour.heritage %}<p class="heritage-tag">{% if tour.heritage == "both" %}Two UNESCO World Heritage and National Historic Sites{% else %}UNESCO World Heritage and National Historic Site{% endif %}</p>{% endif %}
     <p class="tour-card-desc">{{ tour.cardDesc }}</p>
     <div class="tour-card-footer">
       <div class="tour-card-price" {% if tour.price and tour.parisAvailable %}data-price-arras="{{ tour.price }}" data-price-paris="{{ tour.price + 100 }}"{% endif %}>

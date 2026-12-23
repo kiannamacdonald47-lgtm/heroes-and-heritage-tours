@@ -163,6 +163,7 @@ const galleryItems = Array.from(document.querySelectorAll("[data-gallery-item]")
 const lightbox = document.getElementById("lightbox");
 if (galleryItems.length && lightbox) {
   const lightboxImg = lightbox.querySelector("img");
+  const lightboxCaption = lightbox.querySelector(".lightbox-caption");
   const closeBtn = lightbox.querySelector(".lightbox-close");
   const prevBtn = lightbox.querySelector(".lightbox-prev");
   const nextBtn = lightbox.querySelector(".lightbox-next");
@@ -184,6 +185,7 @@ if (galleryItems.length && lightbox) {
     if (!el || !lightboxImg) return;
     lightboxImg.src = el.dataset.full || el.querySelector("img").src;
     lightboxImg.alt = el.querySelector("img").alt || "";
+    if (lightboxCaption) lightboxCaption.textContent = el.dataset.caption || "";
   };
 
   const closeLightbox = () => {

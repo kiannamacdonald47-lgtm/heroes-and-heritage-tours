@@ -82,6 +82,7 @@ permalink: "/tours.html"
         <div class="journey-card-body">
           <h3><a href="/tours/{{ tour.slug }}.html">{{ tour.shortName }}</a></h3>
           {% if routes[tour.slug] %}<ol class="journey-route" aria-label="Main stops">{% for stop in routes[tour.slug] %}<li>{{ stop }}</li>{% endfor %}</ol>{% endif %}
+          {% if tour.heritage %}<p class="heritage-tag">{% if tour.heritage == "both" %}Two UNESCO World Heritage and National Historic Sites{% else %}UNESCO World Heritage and National Historic Site{% endif %}</p>{% endif %}
           <p class="tour-card-desc">{{ tour.cardDesc }}</p>
           <p class="journey-card-when">{{ tour.schedule }} &middot; Departs {{ tour.departureCity }}</p>
           <div class="tour-card-footer">

@@ -36,6 +36,22 @@ eleventyComputed:
           <p class="body-text">{{ p }}</p>
           {% endfor %}
 
+          {% if tour.heritage %}
+          <div class="heritage-panel">
+            {% if tour.heritage == "both" %}
+            <h2 class="h3">Walk two sites of world importance</h2>
+            <p>This tour visits the only two National Historic Sites of Canada found outside the country. Both are also part of a UNESCO World Heritage listing.</p>
+            {% else %}
+            <h2 class="h3">A site of world importance</h2>
+            <p>Vimy is one of only two National Historic Sites of Canada found outside the country, and part of a UNESCO World Heritage listing.</p>
+            {% endif %}
+            <ul>
+              <li><strong>Canadian National Vimy Memorial</strong><span>National Historic Site of Canada</span><span>UNESCO World Heritage</span></li>
+              {% if tour.heritage == "both" %}<li><strong>Beaumont-Hamel Newfoundland Memorial, the Somme</strong><span>National Historic Site of Canada</span><span>UNESCO World Heritage</span></li>{% endif %}
+            </ul>
+          </div>
+          {% endif %}
+
           <div class="itinerary">
             {% for day in tour.itinerary %}
             <div class="itinerary-day">
@@ -117,9 +133,12 @@ eleventyComputed:
       <span class="eyebrow">{{ tour.shortName }} in pictures</span>
       <h2>What you'll see on this tour.</h2>
     </div>
-    <div class="gallery-grid" data-reveal>
+    <div class="gallery-grid gallery-grid--captioned" data-reveal>
       {% for img in tour.galleryImages %}
-      <button class="gallery-item" data-gallery-item data-full="{{ img.src | replace('/thumbs/', '/') }}"><img src="{{ img.src }}" alt="{{ img.alt }}" loading="lazy"></button>
+      <figure class="gallery-figure">
+        <button class="gallery-item" data-gallery-item data-full="{{ img.src | replace('/thumbs/', '/') }}"{% if img.caption %} data-caption="{{ img.caption }}"{% endif %}><img src="{{ img.src }}" alt="{{ img.alt }}" loading="lazy"></button>
+        {% if img.caption %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+      </figure>
       {% endfor %}
     </div>
   </div>
@@ -133,6 +152,7 @@ eleventyComputed:
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
   </button>
   <img src="" alt="">
+  <p class="lightbox-caption" aria-live="polite"></p>
   <button class="lightbox-next" aria-label="Next photo">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
   </button>

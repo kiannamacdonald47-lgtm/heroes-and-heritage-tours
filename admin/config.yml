@@ -198,6 +198,12 @@ collections:
                 fields:
                   - { label: "Image", name: "src", widget: "image" }
                   - { label: "Alt Text", name: "alt", widget: "string" }
+                  - { label: "Caption (shown under the photo)", name: "caption", widget: "string", required: false }
+              - label: "Heritage feature (Vimy / Beaumont-Hamel)"
+                name: "heritage"
+                widget: "select"
+                required: false
+                options: [{ label: "Visits both memorials", value: "both" }, { label: "Visits Vimy only", value: "vimy" }]
 
   - name: "testimonials"
     label: "Reviews"

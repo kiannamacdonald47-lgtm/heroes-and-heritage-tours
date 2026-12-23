@@ -2021,3 +2021,21 @@ html.js [data-reveal="true"] {
 .moments img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-md); }
 .moments p { margin-top: 12px; font-size: 16px; line-height: 1.45; font-weight: 600; color: var(--foreground-muted); }
 @media (min-width: 980px) { .moments { grid-template-columns: repeat(4, 1fr); gap: var(--space-3); } }
+
+/* Heritage status: panel on tour pages, line on tour cards */
+.heritage-panel { background: var(--black); color: var(--cream-text); border-radius: var(--radius-lg); padding: var(--space-4); }
+.heritage-panel h2 { color: #FFF; margin-bottom: var(--space-1); }
+.heritage-panel > p { font-size: 17px; color: rgba(244, 238, 225, 0.85); }
+.heritage-panel ul { margin-top: var(--space-3); display: grid; gap: var(--space-2); }
+.heritage-panel li { border-top: 1px solid var(--line-dark); padding-top: var(--space-2); display: flex; flex-wrap: wrap; gap: 4px var(--space-3); font-size: 15px; }
+.heritage-panel li strong { flex-basis: 100%; font-size: 17px; color: #FFF; }
+.heritage-panel li span { color: #E3BE6E; font-weight: 600; }
+.heritage-tag { font-size: 15px; font-weight: 700; line-height: 1.4; color: var(--red); }
+
+/* Captions under tour photos and in the photo viewer */
+.gallery-grid--captioned { gap: var(--space-3) var(--space-2); }
+.gallery-figure { margin: 0; }
+.gallery-figure .gallery-item { display: block; width: 100%; }
+.gallery-figure figcaption { margin-top: 10px; font-size: 16px; line-height: 1.45; color: var(--foreground-muted); }
+.lightbox-caption { position: absolute; left: 50%; bottom: max(16px, env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: min(90vw, 760px); text-align: center; font-size: 17px; line-height: 1.45; color: var(--cream); }
+.lightbox-caption:empty { display: none; }
