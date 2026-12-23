@@ -83,6 +83,8 @@ collections:
             field: { label: "Paragraph", name: "paragraph", widget: "text" }
           - { label: "Remembrance Section Image", name: "remembranceImage", widget: "image" }
           - { label: "Remembrance Section Image Alt Text", name: "remembranceImageAlt", widget: "string" }
+          - { label: "Special Tours Photo", name: "specialToursImage", widget: "image" }
+          - { label: "Special Tours Photo Description", name: "specialToursImageAlt", widget: "string" }
           - { label: "Email Signup Heading", name: "emailCaptureHeading", widget: "string" }
           - { label: "Email Signup Text", name: "emailCaptureText", widget: "text" }
           - { label: "Final CTA Heading", name: "finalCtaHeading", widget: "string" }

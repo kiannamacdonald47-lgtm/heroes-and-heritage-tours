@@ -101,11 +101,18 @@ permalink: "/index.html"
 
 <section class="section">
   <div class="container">
-    <div class="section-head" data-reveal>
-      <span class="eyebrow">Special tours</span>
-      <h2>Fourteen days, two world wars.</h2>
+    <div class="special-split">
+      <div class="special-split-photo" data-reveal>
+        <img src="{{ home.specialToursImage }}" alt="{{ home.specialToursImageAlt }}" loading="lazy" width="1800" height="1350">
+      </div>
+      <div>
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Special tours</span>
+          <h2>Fourteen days, two world wars.</h2>
+        </div>
+        {% include "partials/special-strips.njk" %}
+      </div>
     </div>
-    {% include "partials/special-strips.njk" %}
   </div>
 </section>
 
