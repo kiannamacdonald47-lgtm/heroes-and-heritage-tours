@@ -1,6 +1,8 @@
 const currentTours = require("../../../src/_data/tours.js");
 const retiredTours = require("./retired-tours.js");
 
+const { discountLabel } = require("./pricing");
+
 const tours = [...currentTours, ...retiredTours];
 
 const BUSINESS_EMAIL = "Bookings@heroesandheritagetours.ca";
@@ -47,6 +49,7 @@ function bookingConfirmationEmail(metadata) {
   const paidInFull = metadata.fullPaymentRequired === "true";
   const subtotal = parseInt(metadata.subtotalCad, 10) || 0;
   const paid = parseInt(metadata.depositCad, 10) || 0;
+  const discount = parseInt(metadata.discountCad, 10) || 0;
   const fixedDate = Array.isArray(tour.fixedDates) && tour.fixedDates.length > 0;
 
   const details = [
@@ -55,6 +58,8 @@ function bookingConfirmationEmail(metadata) {
     row("Departs from", metadata.departureCity || tour.departureCity || "Arras"),
     tour.duration ? row("Duration", tour.duration) : "",
     row("Guests", metadata.guests),
+    discount ? row("Full price", money(metadata.fullPriceCad)) : "",
+    discount ? row(`10% discount (${discountLabel(metadata.veterans, metadata.youth)})`, `-${money(discount)}`) : "",
     row("Tour total", money(subtotal)),
     row("Paid today", money(paid)),
     paidInFull ? "" : row("Balance remaining", money(Math.max(0, subtotal - paid))),

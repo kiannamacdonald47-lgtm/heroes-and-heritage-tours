@@ -257,6 +257,8 @@ if (bookingForm) {
 
   const tourRadios = bookingForm.querySelectorAll('input[name="tour"]');
   const guestsInput = document.getElementById("guests");
+  const veteransInput = document.getElementById("veterans");
+  const youthInput = document.getElementById("youth");
   const summaryTour = document.getElementById("summaryTour");
   const summaryGuests = document.getElementById("summaryGuests");
   const summaryPerPerson = document.getElementById("summaryPerPerson");
@@ -343,7 +345,20 @@ if (bookingForm) {
     const departure = getSelectedDeparture();
     const isParis = tour.parisAvailable && departure === "paris";
     const perPerson = tour.price + (isParis ? PARIS_SURCHARGE_CAD : 0);
-    const subtotal = perPerson * guests;
+    // Same sums as netlify/functions/lib/pricing.js, which sets the real charge.
+    const veterans = Math.max(0, parseInt(veteransInput?.value || "0", 10) || 0);
+    const youth = Math.max(0, parseInt(youthInput?.value || "0", 10) || 0);
+    const tooMany = veterans + youth > guests;
+    youthInput?.setCustomValidity(tooMany ? "Veterans and guests 16 or under can't add up to more than your number of guests." : "");
+    const discounted = tooMany ? 0 : veterans + youth;
+    const discount = Math.ceil((perPerson * discounted * 10) / 100);
+    const subtotal = perPerson * guests - discount;
+    const discountRow = document.getElementById("summaryDiscountRow");
+    if (discountRow) {
+      discountRow.hidden = !discount;
+      document.getElementById("summaryDiscountLabel").textContent = `10% off × ${discounted}`;
+      document.getElementById("summaryDiscount").textContent = `−$${discount.toLocaleString()} CAD`;
+    }
     const days = daysUntil(dateInput?.dataset.iso);
     const fullPaymentRequired = days !== null && days < FULL_PAYMENT_WINDOW_DAYS;
     const amountDueNow = fullPaymentRequired ? subtotal : Math.round(subtotal * 0.3);
@@ -390,7 +405,7 @@ if (bookingForm) {
     updateSummary();
   }));
   departureRadios.forEach((radio) => radio.addEventListener("change", updateSummary));
-  guestsInput?.addEventListener("input", updateSummary);
+  [guestsInput, veteransInput, youthInput].forEach((input) => input?.addEventListener("input", updateSummary));
 
   // Pre-select tour from ?tour=slug when arriving from a tour detail page
   const searchParams = new URLSearchParams(window.location.search);
@@ -660,6 +675,8 @@ if (bookingForm) {
           preferredDate: dateInput?.dataset.display || formData.get("preferredDate"),
           preferredDateISO: dateInput?.dataset.iso || "",
           guests: formData.get("guests"),
+          veterans: formData.get("veterans"),
+          youth: formData.get("youth"),
           familyResearch: formData.get("familyResearch"),
           fullName: formData.get("fullName"),
           email: formData.get("email"),

@@ -110,6 +110,7 @@ permalink: "/book-paris.html"
                   <input type="number" id="guests" name="guests" min="1" value="1" required>
                 </div>
               </div>
+              {% include "partials/discount-fields.njk" %}
               <div class="form-field">
                 <label for="familyResearch">Tracing a family member? Tell us who (optional)</label>
                 <textarea id="familyResearch" name="familyResearch" placeholder="Name, regiment, or anything you know: we'll research the rest."></textarea>
@@ -199,6 +200,7 @@ permalink: "/book-paris.html"
           <div class="booking-summary-row"><span>Tour</span><strong id="summaryTour">–</strong></div>
           <div class="booking-summary-row"><span>Guests</span><strong id="summaryGuests">1</strong></div>
           <div class="booking-summary-row"><span>Price per person</span><strong id="summaryPerPerson">–</strong></div>
+          <div class="booking-summary-row" id="summaryDiscountRow" hidden><span id="summaryDiscountLabel">10% discount</span><strong id="summaryDiscount">–</strong></div>
           <div class="booking-summary-row"><span>Subtotal</span><strong id="summarySubtotal">–</strong></div>
           <div class="booking-summary-total"><span id="summaryDepositLabel">Deposit due now (30%)</span><span id="summaryDeposit">–</span></div>
           <p class="body-text" style="font-size: 13px;" id="summaryBalanceNote">Remaining balance is due 21 days before your tour. Inclusions vary by tour: please refer to the individual tour page.</p>

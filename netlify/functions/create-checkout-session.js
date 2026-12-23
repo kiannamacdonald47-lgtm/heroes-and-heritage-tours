@@ -2,7 +2,7 @@ const Stripe = require("stripe");
 const tours = require("../../src/_data/tours.js");
 const { bookingsStore, getRecord, isClosed } = require("./lib/bookings");
 
-const PARIS_SURCHARGE_CAD = 100;
+const { priceBooking, discountLabel } = require("./lib/pricing");
 
 exports.handler = async (event) => {
   if (event.httpMethod !== "POST") {
@@ -68,8 +68,12 @@ exports.handler = async (event) => {
     return { statusCode: 400, body: "This tour doesn't run on the selected date for this departure city." };
   }
 
-  const perPersonPrice = tour.price + (isParis ? PARIS_SURCHARGE_CAD : 0);
-  const subtotal = perPersonPrice * guests;
+  const price = priceBooking({ tour, isParis, guests, veterans: data.veterans, youth: data.youth });
+  if (!price) {
+    return { statusCode: 400, body: "There are more discounts than guests on this booking." };
+  }
+  const { subtotal } = price;
+  const discountNote = price.discount ? ` · 10% off for ${discountLabel(price.veterans, price.youth)}` : "";
 
   // Tours departing within 21 days must be paid in full — there's no
   // time left to collect a balance payment before departure.
@@ -98,7 +102,7 @@ exports.handler = async (event) => {
             unit_amount: deposit * 100,
             product_data: {
               name: `${tour.name}: ${fullPaymentRequired ? "full payment" : "30% deposit"}`,
-              description: `${guests} guest${guests > 1 ? "s" : ""} · Departs ${departureCity} · Preferred date: ${data.preferredDate}`,
+              description: `${guests} guest${guests > 1 ? "s" : ""} · Departs ${departureCity} · Preferred date: ${data.preferredDate}${discountNote}`,
             },
           },
         },
@@ -118,6 +122,10 @@ exports.handler = async (event) => {
         province: data.province || "",
         familyResearch: (data.familyResearch || "").slice(0, 400),
         notes: (data.notes || "").slice(0, 400),
+        fullPriceCad: String(price.fullPrice),
+        discountCad: String(price.discount),
+        veterans: String(price.veterans),
+        youth: String(price.youth),
         subtotalCad: String(subtotal),
         depositCad: String(deposit),
         fullPaymentRequired: String(fullPaymentRequired),

@@ -1,5 +1,6 @@
 const Stripe = require("stripe");
 const { Resend } = require("resend");
+const { discountLabel } = require("./lib/pricing");
 const { bookingConfirmationEmail, sendEmail } = require("./lib/emails");
 const { bookingsStore, addBooking, balanceStore, createBalanceRecord, markBalancePaid, tourReminderStore, createTourReminderRecord } = require("./lib/bookings");
 
@@ -24,7 +25,8 @@ async function relayToNetlifyForms(siteUrl, formName, fields) {
 }
 
 async function notifyBooking(siteUrl, metadata) {
-  const specialRequest = [metadata.familyResearch, metadata.notes].filter(Boolean).join(" | ") || "None";
+  const discount = parseInt(metadata.discountCad, 10) ? `10% discount: ${discountLabel(metadata.veterans, metadata.youth)} ($${metadata.discountCad} off)` : "";
+  const specialRequest = [discount, metadata.familyResearch, metadata.notes].filter(Boolean).join(" | ") || "None";
   const guestWord = metadata.guests === "1" ? "guest" : "guests";
   const summary = `${metadata.tourName || ""} · ${metadata.guests || "0"} ${guestWord} · ${metadata.preferredDate || ""}`;
   await relayToNetlifyForms(siteUrl, "booking-notification", {

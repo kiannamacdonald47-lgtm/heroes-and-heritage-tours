@@ -121,7 +121,7 @@ eleventyComputed:
           <ul class="book-notes">
             {% if tour.minGuests %}<li><strong>Minimum {{ tour.minGuests }} people</strong> needed to run this tour.</li>{% endif %}
             <li><strong>30% deposit</strong> holds your place. Full refund up to 21 days before your tour. <a href="/terms.html">See terms</a></li>
-            <li><strong>Veterans save 10%.</strong> If you served in the Canadian Armed Forces, <a href="/contact.html?tour={{ tour.slug }}">message us before you book</a>.</li>
+            <li><strong>Save 10%</strong> for Canadian Armed Forces veterans and youth 16 and under. {% if tour.bookingMethod == "email" %}Tell us when you enquire.{% else %}Add it when you book.{% endif %}</li>
           </ul>
         </aside>
       </div>
