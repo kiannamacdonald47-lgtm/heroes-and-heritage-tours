@@ -11,7 +11,7 @@ permalink: "/tours.html"
 
 <header class="hero hero--compact">
   <div class="hero-media">
-    <img src="/photos/somme/somme-cover.jpg" alt="The Beaumont-Hamel Newfoundland Memorial caribou statue" width="1800" height="1200">
+    <img src="/photos/web/somme-somme-cover.jpg" alt="The Beaumont-Hamel Newfoundland Memorial caribou statue" width="1800" height="1200">
   </div>
   <div class="container">
     <div class="hero-content">
@@ -22,25 +22,7 @@ permalink: "/tours.html"
   </div>
 </header>
 
-{% for tour in tours %}{% if tour.slug == "vimy-110-day-tour" %}
-<section class="event-section" aria-labelledby="eventBannerTitle">
-  <div class="container">
-  <div class="event-banner">
-  <img class="event-banner-img" src="/photos/vimy/vimy-new-4.jpg" alt="The Canadian National Vimy Memorial lit up at night" width="1800" height="1351">
-    <div class="event-banner-content">
-      <span class="event-banner-label">One day only &middot; April 9, 2027</span>
-      <h2 id="eventBannerTitle">Vimy 110 Anniversary</h2>
-      <p>Follow the Canadian Corps behind the lines in the morning, then stand at Vimy Ridge for Canada's official 3:00 PM ceremony. Ceremony reservation and transport from {{ tour.departureCity }} included.</p>
-      <div class="event-banner-actions">
-        <a href="/booking/?tour={{ tour.slug }}" class="btn btn-primary btn-lg">Reserve Your Place</a>
-        <a href="/tours/{{ tour.slug }}.html" class="event-banner-link">See the full day</a>
-      </div>
-      <p class="event-banner-note"><strong>${{ tour.price | currency }} CAD</strong> per person &middot; Book by March 1, 2027</p>
-    </div>
-  </div>
-  </div>
-</section>
-{% endif %}{% endfor %}
+{% include "partials/vimy110-banner.njk" %}
 
 <section class="section" id="dayTours">
   <div class="container">
@@ -102,7 +84,7 @@ permalink: "/tours.html"
         <li>Pick-up and drop-off in your departure town</li>
         <li>All scheduled entry fees</li>
       </ul>
-      <p>Prices are in CAD. Private and customised tours are available on request; <a href="/contact.html">get in touch</a>.</p>
+      <p>Prices are in CAD. A 30% deposit holds your place, with a full refund up to 21 days before your tour. Canadian Armed Forces veterans save 10%; <a href="/contact.html">message us before you book</a>. Private and customised tours are available on request; <a href="/contact.html">get in touch</a>.</p>
     </div>
   </div>
 </section>
@@ -113,18 +95,7 @@ permalink: "/tours.html"
       <span class="eyebrow">Special tours</span>
       <h2>Fourteen days, two world wars.</h2>
     </div>
-    <div data-reveal>
-      {% for tour in specialTours %}
-      <div class="special-strip">
-        <div>
-          <p class="special-strip-date">{{ tour.dateLabel }}</p>
-          <h3>{{ tour.name }}</h3>
-          {% if tour.price %}<p>{{ tour.duration }} &middot; ${{ tour.price | currency }} CAD per person, land only</p>{% endif %}
-        </div>
-        <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-ghost" aria-label="See {{ tour.name }}">See the Tour</a>
-      </div>
-      {% endfor %}
-    </div>
+{% include "partials/special-strips.njk" %}
   </div>
 </section>
 

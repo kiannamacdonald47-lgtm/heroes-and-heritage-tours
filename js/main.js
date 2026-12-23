@@ -786,3 +786,8 @@ if (emailCaptureForm) {
     }
   });
 }
+
+// Hide dated banners once their booking deadline has passed
+document.querySelectorAll("[data-hide-after]").forEach((el) => {
+  if (new Date() > new Date(el.dataset.hideAfter + "T23:59:59")) el.hidden = true;
+});

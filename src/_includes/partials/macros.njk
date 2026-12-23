@@ -9,6 +9,7 @@
     <div class="tour-card-meta">
       <span>{{ tour.schedule }}</span>
       <span>{{ tour.duration }}</span>
+      {% if tour.minGuests %}<span>Minimum {{ tour.minGuests }} people</span>{% endif %}
       <span>Departs {% if tour.parisAvailable %}Arras or Paris{% else %}{{ tour.departureCity }}{% endif %}</span>
     </div>
     {% if tour.heritage %}<p class="heritage-tag">{% if tour.heritage == "both" %}Two UNESCO World Heritage and National Historic Sites{% else %}UNESCO World Heritage and National Historic Site{% endif %}</p>{% endif %}

@@ -1,0 +1,19 @@
+{% for tour in tours %}{% if tour.slug == "vimy-110-day-tour" %}
+<section class="event-section" data-hide-after="2027-03-01" aria-labelledby="eventBannerTitle">
+  <div class="container">
+  <div class="event-banner">
+  <img class="event-banner-img" src="/photos/vimy/vimy-new-4.jpg" alt="The Canadian National Vimy Memorial lit up at night" width="1800" height="1351">
+    <div class="event-banner-content">
+      <span class="event-banner-label">One day only &middot; April 9, 2027</span>
+      <h2 id="eventBannerTitle">Vimy 110 Anniversary</h2>
+      <p>Follow the Canadian Corps behind the lines in the morning, then stand at Vimy Ridge for Canada's official 3:00 PM ceremony. Ceremony reservation and transport from {{ tour.departureCity }} included.</p>
+      <div class="event-banner-actions">
+        <a href="/booking/?tour={{ tour.slug }}" class="btn btn-primary btn-lg">Reserve Your Place</a>
+        <a href="/tours/{{ tour.slug }}.html" class="event-banner-link">See the full day</a>
+      </div>
+      <p class="event-banner-note"><strong>${{ tour.price | currency }} CAD</strong> per person &middot; Book by March 1, 2027</p>
+    </div>
+  </div>
+  </div>
+</section>
+{% endif %}{% endfor %}

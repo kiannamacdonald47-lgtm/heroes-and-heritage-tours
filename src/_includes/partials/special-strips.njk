@@ -1,0 +1,12 @@
+    <div data-reveal>
+      {% for tour in specialTours %}
+      <div class="special-strip">
+        <div>
+          <p class="special-strip-date">{{ tour.dateLabel }}</p>
+          <h3>{{ tour.name }}</h3>
+          {% if tour.price %}<p>{{ tour.duration }} &middot; ${{ tour.price | currency }} CAD per person, land only</p>{% endif %}
+        </div>
+        <a href="/special-tours/{{ tour.slug }}.html" class="btn btn-ghost" aria-label="See {{ tour.name }}">See the Tour</a>
+      </div>
+      {% endfor %}
+    </div>

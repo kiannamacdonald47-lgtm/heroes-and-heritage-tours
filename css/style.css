@@ -2061,3 +2061,8 @@ html.js [data-reveal="true"] {
 .nav-links a, .nav-dropdown-trigger { white-space: nowrap; }
 @media (min-width: 980px) and (max-width: 1180px) { .nav-links { gap: 20px; } .nav-links a, .nav-dropdown-trigger { font-size: 15px; } .nav .container { gap: var(--space-2); } }
 @media (min-width: 980px) and (max-width: 1060px) { .nav-links { gap: 14px; } .nav .logo-word { white-space: nowrap; font-size: 18px; } }
+
+/* Notes under the booking buttons */
+.book-notes { display: grid; gap: 10px; padding-top: var(--space-2); border-top: 1px solid var(--line); font-size: 15px; line-height: 1.45; color: var(--foreground-muted); }
+.book-notes strong { color: var(--foreground); }
+.book-notes a { color: var(--red); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }

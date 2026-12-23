@@ -14,47 +14,47 @@
       "price": 300,
       "galleryImages": [
         {
-          "src": "/photos/front-cover-1-.png",
+          "src": "/photos/web/thumbs/front-cover-1.jpg",
           "alt": "Beaumont-Hamel Newfoundland Memorial on the Somme battlefield in France",
           "caption": "The caribou at the Beaumont-Hamel Newfoundland Memorial, a UNESCO World Heritage site"
         },
         {
-          "src": "/photos/pxl_20260724_175012771-edit.jpg",
+          "src": "/photos/web/thumbs/pxl-20260724-175012771-edit.jpg",
           "alt": "Preserved First World War trenches at Beaumont-Hamel on the Somme",
           "caption": "Original 1916 trenches at Beaumont-Hamel, still visible today"
         },
         {
-          "src": "/photos/auchonvillers-tearoom.jpg",
+          "src": "/photos/web/thumbs/auchonvillers-tearoom.jpg",
           "alt": "Lunch at Ocean Villas on a Canadian Somme battlefield tour",
           "caption": "The Ocean Villas tea room in Auchonvillers"
         },
         {
-          "src": "/photos/pxl_20260720_105305657-2-.jpg",
+          "src": "/photos/web/thumbs/pxl-20260720-105305657-2.jpg",
           "alt": "Canadian National Vimy Memorial on Vimy Ridge in France",
           "caption": "The Canadian National Vimy Memorial, a UNESCO World Heritage site"
         },
         {
-          "src": "/photos/img_1482.jpeg",
+          "src": "/photos/web/thumbs/img-1482.jpg",
           "alt": "Woman finds name of loved one inscribed on the Vimy Memorial to the Missing",
           "caption": "Finding a relative's name among more than 11,000 on the Vimy Memorial"
         },
         {
-          "src": "/photos/pxl_20260826_090529715.jpg",
+          "src": "/photos/web/thumbs/pxl-20260826-090529715.jpg",
           "alt": "Canadian tour group walking through preserved trenches on the Vimy Ridge battlefield",
           "caption": "Walking the preserved trenches at Vimy Ridge"
         },
         {
-          "src": "/photos/pxl_20260607_082543595.jpg",
+          "src": "/photos/web/thumbs/pxl-20260607-082543595.jpg",
           "alt": "Grange Subway beneath Vimy Ridge",
           "caption": "Inside the Grange Subway, a wartime tunnel beneath Vimy Ridge"
         },
         {
-          "src": "/photos/pxl_20261114_134228237.jpg",
+          "src": "/photos/web/thumbs/pxl-20261114-134228237.jpg",
           "alt": "Canadian graves at Cabaret Rouge Cemetery near Vimy Ridge",
           "caption": "Canadian graves at Cabaret-Rouge British Cemetery, near Vimy"
         }
       ],
-      "cardImage": "/photos/vimy/vimy-cover.jpg",
+      "cardImage": "/photos/web/thumbs/vimy-vimy-cover.jpg",
       "itinerary": [
         {
           "heading": "Morning: The Somme Battlefields",
@@ -109,7 +109,7 @@
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate traffic, museum opening times, commemorative events, site accessibility or the interests of guests travelling on the day. Dinner is not included in the tour price. Private and customised battlefield tours are available on request.",
-      "heroImage": "/photos/chatgpt-image-14-sept.-2026-10_54_30.png",
+      "heroImage": "/photos/web/chatgpt-image-14-sept-2026-10-54-30.jpg",
       "cardDesc": "Explore Ypres and Passchendaele on a full-day Canadian battlefield tour, from Hill 70 and Essex Farm to Tyne Cot and Crest Farm.",
       "runDays": [
         1
@@ -120,47 +120,47 @@
       "price": 320,
       "galleryImages": [
         {
-          "src": "/photos/chatgpt-image-14-sept.-2026-11_44_30.png",
+          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-11-44-30.jpg",
           "alt": "Hill 70 Canadian Memorial near Lens in northern France",
           "caption": "The Hill 70 Canadian Memorial near Lens"
         },
         {
-          "src": "/photos/flanders/thumbs/flanders-new-4.jpg",
+          "src": "/photos/web/thumbs/flanders-flanders-new-4.jpg",
           "alt": "Wild poppies growing among rusted battlefield wire",
           "caption": "Poppies growing through old battlefield wire"
         },
         {
-          "src": "/photos/pxl_20261113_093008186-1-.jpg",
+          "src": "/photos/web/thumbs/pxl-20261113-093008186-1.jpg",
           "alt": "A wooden poppy cross among autumn leaves at Hill 62",
           "caption": "A poppy cross left among the trenches at Hill 62"
         },
         {
-          "src": "/photos/whatsapp-image-2026-08-24-at-15.09.32-1-.jpeg",
+          "src": "/photos/web/thumbs/whatsapp-image-2026-08-24-at-15-09-32-1.jpg",
           "alt": "Memorial Museum Passchendaele 1917 in Zonnebeke Belgium",
           "caption": "A recreated dugout at the Memorial Museum Passchendaele 1917"
         },
         {
-          "src": "/photos/whatsapp-image-2026-08-24-at-15.09.26.jpeg",
+          "src": "/photos/web/thumbs/whatsapp-image-2026-08-24-at-15-09-26.jpg",
           "alt": "Four Canadians standing at a relative's grave in Flanders, with a poppy wreath",
           "caption": "Canadians at the grave of a relative in Flanders"
         },
         {
-          "src": "/photos/pxl_20260814_133758842-edit.jpg",
+          "src": "/photos/web/thumbs/pxl-20260814-133758842-edit.jpg",
           "alt": "Saint Julian Canadian Memorial near Ypres, Belgium",
           "caption": "The Brooding Soldier at St. Julien, marking the gas attacks of April 1915"
         },
         {
-          "src": "/photos/fb_img_1787318515773.jpg",
+          "src": "/photos/web/thumbs/fb-img-1787318515773.jpg",
           "alt": "Historic centre of Ypres Belgium during a First World War battlefield tour",
           "caption": "The Menin Gate and the rooftops of Ypres at sunset"
         },
         {
-          "src": "/photos/7-3-.jpg",
+          "src": "/photos/web/thumbs/7-3.jpg",
           "alt": "Last post ceremony at the Menin Gate, Ypres, during a Canadian battlefield tour",
           "caption": "The Last Post ceremony, held every evening at the Menin Gate"
         }
       ],
-      "cardImage": "/photos/flanders/flanders-cover.jpg",
+      "cardImage": "/photos/web/thumbs/flanders-flanders-cover.jpg",
       "itinerary": [
         {
           "heading": "Afternoon: Hill 70, the Christmas Truce & Passchendaele",
@@ -217,7 +217,7 @@
     },
     {
       "footnote": "Accommodation and meals are not included. Tour itineraries may be adjusted to accommodate museum opening times, traffic, commemorative events, site accessibility or the interests of guests travelling on the day. Private and customised battlefield tours are available on request.",
-      "heroImage": "/photos/4-3-.jpg",
+      "heroImage": "/photos/web/4-3.jpg",
       "cardDesc": "Explore the Somme, Vimy Ridge, Ypres and Passchendaele on a two-day Canadian battlefield tour from Arras, covering the essential Canadian battlefields of France and Belgium.",
       "runDays": [
         0,
@@ -229,47 +229,47 @@
       "price": 575,
       "galleryImages": [
         {
-          "src": "/photos/front-cover-1-.png",
+          "src": "/photos/web/thumbs/front-cover-1.jpg",
           "alt": "Beaumont-Hamel Newfoundland Memorial on the Somme battlefield in France",
           "caption": "The caribou at the Beaumont-Hamel Newfoundland Memorial, a UNESCO World Heritage site"
         },
         {
-          "src": "/photos/2-2-.jpg",
+          "src": "/photos/web/thumbs/2-2.jpg",
           "alt": "Trenches at Beaumont Hamel Newfoundland Memorial Park",
           "caption": "The preserved battlefield at Beaumont-Hamel, a UNESCO World Heritage site"
         },
         {
-          "src": "/photos/chatgpt-image-14-sept.-2026-10_20_03.png",
+          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-10-20-03.jpg",
           "alt": "Canadian National Vimy Memorial on Vimy Ridge in France",
           "caption": "The Canadian National Vimy Memorial, a UNESCO World Heritage site"
         },
         {
-          "src": "/photos/img_9226-1-.jpeg",
+          "src": "/photos/web/thumbs/img-9226-1.jpg",
           "alt": "Preserved First World War trenches on the Vimy Ridge battlefield",
           "caption": "The preserved front line at Vimy Ridge under snow"
         },
         {
-          "src": "/photos/fb_img_1787318515773.jpg",
+          "src": "/photos/web/thumbs/fb-img-1787318515773.jpg",
           "alt": "Ypres Belgium at Sunset with the Menin Gate Memorial in the Foreground",
           "caption": "The Menin Gate and the rooftops of Ypres at sunset"
         },
         {
-          "src": "/photos/whatsapp-image-2026-08-24-at-15.09.32-1-.jpeg",
+          "src": "/photos/web/thumbs/whatsapp-image-2026-08-24-at-15-09-32-1.jpg",
           "alt": "Memorial Museum Passchendaele 1917 in Zonnebeke Belgium",
           "caption": "A recreated dugout at the Memorial Museum Passchendaele 1917"
         },
         {
-          "src": "/photos/chatgpt-image-14-sept.-2026-10_54_30.png",
+          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-10-54-30.jpg",
           "alt": "Tyne Cot Cemetery on the Passchendaele battlefield in Belgium",
           "caption": "Tyne Cot Cemetery, the largest Commonwealth war cemetery in the world"
         },
         {
-          "src": "/photos/front-cover-2-.png",
+          "src": "/photos/web/thumbs/front-cover-2.jpg",
           "alt": "Canada Gate at Crest Farm Canadian Memorial near Passchendaele Belgium",
           "caption": "The Canada Gate at Crest Farm, Passchendaele"
         }
       ],
-      "cardImage": "/photos/whatsapp-image-2026-08-24-at-15.09.26.jpeg",
+      "cardImage": "/photos/web/thumbs/whatsapp-image-2026-08-24-at-15-09-26.jpg",
       "itinerary": [
         {
           "heading": "Day 1: Vimy Ridge & The Somme",
@@ -328,7 +328,7 @@
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of traffic, weather, museum opening times, battlefield access, commemorative events or other operational requirements. Accommodation is based on double or twin occupancy. Prices are per person, with no single supplement for solo travellers. Private and customised versions of this tour are available on request.",
-      "heroImage": "/photos/normandy5day/normandy5day-cover.jpg",
+      "heroImage": "/photos/web/normandy5day-normandy5day-cover.jpg",
       "cardDesc": "Journey from Passchendaele, Vimy Ridge and the Somme to Dieppe, Pegasus Bridge and Juno Beach on a five-day battlefield tour through Belgium and France.",
       "singleSupplement": null,
       "runDays": [
@@ -340,62 +340,62 @@
       "price": 3685,
       "galleryImages": [
         {
-          "src": "/photos/2-2-.jpg",
+          "src": "/photos/web/thumbs/2-2.jpg",
           "alt": "Beaumont-Hamel Newfoundland Memorial on the Somme battlefield in France",
           "caption": "The preserved battlefield at Beaumont-Hamel, a UNESCO World Heritage site"
         },
         {
-          "src": "/photos/chatgpt-image-14-sept.-2026-07_15_54.png",
+          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-07-15-54.jpg",
           "alt": "Courcelette Canadian Memorial on the Somme battlefield",
           "caption": "The Courcelette Canadian Memorial on the Somme"
         },
         {
-          "src": "/photos/4-2-.jpg",
+          "src": "/photos/web/thumbs/4-2.jpg",
           "alt": "The Canadian National Vimy Memorial lit up at night",
           "caption": "The Canadian National Vimy Memorial by night, a UNESCO World Heritage site"
         },
         {
-          "src": "/photos/fb_img_1787318515773.jpg",
+          "src": "/photos/web/thumbs/fb-img-1787318515773.jpg",
           "alt": "Menin Gate memorial in Ypres Belgium at sunset",
           "caption": "The Menin Gate and the rooftops of Ypres at sunset"
         },
         {
-          "src": "/photos/chatgpt-image-14-sept.-2026-11_51_14.png",
+          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-11-51-14.jpg",
           "alt": "Essex Farm Advanced Dressing Station near Ypres Belgium",
           "caption": "Essex Farm, where John McCrae served near Ypres"
         },
         {
-          "src": "/photos/flanders/flanders-cover.jpg",
+          "src": "/photos/web/thumbs/flanders-flanders-cover.jpg",
           "alt": "The Canada Gate memorial arch at Passchendaele, Belgium",
           "caption": "The Canada Gate at Crest Farm, Passchendaele"
         },
         {
-          "src": "/photos/dieppe/thumbs/dieppe-cover.jpg",
+          "src": "/photos/web/thumbs/dieppe-dieppe-cover.jpg",
           "alt": "The shingle beach, seafront and town of Dieppe seen from the clifftop",
           "caption": "Dieppe and its beach, seen from the clifftop"
         },
         {
-          "src": "/photos/dieppe/thumbs/dieppe-02.jpg",
+          "src": "/photos/web/thumbs/dieppe-dieppe-02.jpg",
           "alt": "Rows of Commonwealth war graves at Dieppe Canadian War Cemetery",
           "caption": "Dieppe Canadian War Cemetery"
         },
         {
           "alt": "Pegasus Bridge in Normandy, captured by British glider troops on D-Day",
-          "src": "/photos/normandy5day/normandy5day-06.jpg",
+          "src": "/photos/web/thumbs/normandy5day-normandy5day-06.jpg",
           "caption": "Pegasus Bridge, where British glider troops landed in the first minutes of D-Day"
         },
         {
-          "src": "/photos/image-chatgpt-27-sept.-2026-19_16_31.png",
+          "src": "/photos/web/thumbs/image-chatgpt-27-sept-2026-19-16-31.jpg",
           "alt": "The Bayeux cathedral in Bayeux Normandy",
           "caption": "Bayeux Cathedral, in the heart of the old town"
         },
         {
-          "src": "/photos/image-chatgpt-27-sept.-2026-19_17_50.png",
+          "src": "/photos/web/thumbs/image-chatgpt-27-sept-2026-19-17-50.jpg",
           "alt": "Juno Beach Canadian D-Day landing sector in Normandy",
           "caption": "Juno Beach from above"
         }
       ],
-      "cardImage": "/photos/juno-bayeux/juno-bayeux-02.jpg",
+      "cardImage": "/photos/web/thumbs/juno-bayeux-juno-bayeux-02.jpg",
       "itinerary": [
         {
           "heading": "Day 1 (Monday): Flanders Fields & Passchendaele",
@@ -509,7 +509,7 @@
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate weather, traffic, site availability, commemorative events or the interests of guests. Private and customised battlefield tours are available upon request.",
-      "heroImage": "/photos/juno-bayeux/juno-bayeux-cover.jpg",
+      "heroImage": "/photos/web/juno-bayeux-juno-bayeux-cover.jpg",
       "cardDesc": "Juno Beach, surviving German bunkers, the Juno Beach Centre, Bény-sur-Mer Cemetery, and the Canadian battle for Caen at Authie and Carpiquet.",
       "runDays": [
         1,
@@ -526,37 +526,37 @@
       "price": 500,
       "galleryImages": [
         {
-          "src": "/photos/juno-bayeux/thumbs/juno-bayeux-01.jpg",
+          "src": "/photos/web/thumbs/juno-bayeux-juno-bayeux-01.jpg",
           "alt": "Archival photograph of Canadian troops landing at Juno Beach on D-Day",
           "caption": "Canadian troops coming ashore on D-Day, 6 June 1944"
         },
         {
-          "src": "/photos/juno-bayeux/thumbs/juno-bayeux-02.jpg",
+          "src": "/photos/web/thumbs/juno-bayeux-juno-bayeux-02.jpg",
           "alt": "A guide leading guests through the D-Day story at the Juno Beach Centre",
           "caption": "Hearing the D-Day story beside the Juno Beach Centre"
         },
         {
-          "src": "/photos/juno-bayeux/thumbs/juno-bayeux-03.jpg",
+          "src": "/photos/web/thumbs/juno-bayeux-juno-bayeux-03.jpg",
           "alt": "Bény-sur-Mer Canadian War Cemetery",
           "caption": "Bény-sur-Mer Canadian War Cemetery"
         },
         {
-          "src": "/photos/juno-bayeux/thumbs/juno-bayeux-04.jpg",
+          "src": "/photos/web/thumbs/juno-bayeux-juno-bayeux-04.jpg",
           "alt": "The courtyard of Abbaye d'Ardenne near Caen",
           "caption": "The courtyard of the Abbaye d'Ardenne, near Caen"
         },
         {
-          "src": "/photos/juno-bayeux/thumbs/juno-bayeux-05.jpg",
+          "src": "/photos/web/thumbs/juno-bayeux-juno-bayeux-05.jpg",
           "alt": "Aerial view of Juno Beach, with the Canadian memorial and preserved bunker in the foreground",
           "caption": "Juno Beach from above"
         },
         {
-          "src": "/photos/juno-bayeux/thumbs/juno-bayeux-06.jpg",
+          "src": "/photos/web/thumbs/juno-bayeux-juno-bayeux-06.jpg",
           "alt": "A memorial to Canadian soldiers murdered as prisoners of war at Abbaye d'Ardenne",
           "caption": "The Canadian prisoners murdered at the Abbaye d'Ardenne, remembered on its wall"
         }
       ],
-      "cardImage": "/photos/juno-bayeux/juno-bayeux-cover.jpg",
+      "cardImage": "/photos/web/thumbs/juno-bayeux-juno-bayeux-cover.jpg",
       "itinerary": [
         {
           "heading": "Morning",
@@ -615,7 +615,7 @@
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate weather, traffic, site accessibility, commemorative events or the interests of guests. Private and customised battlefield tours are available upon request.",
-      "heroImage": "/photos/dieppe/dieppe-cover.jpg",
+      "heroImage": "/photos/web/dieppe-dieppe-cover.jpg",
       "cardDesc": "Blue Beach at Puys, the Pourville battlefield, surviving Atlantic Wall defences, and Dieppe Canadian War Cemetery.",
       "runDays": [
         1,
@@ -630,27 +630,27 @@
       "price": 370,
       "galleryImages": [
         {
-          "src": "/photos/dieppe/thumbs/dieppe-cover.jpg",
+          "src": "/photos/web/thumbs/dieppe-dieppe-cover.jpg",
           "alt": "The shingle beach, seafront lawns and town of Dieppe seen from the clifftop above the promenade",
           "caption": "Dieppe and its beach, seen from the clifftop"
         },
         {
-          "src": "/photos/dieppe/thumbs/dieppe-01.jpg",
+          "src": "/photos/web/thumbs/dieppe-dieppe-01.jpg",
           "alt": "A bilingual interpretive panel describing the raid of 19 August 1942, beside the road bridge over the river at Pourville",
           "caption": "The bridge at Pourville, fought over on 19 August 1942"
         },
         {
-          "src": "/photos/dieppe/thumbs/dieppe-02.jpg",
+          "src": "/photos/web/thumbs/dieppe-dieppe-02.jpg",
           "alt": "Rows of Commonwealth war graves and flower borders at Dieppe Canadian War Cemetery",
           "caption": "Dieppe Canadian War Cemetery"
         },
         {
-          "src": "/photos/dieppe/thumbs/dieppe-03.jpg",
+          "src": "/photos/web/thumbs/dieppe-dieppe-03.jpg",
           "alt": "An artist's depiction of the Dieppe Raid, with disabled tanks and a landing craft on the shingle beach below the cliffs",
           "caption": "An artist's impression of the beach after the raid"
         }
       ],
-      "cardImage": "/photos/dieppe/dieppe-02.jpg",
+      "cardImage": "/photos/web/thumbs/dieppe-dieppe-02.jpg",
       "itinerary": [
         {
           "heading": "Morning",
@@ -706,11 +706,12 @@
       "cardAlt": "Rows of Commonwealth war graves and flower borders at Dieppe Canadian War Cemetery",
       "bookingMethod": "email",
       "departureCity": "Dieppe",
-      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour."
+      "meetingPoint": "Pick-up is at your hotel. We will confirm your pick-up time by email before your tour.",
+      "minGuests": 2
     },
     {
       "footnote": "This tour runs on April 9, 2027 only, for a maximum of 8 guests. Book by March 1, 2027. Once we receive your deposit, we send you the official form to complete for your ceremony reservation. On the day, bring your e-ticket and photo ID (passport): no one can enter without them. The ceremony is outdoors and mostly standing, so dress for April weather and tell us about any mobility needs when booking. The Vimy visitor centre, tunnels and trenches are closed that day.",
-      "heroImage": "/photos/image-chatgpt-25-sept.-2026-16_22_03.png",
+      "heroImage": "/photos/web/image-chatgpt-25-sept-2026-16-22-03.jpg",
       "cardDesc": "Spend the morning in the Vimy rear areas, where the Canadian Corps planned and trained for the battle, and at Notre-Dame de Lorette. After a picnic lunch in Arras, attend Canada’s official 3:00 PM Vimy 110 ceremony. We arrange your ceremony reservation and transport. Small group of 8 guests maximum. Book by March 1, 2027.",
       "singleSupplement": "",
       "runDays": [
@@ -722,27 +723,27 @@
       "price": 249,
       "galleryImages": [
         {
-          "src": "/photos/4-2-.jpg",
+          "src": "/photos/web/thumbs/4-2.jpg",
           "alt": "The Canadian National Vimy Memorial lit up at night",
           "caption": "The Canadian National Vimy Memorial by night, a UNESCO World Heritage site"
         },
         {
-          "src": "/photos/image-chatgpt-25-sept.-2026-16_22_03.png",
+          "src": "/photos/web/thumbs/image-chatgpt-25-sept-2026-16-22-03.jpg",
           "alt": "Canadians on a battlefield tour with the Vimy Memorial in the background",
           "caption": "Canadians together at the Vimy Memorial"
         },
         {
-          "src": "/photos/pxl_20261114_134228237.jpg",
+          "src": "/photos/web/thumbs/pxl-20261114-134228237.jpg",
           "alt": "Canadian graves at Cabaret Rouge Cemetery",
           "caption": "Canadian graves at Cabaret-Rouge British Cemetery, near Vimy"
         },
         {
-          "src": "/photos/pxl_20260826_100215486.jpg",
+          "src": "/photos/web/thumbs/pxl-20260826-100215486.jpg",
           "alt": "Canadian tour group with the Vimy memorial in the background",
           "caption": "A tour group on the ridge, with the memorial behind"
         }
       ],
-      "cardImage": "/photos/affiche-patrimoniale-vimy-110.png",
+      "cardImage": "/photos/web/thumbs/affiche-patrimoniale-vimy-110.jpg",
       "itinerary": [
         {
           "isPrefaceNote": false,

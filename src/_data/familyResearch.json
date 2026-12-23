@@ -1,11 +1,11 @@
 {
-  "heroImage": "/photos/testimonials/testimonial-03.jpg",
+  "heroImage": "/photos/web/testimonials-testimonial-03.jpg",
   "heroAlt": "A guest places a small Canadian flag at her relative's grave in a Commonwealth war cemetery",
   "introParagraphs": [
     "Before your trip, tell us who you're hoping to find: a great-grandfather, a great-uncle, a name passed down at the dinner table with little else attached to it. We research their service record, the battles they fought in, and the locations where they served, then work actual site visits into your itinerary.",
     "Families have found gravesites they never knew existed, uncovered medical histories, and walked the exact paths their relatives walked over a century ago. For many, it turns a battlefield tour into something closer to a homecoming."
   ],
-  "sideImage": "/photos/testimonials/testimonial-01.jpg",
+  "sideImage": "/photos/web/testimonials-testimonial-01.jpg",
   "sideImageAlt": "Kristin Roberts kneeling beside her relative's headstone in a Commonwealth war cemetery",
   "steps": [
     { "title": "Share what you know", "text": "A name, a regiment, a hometown: even a single detail is often enough for us to begin. Do this when you book, or send it to us any time beforehand." },

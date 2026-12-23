@@ -199,6 +199,7 @@ collections:
                   - { label: "Image", name: "src", widget: "image" }
                   - { label: "Alt Text", name: "alt", widget: "string" }
                   - { label: "Caption (shown under the photo)", name: "caption", widget: "string", required: false }
+              - { label: "Minimum guests needed to run (leave empty if none)", name: "minGuests", widget: "number", required: false, value_type: "int" }
               - label: "Heritage feature (Vimy / Beaumont-Hamel)"
                 name: "heritage"
                 widget: "select"

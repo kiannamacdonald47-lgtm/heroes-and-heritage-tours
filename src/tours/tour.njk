@@ -118,6 +118,11 @@ eleventyComputed:
           <a href="/booking/?tour={{ tour.slug }}" class="btn btn-primary btn-block btn-lg">Book This Tour</a>
           <a href="/contact.html" class="btn btn-ghost btn-block">Ask a question first</a>
           {% endif %}
+          <ul class="book-notes">
+            {% if tour.minGuests %}<li><strong>Minimum {{ tour.minGuests }} people</strong> needed to run this tour.</li>{% endif %}
+            <li><strong>30% deposit</strong> holds your place. Full refund up to 21 days before your tour. <a href="/terms.html">See terms</a></li>
+            <li><strong>Veterans save 10%.</strong> If you served in the Canadian Armed Forces, <a href="/contact.html?tour={{ tour.slug }}">message us before you book</a>.</li>
+          </ul>
         </aside>
       </div>
     </div>
@@ -166,7 +171,7 @@ eleventyComputed:
         {{ tourCard(other) }}
       {% endfor %}
       <article class="tour-card">
-        <a href="/family-research.html" class="tour-card-media"><img src="/photos/testimonials/testimonial-01.jpg" alt="A guest at her relative's grave" width="800" height="600"></a>
+        <a href="/family-research.html" class="tour-card-media"><img src="/photos/web/testimonials-testimonial-01.jpg" alt="A guest at her relative's grave" width="800" height="600"></a>
         <div class="tour-card-body">
           <h3><a href="/family-research.html">Trace Your Family's Footsteps</a></h3>
           <p class="tour-card-desc">Add personal research on a relative who served to any tour.</p>

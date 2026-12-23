@@ -13,7 +13,7 @@
       "label": "Expert guide, every step of the way"
     }
   ],
-  "finalCtaImage": "/photos/somme/somme-cover.jpg",
+  "finalCtaImage": "/photos/web/somme-somme-cover.jpg",
   "remembranceHeading": "Tours With a Purpose",
   "whyUs": [
     {
@@ -52,12 +52,12 @@
     "Through careful battlefield research and a deep respect for the places we visit, we work to ensure that the stories of Canadian soldiers remain connected to the ground where they served."
   ],
   "finalCtaText": "Explore Canada's battlefields with an expert guide, carefully planned itineraries and stories that connect the past to the ground beneath your feet.",
-  "familyTeaserImage": "/photos/testimonials/testimonial-03.jpg",
+  "familyTeaserImage": "/photos/web/testimonials-testimonial-03.jpg",
   "familyTeaserQuote": "He brought my Great Grandfather's war experience to life, and completed my own journey with an emotional trip to my Great Uncle's gravesite.",
   "finalCtaImageAlt": "The Beaumont-Hamel Newfoundland Memorial caribou statue",
   "finalCtaHeading": "Your Journey Through History Starts Here",
   "remembranceImageAlt": "A guest in a preserved trench dugout museum",
-  "introImage": "/photos/flanders/flanders-08.jpg",
+  "introImage": "/photos/web/flanders-flanders-08.jpg",
   "heroEyebrow": "Canadian Battlefield Tours in France",
   "journeyPanels": [
     {
@@ -71,7 +71,7 @@
     {
       "title": "Normandy and D-Day",
       "text": "Juno Beach, Dieppe and the Canadian story in Normandy.",
-      "image": "/photos/juno-paris/juno-paris-cover.jpg",
+      "image": "/photos/web/juno-paris-juno-paris-cover.jpg",
       "imageAlt": "Aerial view of Juno Beach, with the Canadian memorial and preserved bunker in the foreground",
       "linkText": "Explore Normandy Tours",
       "link": "/normandy.html"
@@ -87,7 +87,7 @@
     {
       "title": "Private and Family Tours",
       "text": "Personalized tours built around a relative, regiment, unit or particular battlefield.",
-      "image": "/photos/guests/vimy-name-relative.jpg",
+      "image": "/photos/web/guests-vimy-name-relative.jpg",
       "imageAlt": "A visitor points to a relative's name on the Canadian National Vimy Memorial",
       "linkText": "Create a Private Tour",
       "link": "/family-research.html"
@@ -111,26 +111,26 @@
   "emailCaptureHeading": "Planning a Trip to France or Belgium?",
   "introImageAlt": "Archival photograph of Canadian soldiers crossing duckboards through the Passchendaele mud",
   "familyTeaserParagraph": "Send us your relative's name, and we'll research their service record, the battles they fought in, and the exact ground they stood on, then build it into your tour. Families have found gravesites, uncovered medical histories, and walked the paths their great-grandfathers walked over a century ago.",
-  "remembranceImage": "/photos/somme/somme-18.jpg",
+  "remembranceImage": "/photos/web/somme-somme-18.jpg",
   "heroSlides": [
     {
-      "image": "/photos/homeslides/homeslide-1.jpg",
+      "image": "/photos/web/homeslides-homeslide-1.jpg",
       "alt": "The Canadian National Vimy Memorial framed by trees on a clear day"
     },
     {
-      "image": "/photos/homeslides/homeslide-2.jpg",
+      "image": "/photos/web/homeslides-homeslide-2.jpg",
       "alt": "A preserved trench with sandbag revetting at Vimy Ridge"
     },
     {
-      "image": "/photos/homeslides/homeslide-3.jpg",
+      "image": "/photos/web/homeslides-homeslide-3.jpg",
       "alt": "Buglers and a crowd of visitors gathered for the Last Post Ceremony beneath the Menin Gate Memorial in Ypres"
     },
     {
-      "image": "/photos/homeslides/homeslide-4.jpg",
+      "image": "/photos/web/homeslides-homeslide-4.jpg",
       "alt": "Aerial view of Juno Beach, with the Canadian memorial and preserved bunker in the foreground"
     },
     {
-      "image": "/photos/homeslides/homeslide-5.jpg",
+      "image": "/photos/web/homeslides-homeslide-5.jpg",
       "alt": "Wild poppies growing among rusted battlefield wire"
     }
   ],

@@ -1,13 +1,13 @@
 {
   "specialTours": [
     {
-      "cardImage": "/photos/guests/hill70-group.jpg",
+      "cardImage": "/photos/web/guests-hill70-group.jpg",
       "cardAlt": "A tour group holding Canadian flags at the Hill 70 Canadian Memorial",
       "slug": "ultimate-canadian-battlefield-tour",
       "name": "The Ultimate Canadian Battlefield Tour",
       "dateLabel": "September 8–21, 2027",
       "tagline": "Fourteen days with Canada’s soldiers through two world wars, from Ypres to Juno Beach, Vimy Ridge and the liberation of the Netherlands.",
-      "heroImage": "/photos/homeslides/homeslide-1.jpg",
+      "heroImage": "/photos/web/homeslides-homeslide-1.jpg",
       "heroAlt": "The Canadian National Vimy Memorial framed by trees on a clear day",
       "summary": "A 14-day coach tour of the places Canadians fought in both world wars: Ypres, Dieppe, Juno Beach, Vimy Ridge, the Somme, Mons and the Netherlands.",
       "status": "This tour runs with a minimum of 25 travellers. Send us a message to request a place, and we’ll reply with availability and how to pay your deposit.",
@@ -31,15 +31,15 @@
           "title": "Flanders, Dieppe and Juno Beach",
           "photos": [
             {
-              "src": "/photos/homeslides/homeslide-3.jpg",
+              "src": "/photos/web/homeslides-homeslide-3.jpg",
               "alt": "The Last Post ceremony beneath the Menin Gate in Ypres"
             },
             {
-              "src": "/photos/dieppe/dieppe-cover.jpg",
+              "src": "/photos/web/dieppe-dieppe-cover.jpg",
               "alt": "The beach and town of Dieppe seen from the clifftop"
             },
             {
-              "src": "/photos/juno-bayeux/juno-bayeux-02.jpg",
+              "src": "/photos/web/juno-bayeux-juno-bayeux-02.jpg",
               "alt": "A Heroes and Heritage group with their guide at the Juno Beach Centre"
             }
           ],
@@ -85,15 +85,15 @@
           "title": "Normandy, Amiens and Vimy Ridge",
           "photos": [
             {
-              "src": "/photos/juno-bayeux/juno-bayeux-03.jpg",
+              "src": "/photos/web/juno-bayeux-juno-bayeux-03.jpg",
               "alt": "Headstones and flowers at Bény-sur-Mer Canadian War Cemetery"
             },
             {
-              "src": "/photos/normandy2day/normandy2day-01.jpg",
+              "src": "/photos/web/normandy2day-normandy2day-01.jpg",
               "alt": "The cliffs of the Normandy coast at sunset"
             },
             {
-              "src": "/photos/vimy/vimy-13.jpg",
+              "src": "/photos/web/vimy-vimy-13.jpg",
               "alt": "Guests in the preserved trenches at Vimy Ridge"
             }
           ],
@@ -125,7 +125,7 @@
           "title": "The Somme and the Hundred Days",
           "photos": [
             {
-              "src": "/photos/somme/somme-cover.jpg",
+              "src": "/photos/web/somme-somme-cover.jpg",
               "alt": "The Newfoundland caribou memorial at Beaumont-Hamel"
             },
             {
@@ -133,7 +133,7 @@
               "alt": "Cafés and gabled houses on the main square in Arras"
             },
             {
-              "src": "/photos/vimy/vimy-19.jpg",
+              "src": "/photos/web/vimy-vimy-19.jpg",
               "alt": "A marker for seven Victoria Crosses on the road of the Hundred Days"
             }
           ],
@@ -238,15 +238,15 @@
           "title": "Flanders, Dieppe and Juno Beach",
           "photos": [
             {
-              "src": "/photos/homeslides/homeslide-3.jpg",
+              "src": "/photos/web/homeslides-homeslide-3.jpg",
               "alt": "The Last Post ceremony beneath the Menin Gate in Ypres"
             },
             {
-              "src": "/photos/dieppe/dieppe-cover.jpg",
+              "src": "/photos/web/dieppe-dieppe-cover.jpg",
               "alt": "The beach and town of Dieppe seen from the clifftop"
             },
             {
-              "src": "/photos/juno-bayeux/juno-bayeux-02.jpg",
+              "src": "/photos/web/juno-bayeux-juno-bayeux-02.jpg",
               "alt": "A Heroes and Heritage group with their guide at the Juno Beach Centre"
             }
           ],
@@ -292,15 +292,15 @@
           "title": "Normandy, Amiens and the Vimy anniversary",
           "photos": [
             {
-              "src": "/photos/juno-bayeux/juno-bayeux-03.jpg",
+              "src": "/photos/web/juno-bayeux-juno-bayeux-03.jpg",
               "alt": "Headstones and flowers at Bény-sur-Mer Canadian War Cemetery"
             },
             {
-              "src": "/photos/normandy2day/normandy2day-01.jpg",
+              "src": "/photos/web/normandy2day-normandy2day-01.jpg",
               "alt": "The cliffs of the Normandy coast at sunset"
             },
             {
-              "src": "/photos/vimy/vimy-18.jpg",
+              "src": "/photos/web/vimy-vimy-18.jpg",
               "alt": "A visitor finds a name carved on the Vimy Memorial"
             }
           ],
@@ -332,7 +332,7 @@
           "title": "The Somme and the Hundred Days",
           "photos": [
             {
-              "src": "/photos/somme/somme-cover.jpg",
+              "src": "/photos/web/somme-somme-cover.jpg",
               "alt": "The Newfoundland caribou memorial at Beaumont-Hamel"
             },
             {
@@ -340,7 +340,7 @@
               "alt": "Cafés and gabled houses on the main square in Arras"
             },
             {
-              "src": "/photos/vimy/vimy-19.jpg",
+              "src": "/photos/web/vimy-vimy-19.jpg",
               "alt": "A marker for seven Victoria Crosses on the road of the Hundred Days"
             }
           ],
@@ -415,13 +415,13 @@
       "footnote": "Price is per person in CAD, sharing a room, and is based on at least 25 paying travellers. The single supplement is an estimate. The order of visits may change for traffic, weather, opening hours or site access. Plan to land at Schiphol on the morning of April 2 and fly home on April 15; please wait for us to confirm the departure before you book flights."
     },
     {
-      "cardImage": "/photos/guests/mons-square.jpg",
+      "cardImage": "/photos/web/guests-mons-square.jpg",
       "cardAlt": "Guests walking into the Grand-Place in Mons, Belgium",
       "slug": "ultimate-canadian-battlefield-tour-2028",
       "name": "The Ultimate Canadian Battlefield Tour 2028",
       "dateLabel": "September 7–20, 2028",
       "tagline": "Fourteen days with Canada’s soldiers through two world wars, from Ypres to Juno Beach, Vimy Ridge and the liberation of the Netherlands.",
-      "heroImage": "/photos/juno-paris/juno-paris-cover.jpg",
+      "heroImage": "/photos/web/juno-paris-juno-paris-cover.jpg",
       "heroAlt": "Aerial view of Juno Beach with the Canadian memorial and a preserved bunker",
       "summary": "Our 14-day coach tour returns in September 2028: Ypres, Dieppe, Juno Beach, Vimy Ridge, Mons and the Netherlands, with a day at Courcelette on the anniversary of the battle.",
       "status": "This tour runs with a minimum of 25 travellers. Send us a message to request a place, and we’ll reply with availability and how to pay your deposit.",
@@ -445,15 +445,15 @@
           "title": "Flanders, Dieppe and Juno Beach",
           "photos": [
             {
-              "src": "/photos/homeslides/homeslide-3.jpg",
+              "src": "/photos/web/homeslides-homeslide-3.jpg",
               "alt": "The Last Post ceremony beneath the Menin Gate in Ypres"
             },
             {
-              "src": "/photos/dieppe/dieppe-cover.jpg",
+              "src": "/photos/web/dieppe-dieppe-cover.jpg",
               "alt": "The beach and town of Dieppe seen from the clifftop"
             },
             {
-              "src": "/photos/juno-bayeux/juno-bayeux-02.jpg",
+              "src": "/photos/web/juno-bayeux-juno-bayeux-02.jpg",
               "alt": "A Heroes and Heritage group with their guide at the Juno Beach Centre"
             }
           ],
@@ -499,15 +499,15 @@
           "title": "Normandy, Amiens and Vimy Ridge",
           "photos": [
             {
-              "src": "/photos/juno-bayeux/juno-bayeux-03.jpg",
+              "src": "/photos/web/juno-bayeux-juno-bayeux-03.jpg",
               "alt": "Headstones and flowers at Bény-sur-Mer Canadian War Cemetery"
             },
             {
-              "src": "/photos/normandy2day/normandy2day-01.jpg",
+              "src": "/photos/web/normandy2day-normandy2day-01.jpg",
               "alt": "The cliffs of the Normandy coast at sunset"
             },
             {
-              "src": "/photos/vimy/vimy-13.jpg",
+              "src": "/photos/web/vimy-vimy-13.jpg",
               "alt": "Guests in the preserved trenches at Vimy Ridge"
             }
           ],
@@ -539,7 +539,7 @@
           "title": "The Somme and the Hundred Days",
           "photos": [
             {
-              "src": "/photos/somme/somme-cover.jpg",
+              "src": "/photos/web/somme-somme-cover.jpg",
               "alt": "The Newfoundland caribou memorial at Beaumont-Hamel"
             },
             {
@@ -547,7 +547,7 @@
               "alt": "Cafés and gabled houses on the main square in Arras"
             },
             {
-              "src": "/photos/vimy/vimy-19.jpg",
+              "src": "/photos/web/vimy-vimy-19.jpg",
               "alt": "A marker for seven Victoria Crosses on the road of the Hundred Days"
             }
           ],
