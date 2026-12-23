@@ -2050,8 +2050,6 @@ html.js [data-reveal="true"] {
 }
 
 /* Guide page */
-.guide-story { display: grid; gap: var(--space-5); align-items: center; }
-@media (min-width: 900px) { .guide-story { grid-template-columns: 0.8fr 1fr; gap: var(--space-6); } }
 .guide-photo { margin: 0; }
 .guide-photo figure { margin: 0; }
 .guide-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
