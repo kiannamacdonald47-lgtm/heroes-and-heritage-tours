@@ -333,6 +333,8 @@ collections:
               - { label: "Date Label (e.g. April 2027)", name: "dateLabel", widget: "string" }
               - { label: "Hero Image", name: "heroImage", widget: "image" }
               - { label: "Hero Image Alt Text", name: "heroAlt", widget: "string" }
+              - { label: "Listing Photo (Special Tours page)", name: "cardImage", widget: "image", required: false }
+              - { label: "Listing Photo Alt Text", name: "cardAlt", widget: "string", required: false }
               - { label: "Summary", name: "summary", widget: "text" }
               - { label: "Status Note (shown as a highlighted callout)", name: "status", widget: "text" }
               - { label: "Tagline", name: "tagline", widget: "text", required: false }

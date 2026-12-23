@@ -43,7 +43,7 @@ permalink: "/normandy.html"
 </section>
 
 {% set journeyDays = [
-  { day: "Monday", place: "Flanders & Passchendaele", text: "Passchendaele, Essex Farm and the Last Post at the Menin Gate.", img: "/photos/normandy5day/thumbs/normandy5day-05.jpg", alt: "The Menin Gate in Ypres lit up at night" },
+  { day: "Monday", place: "Flanders & Passchendaele", text: "Passchendaele, Essex Farm and the Last Post at the Menin Gate.", img: "/photos/guests/thumbs/menin-gate-sunset.jpg", alt: "The Menin Gate in Ypres under a sunset sky" },
   { day: "Tuesday", place: "The Somme & Vimy Ridge", text: "Beaumont-Hamel, Courcelette and the Canadian National Vimy Memorial.", img: "/photos/normandy5day/thumbs/normandy5day-04.jpg", alt: "The twin pylons of the Canadian National Vimy Memorial" },
   { day: "Wednesday", place: "The Dieppe Raid", text: "Blue Beach at Puys, Green Beach and the Pourville battlefield.", img: "/photos/dieppe/thumbs/dieppe-cover.jpg", alt: "The beach, seafront and town of Dieppe seen from the clifftop" },
   { day: "Thursday", place: "Airborne D-Day", text: "Varaville, Pegasus Bridge and a free afternoon in Bayeux.", img: "/photos/normandy5day/thumbs/normandy5day-06.jpg", alt: "Pegasus Bridge in Normandy", pos: "100% 50%" },
@@ -60,7 +60,7 @@ permalink: "/normandy.html"
     {% for tour in tours %}{% if tour.slug == "western-front-normandy-5day" %}
     <article class="feature-tour" data-reveal>
       <a href="/tours/{{ tour.slug }}.html" class="feature-tour-media">
-        <img src="/photos/juno-bayeux/juno-bayeux-02.jpg" alt="A guide leading guests through the D-Day story at the Juno Beach Centre" width="1800" height="1350" loading="lazy">
+        <img src="{{ tour.cardImage }}" alt="{{ tour.cardAlt }}" width="1800" height="1350" loading="lazy">
         <span class="tour-card-badge tour-card-badge--combo">{{ tour.badge }}</span>
       </a>
       <div class="feature-tour-body">

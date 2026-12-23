@@ -2015,3 +2015,9 @@ html.js [data-reveal="true"] {
   .day-strip li { display: block; }
   .day-strip img { margin-bottom: var(--space-2); }
 }
+
+/* Family research: guest moments */
+.moments { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-3) var(--space-2); }
+.moments img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-md); }
+.moments p { margin-top: 12px; font-size: 16px; line-height: 1.45; font-weight: 600; color: var(--foreground-muted); }
+@media (min-width: 980px) { .moments { grid-template-columns: repeat(4, 1fr); gap: var(--space-3); } }

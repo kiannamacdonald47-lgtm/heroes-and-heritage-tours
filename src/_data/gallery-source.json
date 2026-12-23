@@ -3,6 +3,55 @@
     {
       "tour": "vimy",
       "label": "Vimy Ridge",
+      "full": "/photos/guests/vimy-trench-group.jpg",
+      "thumb": "/photos/guests/thumbs/vimy-trench-group.jpg",
+      "alt": "A group walking through the preserved Canadian front-line trenches at Vimy Ridge"
+    },
+    {
+      "tour": "flanders",
+      "label": "Flanders Fields",
+      "full": "/photos/guests/menin-gate-sunset.jpg",
+      "thumb": "/photos/guests/thumbs/menin-gate-sunset.jpg",
+      "alt": "The Menin Gate in Ypres under a sunset sky"
+    },
+    {
+      "tour": "somme",
+      "label": "The Somme",
+      "full": "/photos/guests/beaumont-hamel-ceremony.jpg",
+      "thumb": "/photos/guests/thumbs/beaumont-hamel-ceremony.jpg",
+      "alt": "A flypast during a ceremony at the Beaumont-Hamel Newfoundland Memorial"
+    },
+    {
+      "tour": "vimy",
+      "label": "Vimy Ridge",
+      "full": "/photos/guests/vimy-night-side.jpg",
+      "thumb": "/photos/guests/thumbs/vimy-night-side.jpg",
+      "alt": "The Canadian National Vimy Memorial lit up at night"
+    },
+    {
+      "tour": "flanders",
+      "label": "Flanders Fields",
+      "full": "/photos/guests/brooding-soldier.jpg",
+      "thumb": "/photos/guests/thumbs/brooding-soldier.jpg",
+      "alt": "The Brooding Soldier, the St. Julien Canadian Memorial"
+    },
+    {
+      "tour": "flanders",
+      "label": "Flanders Fields",
+      "full": "/photos/guests/flanders-family-grave.jpg",
+      "thumb": "/photos/guests/thumbs/flanders-family-grave.jpg",
+      "alt": "Four visitors at a relative's grave in Flanders with a poppy wreath"
+    },
+    {
+      "tour": "flanders",
+      "label": "Flanders Fields",
+      "full": "/photos/guests/menin-gate-arch.jpg",
+      "thumb": "/photos/guests/thumbs/menin-gate-arch.jpg",
+      "alt": "Looking through the arch of the Menin Gate toward Ypres"
+    },
+    {
+      "tour": "vimy",
+      "label": "Vimy Ridge",
       "full": "/photos/vimy/vimy-01.jpg",
       "thumb": "/photos/vimy/thumbs/vimy-01.jpg",
       "alt": "Vimy Ridge battlefield photograph"

@@ -23,7 +23,7 @@ permalink: "/special-tours.html"
   <div class="container">
     {% for tour in specialTours %}
     <article class="feature-tour" data-reveal>
-      <a href="/special-tours/{{ tour.slug }}.html" class="feature-tour-media"><img src="{{ tour.heroImage }}" alt="{{ tour.heroAlt }}" width="1200" height="800"></a>
+      <a href="/special-tours/{{ tour.slug }}.html" class="feature-tour-media"><img src="{{ tour.cardImage or tour.heroImage }}" alt="{% if tour.cardImage %}{{ tour.cardAlt }}{% else %}{{ tour.heroAlt }}{% endif %}" width="1200" height="800" loading="lazy"></a>
       <div class="feature-tour-body">
         <span class="eyebrow">{{ tour.dateLabel }}</span>
         <h2><a href="/special-tours/{{ tour.slug }}.html">{{ tour.name }}</a></h2>
