@@ -245,7 +245,7 @@ collections:
                   - { label: "Answer (supports [link text](/page.html) style links)", name: "a", widget: "text" }
 
   - name: "guide"
-    label: "Meet Your Guide"
+    label: "Why Travel With Us"
     files:
       - name: "guide"
         label: "Guide Bio Page"
@@ -256,6 +256,10 @@ collections:
           - { label: "Hero Image Alt Text", name: "heroAlt", widget: "string" }
           - { label: "Hero Intro Sentence", name: "heroIntro", widget: "text" }
           - { label: "Portrait / Side Image", name: "portraitImage", widget: "image" }
+          - { label: "Portrait Caption", name: "portraitCaption", widget: "string" }
+          - { label: "Story Heading", name: "storyHeading", widget: "string" }
+          - { label: "Vimy Paragraph (beside the Vimy photo)", name: "vimyParagraph", widget: "text" }
+          - { label: "Teaching Paragraph", name: "teachingParagraph", widget: "text" }
           - { label: "Portrait Image Alt Text", name: "portraitAlt", widget: "string" }
           - label: "Credentials List"
             name: "credentials"

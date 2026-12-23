@@ -101,3 +101,14 @@
   from = "/special-tours/loyal-edmonton-regiment-association-tour.html"
   to = "/special-tours/ultimate-canadian-battlefield-tour"
   status = 301
+
+# Guide page became "Why Travel With Us"
+[[redirects]]
+  from = "/guide"
+  to = "/why-travel-with-us"
+  status = 301
+
+[[redirects]]
+  from = "/guide.html"
+  to = "/why-travel-with-us"
+  status = 301
