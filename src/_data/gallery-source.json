@@ -10,6 +10,13 @@
     {
       "tour": "vimy",
       "label": "Vimy Ridge",
+      "full": "/photos/web/vimy-frontline-craters-aerial.jpg",
+      "thumb": "/photos/web/thumbs/vimy-frontline-craters-aerial.jpg",
+      "alt": "Aerial view of the preserved front-line trenches and mine craters at Vimy Ridge"
+    },
+    {
+      "tour": "vimy",
+      "label": "Vimy Ridge",
       "full": "/photos/web/guests-vimy-trench-group.jpg",
       "thumb": "/photos/guests/thumbs/vimy-trench-group.jpg",
       "alt": "A group walking through the preserved Canadian front-line trenches at Vimy Ridge"

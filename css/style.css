@@ -2088,3 +2088,4 @@ html.js [data-reveal="true"] {
   #bookingForm [data-step] > .hero-actions { flex-wrap: wrap; }
   #bookingForm [data-step] > .hero-actions .btn { white-space: normal; max-width: 100%; }
 }
+@media (min-width: 980px) { .gallery-grid--thirds { grid-template-columns: repeat(3, 1fr); } }

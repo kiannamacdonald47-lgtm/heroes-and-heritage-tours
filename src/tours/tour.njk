@@ -135,7 +135,7 @@ eleventyComputed:
       <span class="eyebrow">{{ tour.shortName }} in pictures</span>
       <h2>What you'll see on this tour.</h2>
     </div>
-    <div class="gallery-grid gallery-grid--captioned" data-reveal>
+    <div class="gallery-grid gallery-grid--captioned{% if tour.galleryImages.length == 9 %} gallery-grid--thirds{% endif %}" data-reveal>
       {% for img in tour.galleryImages %}
       <figure class="gallery-figure">
         <button class="gallery-item" data-gallery-item data-full="{{ img.src | replace('/thumbs/', '/') }}"{% if img.caption %} data-caption="{{ img.caption }}"{% endif %}><img src="{{ img.src }}" alt="{{ img.alt }}" loading="lazy"></button>
