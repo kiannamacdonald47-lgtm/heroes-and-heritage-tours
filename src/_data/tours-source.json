@@ -416,7 +416,7 @@
           ],
           "facts": [
             "Departure: Arras, 12:00 PM",
-            "Accommodation: Arras"
+            "Accommodation: Arras (four-star hotel)"
           ]
         },
         {
@@ -431,7 +431,7 @@
           ],
           "facts": [
             "Meals included: Breakfast",
-            "Accommodation: Arras"
+            "Accommodation: Arras (four-star hotel)"
           ]
         },
         {
@@ -447,7 +447,7 @@
           ],
           "facts": [
             "Meals included: Breakfast",
-            "Accommodation: Dieppe"
+            "Accommodation: Dieppe (four-star hotel)"
           ]
         },
         {
@@ -463,7 +463,7 @@
           ],
           "facts": [
             "Meals included: Breakfast",
-            "Accommodation: Bayeux"
+            "Accommodation: Caen (four-star hotel)"
           ]
         },
         {
@@ -489,7 +489,7 @@
       "appointmentOnly": false,
       "intro": [
         "Follow Canadians through two world wars on a five-day battlefield tour of Belgium and France. Beginning in historic Arras, spend a day in Flanders and a day on the Somme and Vimy Ridge before travelling west to Dieppe, the airborne battlefields of D-Day and Juno Beach.",
-        "Walk preserved First World War trenches at Beaumont-Hamel and Vimy Ridge, and hear the Last Post beneath the Menin Gate. At Dieppe, see the ground where Canadians landed on 19 August 1942. In Normandy, follow the 1st Canadian Parachute Battalion at Varaville, British glider troops at Pegasus Bridge, and Canadian soldiers from Juno Beach to the edge of Caen. Accommodation, small-group transportation and expert battlefield interpretation are included."
+        "Walk preserved First World War trenches at Beaumont-Hamel and Vimy Ridge, and hear the Last Post beneath the Menin Gate. At Dieppe, see the ground where Canadians landed on 19 August 1942. In Normandy, follow the 1st Canadian Parachute Battalion at Varaville, British glider troops at Pegasus Bridge, and Canadian soldiers from Juno Beach to the edge of Caen. Four-star hotel accommodation throughout, small-group transportation and expert battlefield interpretation are included."
       ],
       "combo": true,
       "tagline": "From Passchendaele and Vimy Ridge to Dieppe, Pegasus Bridge and Juno Beach.",
@@ -500,7 +500,7 @@
       "inclusions": [
         "Expert English-speaking First and Second World War battlefield guide",
         "Comfortable, air-conditioned touring vehicle throughout the five-day journey",
-        "Four nights accommodation: two nights in Arras, one in Dieppe and one in Bayeux",
+        "Four nights in four-star hotels: two nights in Arras, one in Dieppe and one in Caen",
         "Four buffet breakfasts, one lunch and one group dinner",
         "All scheduled battlefield, museum and attraction admission fees",
         "Pick-up in Arras and final drop-off in Bayeux"
