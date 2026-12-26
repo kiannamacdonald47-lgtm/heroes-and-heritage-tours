@@ -26,7 +26,7 @@ const escapeHtml = (value) =>
 function meetingInstructions(record) {
   const tour = tours.find((t) => t.slug === record.tourSlug) || {};
   const isParisDeparture = tour.parisAvailable && record.departureCity === "Paris";
-  const point = isParisDeparture ? PARIS_TRAIN_INSTRUCTIONS : (tour.meetingPoint || FALLBACK_MEETING_POINT);
+  const point = isParisDeparture ? (tour.parisMeetingPoint || PARIS_TRAIN_INSTRUCTIONS) : (tour.meetingPoint || FALLBACK_MEETING_POINT);
   return tour.emailNote ? `${point} ${tour.emailNote}` : point;
 }
 

@@ -67,7 +67,7 @@ permalink: "/tours.html"
           {% if routes[tour.slug] %}<ol class="journey-route" aria-label="Main stops">{% for stop in routes[tour.slug] %}<li>{{ stop }}</li>{% endfor %}</ol>{% endif %}
           {% if tour.heritage %}<p class="heritage-tag">{% if tour.heritage == "both" %}Two UNESCO World Heritage and National Historic Sites{% else %}UNESCO World Heritage and National Historic Site{% endif %}</p>{% endif %}
           <p class="tour-card-desc">{{ tour.cardDesc }}</p>
-          <p class="journey-card-when">{{ tour.schedule }} &middot; Departs {{ tour.departureCity }}</p>
+          <p class="journey-card-when">{{ tour.schedule }} &middot; Departs {% if tour.parisAvailable %}Arras or Paris{% else %}{{ tour.departureCity }}{% endif %}</p>
           <div class="tour-card-footer">
             <div class="tour-card-price"><span class="amount">${{ tour.price | currency }}</span><span class="unit">CAD / person</span></div>
             <a href="/tours/{{ tour.slug }}.html" class="btn btn-primary">See the Itinerary</a>

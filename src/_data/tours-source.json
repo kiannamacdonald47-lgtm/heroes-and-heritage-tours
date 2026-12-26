@@ -515,7 +515,9 @@
       "minNoticeDays": 7,
       "heritage": "both",
       "sharesDatesWith": "western-front-normandy-5day",
-      "minGuests": 2
+      "minGuests": 2,
+      "parisAvailable": true,
+      "parisMeetingPoint": "Your train from Paris Gare du Nord to Arras leaves on Monday morning. We will email your train details before your tour. When you arrive in Arras, go to the main entrance of the station, where your battlefield guide will meet you for the 12:00 PM departure. Your train from Bayeux back to Paris on Friday evening is included."
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of traffic, weather, museum opening times, battlefield access, commemorative events or other operational requirements. Accommodation is based on double or twin occupancy. Prices are per person, with no single supplement for solo travellers. Private and customised versions of this tour are available on request.",
@@ -698,7 +700,9 @@
       "minNoticeDays": 7,
       "heritage": "both",
       "sharesDatesWith": "western-front-omaha-5day",
-      "minGuests": 2
+      "minGuests": 2,
+      "parisAvailable": true,
+      "parisMeetingPoint": "Your train from Paris Gare du Nord to Arras leaves on Monday morning. We will email your train details before your tour. When you arrive in Arras, go to the main entrance of the station, where your battlefield guide will meet you for the 12:00 PM departure. Your train from Caen back to Paris on Friday evening is included."
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate weather, traffic, site availability, commemorative events or the interests of guests. Private and customised battlefield tours are available upon request.",
