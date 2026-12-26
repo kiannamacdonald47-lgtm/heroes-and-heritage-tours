@@ -40,6 +40,8 @@ eleventyComputed:
           <p class="heritage-panel"><strong>UNESCO World Heritage</strong> {% if tour.heritage == "both" %}The Vimy and Beaumont-Hamel memorials are the only two National Historic Sites of Canada outside the country, and both are UNESCO listed.{% else %}The Vimy Memorial is UNESCO listed, and one of only two National Historic Sites of Canada outside the country.{% endif %}</p>
           {% endif %}
 
+          {% if tour.partnerNote %}<p class="body-text"><strong>{{ tour.partnerNote }}</strong></p>{% endif %}
+
           <div class="itinerary">
             {% for day in tour.itinerary %}
             <div class="itinerary-day">
@@ -119,6 +121,7 @@ eleventyComputed:
           <a href="/contact.html" class="btn btn-ghost btn-block">Ask a question first</a>
           {% endif %}
           <ul class="book-notes">
+            {% if tour.partnerNote %}<li><strong>Partner tour.</strong> {{ tour.partnerNote }}</li>{% endif %}
             {% if tour.minGuests %}<li><strong>Minimum {{ tour.minGuests }} people</strong> needed to run this tour.</li>{% endif %}
             <li><strong>30% deposit</strong> holds your place. Full refund up to 21 days before your tour. <a href="/terms.html">See terms</a></li>
             <li><strong>Save 10%</strong> for Canadian Armed Forces veterans and youth 16 and under. {% if tour.bookingMethod == "email" %}Tell us when you enquire.{% else %}Add it when you book.{% endif %}</li>
