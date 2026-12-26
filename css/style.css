@@ -1931,6 +1931,11 @@ html.js [data-reveal="true"] {
 .review-band figcaption { margin-top: var(--space-2); font-size: 16px; color: var(--cream-text-muted); }
 .review-band a { color: #FFF; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; margin-left: 12px; white-space: nowrap; }
 
+.tour-region + .tour-region { margin-top: var(--space-6); }
+.tour-region-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-bottom: var(--space-3); padding-bottom: 12px; border-bottom: 3px solid var(--red); }
+.tour-region-head h3 { margin: 0; font-size: 1.9rem; }
+.tour-region-head p { margin: 0; font-size: 16px; font-weight: 600; color: var(--foreground-muted); }
+
 .journeys { display: grid; gap: var(--space-4); }
 @media (min-width: 900px) { .journeys { grid-template-columns: repeat(2, 1fr); } }
 .journey-card { background: var(--surface); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card); display: flex; flex-direction: column; }

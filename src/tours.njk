@@ -6,8 +6,7 @@ activeNav: tours
 permalink: "/tours.html"
 ---
 {% from "partials/macros.njk" import tourCard %}
-{# Day tours shown first, in this order. Any other day tour follows; Vimy 110 has its own banner. #}
-{% set featuredDaySlugs = ["vimy-to-victory", "juno-beach-bayeux", "dieppe-raid"] %}
+{# Day tours are grouped by region (the "Normandy region" switch in the CMS); Vimy 110 has its own banner. #}
 
 <header class="hero hero--compact">
   <div class="hero-media">
@@ -30,9 +29,19 @@ permalink: "/tours.html"
       <span class="eyebrow">Day tours</span>
       <h2>One day on the battlefields.</h2>
     </div>
-    <div class="tours-grid tours-grid--rows" data-reveal>
-      {% for slug in featuredDaySlugs %}{% for tour in tours %}{% if tour.slug == slug %}{{ tourCard(tour) }}{% endif %}{% endfor %}{% endfor %}
-      {% for tour in tours %}{% if not tour.combo and tour.slug not in featuredDaySlugs and tour.slug != "vimy-110-day-tour" %}{{ tourCard(tour) }}{% endif %}{% endfor %}
+    <div class="tour-region" id="westernFrontDays">
+      <div class="tour-region-head" data-reveal><h3>Western Front</h3><p>First World War &middot; from Arras or Paris</p></div>
+      <div class="tours-grid tours-grid--rows" data-reveal>
+        {% for tour in tours %}{% if not tour.combo and not tour.normandyRegion and tour.slug == "vimy-to-victory" %}{{ tourCard(tour) }}{% endif %}{% endfor %}
+        {% for tour in tours %}{% if not tour.combo and not tour.normandyRegion and tour.slug != "vimy-to-victory" and tour.slug != "vimy-110-day-tour" %}{{ tourCard(tour) }}{% endif %}{% endfor %}
+      </div>
+    </div>
+    <div class="tour-region" id="normandyDays">
+      <div class="tour-region-head" data-reveal><h3>Normandy</h3><p>Second World War &middot; from Dieppe or Bayeux</p></div>
+      <div class="tours-grid tours-grid--rows" data-reveal>
+        {% for tour in tours %}{% if not tour.combo and tour.normandyRegion and tour.slug == "dieppe-raid" %}{{ tourCard(tour) }}{% endif %}{% endfor %}
+        {% for tour in tours %}{% if not tour.combo and tour.normandyRegion and tour.slug != "dieppe-raid" and tour.slug != "vimy-110-day-tour" %}{{ tourCard(tour) }}{% endif %}{% endfor %}
+      </div>
     </div>
   </div>
 </section>
