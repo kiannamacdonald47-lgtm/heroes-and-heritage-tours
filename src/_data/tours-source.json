@@ -342,8 +342,8 @@
       ],
       "badge": "5 Day Tour",
       "scheduleFull": "Departs Arras every Monday and concludes in Caen on Friday. Please book at least 7 days ahead.",
-      "shortName": "Western Front & Normandy (5 Day)",
-      "price": 3685,
+      "shortName": "The Complete Canadian Tour (5 Day)",
+      "price": 3785,
       "galleryImages": [
         {
           "src": "/photos/web/thumbs/2-2.jpg",
@@ -485,7 +485,7 @@
           ]
         }
       ],
-      "name": "5-Day Canadian Western Front & Normandy Battlefield Tour",
+      "name": "The Complete Canadian Tour: Western Front, Dieppe & Juno Beach",
       "slug": "western-front-normandy-5day",
       "appointmentOnly": false,
       "intro": [
@@ -512,7 +512,7 @@
       "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour.",
       "minNoticeDays": 7,
       "heritage": "both",
-      "sharesDatesWith": "western-front-dday-beaches-5day"
+      "sharesDatesWith": "vimy-to-dday-5day"
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of traffic, weather, museum opening times, battlefield access, commemorative events or other operational requirements. Accommodation is based on double or twin occupancy. Prices are per person, with no single supplement for solo travellers. Private and customised versions of this tour are available on request.",
@@ -524,7 +524,7 @@
       ],
       "badge": "5 Day Tour",
       "scheduleFull": "Departs Arras every Monday and concludes in Bayeux on Friday. Please book at least 7 days ahead.",
-      "shortName": "Western Front & D-Day Beaches (5 Day)",
+      "shortName": "Vimy to D-Day (5 Day)",
       "price": 3685,
       "galleryImages": [
         {
@@ -669,8 +669,8 @@
           ]
         }
       ],
-      "name": "5-Day Western Front & D-Day Beaches Battlefield Tour",
-      "slug": "western-front-dday-beaches-5day",
+      "name": "Vimy to D-Day: Western Front, Omaha & Juno Beach",
+      "slug": "vimy-to-dday-5day",
       "appointmentOnly": false,
       "intro": [
         "Journey across two world wars on an unforgettable five-day battlefield tour through France and Belgium. Beginning in historic Arras, follow the Canadian and Newfoundland experience from the Somme and Vimy Ridge into the battlefields of Flanders and Passchendaele before travelling west to Normandy and the beaches of D-Day.",
