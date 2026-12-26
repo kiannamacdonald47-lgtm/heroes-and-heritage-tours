@@ -13,6 +13,12 @@ module.exports = function (eleventyConfig) {
     return Number(value).toLocaleString("en-US");
   });
 
+  // The live site serves pages without .html, so canonicals and the sitemap use that form.
+  eleventyConfig.addFilter("cleanUrl", (url) => (url || "/").replace(/\/index\.html$/, "/").replace(/\.html$/, ""));
+
+  // JSON-LD helper: safe to print inside a <script> block.
+  eleventyConfig.addFilter("jsonLd", (value) => JSON.stringify(value).replace(/</g, "\\u003c"));
+
   eleventyConfig.addFilter("md", (value) => {
     return markdownIt.renderInline(value || "");
   });

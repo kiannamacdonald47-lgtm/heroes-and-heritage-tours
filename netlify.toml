@@ -112,3 +112,14 @@
   from = "/guide.html"
   to = "/why-travel-with-us"
   status = 301
+
+# Old Vimy 110 address reported as a 404 in Search Console
+[[redirects]]
+  from = "/special-tours/vimy-110"
+  to = "/tours/vimy-110-day-tour"
+  status = 301
+
+[[redirects]]
+  from = "/special-tours/vimy-110.html"
+  to = "/tours/vimy-110-day-tour"
+  status = 301

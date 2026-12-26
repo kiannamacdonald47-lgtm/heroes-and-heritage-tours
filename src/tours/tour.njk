@@ -7,8 +7,8 @@ pagination:
 permalink: "/tours/{{ tour.slug }}.html"
 activeNav: tours
 eleventyComputed:
-  title: "{{ tour.name | safe }} | Heroes and Heritage Tours"
-  description: "{{ tour.cardDesc }}"
+  title: "{% if seo[tour.slug] %}{{ seo[tour.slug].title | safe }}{% else %}{{ tour.name | safe }} | Heroes and Heritage Tours{% endif %}"
+  description: "{% if seo[tour.slug] %}{{ seo[tour.slug].description | safe }}{% else %}{{ tour.cardDesc | safe }}{% endif %}"
 ---
 {% from "partials/macros.njk" import tourCard %}
 
