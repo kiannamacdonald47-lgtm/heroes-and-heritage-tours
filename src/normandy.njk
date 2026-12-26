@@ -53,8 +53,8 @@ permalink: "/normandy.html"
   <div class="container">
     <div class="section-head" data-reveal>
       <span class="eyebrow">Multi-day tours</span>
-      <h2>From the Western Front to Normandy.</h2>
-      <p class="lede">Two five-day journeys through both world wars: one by way of Dieppe, the other by way of Honfleur and Omaha Beach.</p>
+      <h2>Two world wars in five days.</h2>
+      <p class="lede">Two journeys from Flanders to the Normandy beaches: one by way of Dieppe, the other by way of Honfleur and Omaha Beach.</p>
     </div>
 
     {% for tour in tours %}{% if tour.slug == "western-front-normandy-5day" %}
@@ -64,7 +64,7 @@ permalink: "/normandy.html"
         <span class="tour-card-badge tour-card-badge--combo">{{ tour.badge }}</span>
       </a>
       <div class="feature-tour-body">
-        <h3 class="h2"><a href="/tours/{{ tour.slug }}.html">The Complete Canadian Tour</a></h3>
+        <h3 class="h2"><a href="/tours/{{ tour.slug }}.html">The Signature Tour</a></h3>
         <p class="body-text">{{ tour.cardDesc }}</p>
         <ul class="plain-list plain-list--ticks">
           <li>{{ tour.schedule }} from {{ tour.departureCity }}, finishing in Caen on Friday</li>
@@ -82,7 +82,7 @@ permalink: "/normandy.html"
     </article>
     {% endif %}{% endfor %}
 
-    <h3 class="day-strip-title" data-reveal>Your five days on The Complete Canadian Tour</h3>
+    <h3 class="day-strip-title" data-reveal>Your five days on The Signature Tour</h3>
     <ol class="day-strip" data-reveal>
       {% for d in journeyDays %}
       <li>
@@ -96,14 +96,14 @@ permalink: "/normandy.html"
       {% endfor %}
     </ol>
 
-    {% for tour in tours %}{% if tour.slug == "vimy-to-dday-5day" %}
+    {% for tour in tours %}{% if tour.slug == "western-front-omaha-5day" %}
     <article class="feature-tour" style="margin-top: var(--space-6);" data-reveal>
       <a href="/tours/{{ tour.slug }}.html" class="feature-tour-media">
         <img src="{{ tour.cardImage | replace('/thumbs/', '/') }}" alt="{{ tour.cardAlt }}" width="1800" height="1350" loading="lazy">
         <span class="tour-card-badge tour-card-badge--combo">{{ tour.badge }}</span>
       </a>
       <div class="feature-tour-body">
-        <h3 class="h2"><a href="/tours/{{ tour.slug }}.html">Vimy to <span style="white-space: nowrap;">D-Day</span></a></h3>
+        <h3 class="h2"><a href="/tours/{{ tour.slug }}.html">Western Front to Normandy</a></h3>
         <p class="body-text">{{ tour.cardDesc }}</p>
         <ul class="plain-list plain-list--ticks">
           <li>{{ tour.schedule }} from {{ tour.departureCity }}, finishing in Bayeux on Friday</li>

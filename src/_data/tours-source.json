@@ -231,7 +231,7 @@
       ],
       "badge": "2 Day Tour",
       "scheduleFull": "Departs Arras every Sunday and Monday. Monday departures visit Flanders on day 1, and Vimy Ridge and the Somme on day 2. Accommodation and meals are not included.",
-      "shortName": "The Signature (2 Day)",
+      "shortName": "Vimy, Somme & Flanders (2 Day)",
       "price": 575,
       "galleryImages": [
         {
@@ -312,7 +312,7 @@
       "name": "2-Day Canadian Battlefield Tour: Vimy, Somme & Flanders Fields",
       "slug": "signature-2-day",
       "intro": [
-        "Discover the essential Canadian battlefields of the First World War on a two-day journey across northern France and Belgium. Based in historic Arras, The Signature combines our Vimy Ridge & The Somme and Flanders Fields & Passchendaele tours into one comprehensive small-group experience.",
+        "Discover the essential Canadian battlefields of the First World War on a two-day journey across northern France and Belgium. Based in historic Arras, this tour combines our Vimy Ridge & The Somme and Flanders Fields & Passchendaele tours into one comprehensive small-group experience.",
         "Walk preserved trenches at Beaumont-Hamel and Vimy Ridge, follow Canadian soldiers onto the Somme at Courcelette, and stand beneath the Canadian National Vimy Memorial. On the second day, travel north through Hill 70 and the Christmas Truce battlefields to Ypres, before exploring Essex Farm, Passchendaele, and Saint Julian. Across two days, personal stories, original landscapes and battlefield archaeology bring Canada’s Western Front experience to life."
       ],
       "combo": true,
@@ -342,7 +342,7 @@
       ],
       "badge": "5 Day Tour",
       "scheduleFull": "Departs Arras every Monday and concludes in Caen on Friday. Please book at least 7 days ahead.",
-      "shortName": "The Complete Canadian Tour (5 Day)",
+      "shortName": "The Signature Tour (5 Day)",
       "price": 3785,
       "galleryImages": [
         {
@@ -485,7 +485,7 @@
           ]
         }
       ],
-      "name": "The Complete Canadian Tour: Western Front, Dieppe & Juno Beach",
+      "name": "The Signature Tour: Canadian Western Front, Dieppe & Juno Beach",
       "slug": "western-front-normandy-5day",
       "appointmentOnly": false,
       "intro": [
@@ -512,7 +512,7 @@
       "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour.",
       "minNoticeDays": 7,
       "heritage": "both",
-      "sharesDatesWith": "vimy-to-dday-5day"
+      "sharesDatesWith": "western-front-omaha-5day"
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of traffic, weather, museum opening times, battlefield access, commemorative events or other operational requirements. Accommodation is based on double or twin occupancy. Prices are per person, with no single supplement for solo travellers. Private and customised versions of this tour are available on request.",
@@ -524,7 +524,7 @@
       ],
       "badge": "5 Day Tour",
       "scheduleFull": "Departs Arras every Monday and concludes in Bayeux on Friday. Please book at least 7 days ahead.",
-      "shortName": "Vimy to D-Day (5 Day)",
+      "shortName": "Western Front to Normandy (5 Day)",
       "price": 3685,
       "galleryImages": [
         {
@@ -669,8 +669,8 @@
           ]
         }
       ],
-      "name": "Vimy to D-Day: Western Front, Omaha & Juno Beach",
-      "slug": "vimy-to-dday-5day",
+      "name": "Western Front to Normandy: Vimy, Omaha & Juno Beach",
+      "slug": "western-front-omaha-5day",
       "appointmentOnly": false,
       "intro": [
         "Journey across two world wars on an unforgettable five-day battlefield tour through France and Belgium. Beginning in historic Arras, follow the Canadian and Newfoundland experience from the Somme and Vimy Ridge into the battlefields of Flanders and Passchendaele before travelling west to Normandy and the beaches of D-Day.",
