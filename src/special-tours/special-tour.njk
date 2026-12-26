@@ -17,7 +17,7 @@ eleventyComputed:
   </div>
   <div class="container">
     <div class="hero-content">
-      <span class="eyebrow">Special tour · {{ tour.dateLabel }} {% if tour.chapters %}· {{ tour.duration }}{% else %}· Coming soon{% endif %}</span>
+      <span class="eyebrow">Coach journey · {{ tour.dateLabel }} {% if tour.chapters %}· {{ tour.duration }}{% else %}· Coming soon{% endif %}</span>
       <h1>{{ tour.name }}</h1>
       {% if tour.tagline %}<p class="lede">{{ tour.tagline }}</p>{% endif %}
     </div>
@@ -28,7 +28,7 @@ eleventyComputed:
 {% set tick %}<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endset %}
 <section class="section">
   <div class="container">
-    <p class="mono-label" style="margin-bottom: var(--space-4);"><a href="/index.html" style="color: inherit;">Home</a> / <a href="/special-tours.html" style="color: inherit;">Special Tours</a> / {{ tour.name }}</p>
+    <p class="mono-label" style="margin-bottom: var(--space-4);"><a href="/index.html" style="color: inherit;">Home</a> / <a href="/special-tours.html" style="color: inherit;">14-Day Coach Journeys</a> / {{ tour.name }}</p>
     <div class="tour-layout">
       <div class="stack" style="gap: var(--space-4);">
         {% for p in tour.intro %}<p class="body-text">{{ p }}</p>{% endfor %}
