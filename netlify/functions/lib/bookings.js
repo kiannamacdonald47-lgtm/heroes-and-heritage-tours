@@ -12,6 +12,13 @@ function isClosed(record) {
   return block > 0 && block + (record.totalGuests || 0) >= LEGACY_CAPACITY;
 }
 
+// Two tours that share a guide and departure day name each other in
+// "sharesDatesWith". A date is taken for one when the other is closed or
+// already has guests that day.
+function isTakenByPartner(record) {
+  return isClosed(record) || Boolean(record && record.totalGuests > 0);
+}
+
 // Netlify's automatic Blobs environment injection (NETLIFY_BLOBS_CONTEXT)
 // isn't reaching this site's functions for reasons unrelated to bundler
 // choice, so credentials are supplied explicitly instead of relying on
@@ -184,6 +191,7 @@ async function listTourReminderRecords(store) {
 
 module.exports = {
   isClosed,
+  isTakenByPartner,
   bookingsStore,
   balanceStore,
   bookingKey,

@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Canadian Normandy Tours: Juno Beach & Dieppe | Heroes and Heritage"
-description: "Juno Beach and Dieppe day tours, plus a 5-day Canadian battlefield journey from the Western Front to Normandy."
+description: "Juno Beach and Dieppe day tours, plus two 5-day battlefield journeys from the Western Front to Normandy."
 activeNav: normandy
 permalink: "/normandy.html"
 ---
@@ -15,7 +15,7 @@ permalink: "/normandy.html"
     <div class="hero-content">
       <span class="eyebrow">Normandy</span>
       <h1>Stand where the Allies landed.</h1>
-      <p class="lede">Juno Beach and Dieppe day tours, or a five-day journey from the Western Front to the Normandy beaches.</p>
+      <p class="lede">Juno Beach and Dieppe day tours, or one of two five-day journeys from the Western Front to the Normandy beaches.</p>
     </div>
   </div>
 </header>
@@ -54,7 +54,7 @@ permalink: "/normandy.html"
     <div class="section-head" data-reveal>
       <span class="eyebrow">Multi-day tours</span>
       <h2>From the Western Front to Normandy.</h2>
-      <p class="lede">Follow the Canadian story through both world wars in one five-day journey.</p>
+      <p class="lede">Two five-day journeys through both world wars: one by way of Dieppe, the other by way of Honfleur and Omaha Beach.</p>
     </div>
 
     {% for tour in tours %}{% if tour.slug == "western-front-normandy-5day" %}
@@ -82,7 +82,7 @@ permalink: "/normandy.html"
     </article>
     {% endif %}{% endfor %}
 
-    <h3 class="day-strip-title" data-reveal>Your five days</h3>
+    <h3 class="day-strip-title" data-reveal>Your five days, by way of Dieppe</h3>
     <ol class="day-strip" data-reveal>
       {% for d in journeyDays %}
       <li>
@@ -95,6 +95,31 @@ permalink: "/normandy.html"
       </li>
       {% endfor %}
     </ol>
+
+    {% for tour in tours %}{% if tour.slug == "western-front-dday-beaches-5day" %}
+    <article class="feature-tour" style="margin-top: var(--space-6);" data-reveal>
+      <a href="/tours/{{ tour.slug }}.html" class="feature-tour-media">
+        <img src="{{ tour.cardImage | replace('/thumbs/', '/') }}" alt="{{ tour.cardAlt }}" width="1800" height="1350" loading="lazy">
+        <span class="tour-card-badge tour-card-badge--combo">{{ tour.badge }}</span>
+      </a>
+      <div class="feature-tour-body">
+        <h3 class="h2"><a href="/tours/{{ tour.slug }}.html">Western Front &amp; <span style="white-space: nowrap;">D-Day</span> Beaches</a></h3>
+        <p class="body-text">{{ tour.cardDesc }}</p>
+        <ul class="plain-list plain-list--ticks">
+          <li>{{ tour.schedule }} from {{ tour.departureCity }}, finishing in Bayeux on Friday</li>
+          <li>Four nights&rsquo; accommodation: two in Arras and two in Bayeux</li>
+          <li>Four breakfasts, one lunch and a group dinner</li>
+          <li>All scheduled admission fees</li>
+          <li>No single supplement for solo travellers</li>
+        </ul>
+        <div class="tour-card-price"><span class="amount amount--lg">${{ tour.price | currency }}</span><span class="unit">CAD / person</span></div>
+        <div class="hero-actions">
+          <a href="/tours/{{ tour.slug }}.html" class="btn btn-primary">See the Itinerary</a>
+          <a href="/booking/?tour={{ tour.slug }}" class="btn btn-ghost">Choose a Date</a>
+        </div>
+      </div>
+    </article>
+    {% endif %}{% endfor %}
   </div>
 </section>
 

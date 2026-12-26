@@ -1,6 +1,6 @@
 const Stripe = require("stripe");
 const tours = require("../../src/_data/tours.js");
-const { bookingsStore, getRecord, isClosed } = require("./lib/bookings");
+const { bookingsStore, getRecord, isClosed, isTakenByPartner } = require("./lib/bookings");
 
 const { priceBooking, discountLabel } = require("./lib/pricing");
 
@@ -36,7 +36,8 @@ exports.handler = async (event) => {
   try {
     const store = bookingsStore();
     const record = await getRecord(store, tour.slug, data.preferredDateISO);
-    if (isClosed(record)) {
+    const partner = tour.sharesDatesWith ? await getRecord(store, tour.sharesDatesWith, data.preferredDateISO) : null;
+    if (isClosed(record) || isTakenByPartner(partner)) {
       return { statusCode: 409, body: "This date isn't available. Please choose another date." };
     }
   } catch (err) {
