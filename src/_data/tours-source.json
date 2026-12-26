@@ -334,188 +334,6 @@
     },
     {
       "footnote": "The order and content of the itinerary may be adjusted because of traffic, weather, museum opening times, battlefield access, commemorative events or other operational requirements. Accommodation is based on double or twin occupancy. Prices are per person, with no single supplement for solo travellers. Private and customised versions of this tour are available on request.",
-      "heroImage": "/photos/web/normandy5day-normandy5day-cover.jpg",
-      "cardDesc": "Journey from Passchendaele, Vimy Ridge and the Somme to Dieppe, Pegasus Bridge and Juno Beach on a five-day battlefield tour through Belgium and France.",
-      "singleSupplement": null,
-      "runDays": [
-        1
-      ],
-      "badge": "5 Day Tour",
-      "scheduleFull": "Departs Arras every Monday and concludes in Caen on Friday. Please book at least 7 days ahead.",
-      "shortName": "The Signature Tour (5 Day)",
-      "price": 3785,
-      "galleryImages": [
-        {
-          "src": "/photos/web/thumbs/2-2.jpg",
-          "alt": "Beaumont-Hamel Newfoundland Memorial on the Somme battlefield in France",
-          "caption": "The preserved battlefield at Beaumont-Hamel, a UNESCO World Heritage site"
-        },
-        {
-          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-07-15-54.jpg",
-          "alt": "Courcelette Canadian Memorial on the Somme battlefield",
-          "caption": "The Courcelette Canadian Memorial on the Somme"
-        },
-        {
-          "src": "/photos/web/thumbs/4-2.jpg",
-          "alt": "The Canadian National Vimy Memorial lit up at night",
-          "caption": "The Canadian National Vimy Memorial by night, a UNESCO World Heritage site"
-        },
-        {
-          "src": "/photos/web/thumbs/fb-img-1787318515773.jpg",
-          "alt": "Menin Gate memorial in Ypres Belgium at sunset",
-          "caption": "The Menin Gate and the rooftops of Ypres at sunset"
-        },
-        {
-          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-11-51-14.jpg",
-          "alt": "Essex Farm Advanced Dressing Station near Ypres Belgium",
-          "caption": "Essex Farm, where John McCrae served near Ypres"
-        },
-        {
-          "src": "/photos/web/thumbs/flanders-flanders-cover.jpg",
-          "alt": "The Canada Gate memorial arch at Passchendaele, Belgium",
-          "caption": "The Canada Gate at Crest Farm, Passchendaele"
-        },
-        {
-          "src": "/photos/web/thumbs/dieppe-dieppe-cover.jpg",
-          "alt": "The shingle beach, seafront and town of Dieppe seen from the clifftop",
-          "caption": "Dieppe and its beach, seen from the clifftop"
-        },
-        {
-          "src": "/photos/web/thumbs/dieppe-dieppe-02.jpg",
-          "alt": "Rows of Commonwealth war graves at Dieppe Canadian War Cemetery",
-          "caption": "Dieppe Canadian War Cemetery"
-        },
-        {
-          "alt": "Pegasus Bridge in Normandy, captured by British glider troops on D-Day",
-          "src": "/photos/web/thumbs/normandy5day-normandy5day-06.jpg",
-          "caption": "Pegasus Bridge, where British glider troops landed in the first minutes of D-Day"
-        },
-        {
-          "src": "/photos/web/thumbs/image-chatgpt-27-sept-2026-19-16-31.jpg",
-          "alt": "The Bayeux cathedral in Bayeux Normandy",
-          "caption": "Bayeux Cathedral, in the heart of the old town"
-        },
-        {
-          "src": "/photos/web/thumbs/image-chatgpt-27-sept-2026-19-17-50.jpg",
-          "alt": "Juno Beach Canadian D-Day landing sector in Normandy",
-          "caption": "Juno Beach from above"
-        }
-      ],
-      "cardImage": "/photos/web/thumbs/juno-bayeux-juno-bayeux-02.jpg",
-      "itinerary": [
-        {
-          "heading": "Day 1 (Monday): Flanders Fields & Passchendaele",
-          "note": "Depart Arras at noon and travel north into Belgium, following the Canadian story from Hill 70 to Passchendaele and Ypres.",
-          "isPrefaceNote": true,
-          "items": [
-            "Hill 70 Canadian Memorial and the 1917 battlefield",
-            "Christmas Truce Memorial",
-            "Passchendaele Memorial Museum and the Canadian Memorial at Crest Farm (time permitting)",
-            "St Julien Canadian Memorial, the “Brooding Soldier”",
-            "Essex Farm Advanced Dressing Station and the story of John McCrae",
-            "Evening in Ypres and the Last Post ceremony at the Menin Gate"
-          ],
-          "facts": [
-            "Departure: Arras, 12:00 PM",
-            "Accommodation: Arras (four-star hotel)"
-          ]
-        },
-        {
-          "heading": "Day 2 (Tuesday): Vimy Ridge & The Somme",
-          "note": "Begin on the Somme battlefields of 1916 before following the Canadian Corps north to Vimy Ridge and one of the defining Canadian victories of the First World War.",
-          "isPrefaceNote": true,
-          "items": [
-            "Beaumont-Hamel Newfoundland Memorial and preserved First World War trenches",
-            "Courcelette Canadian battlefield and ADANAC Military Cemetery",
-            "Lunch in Auchonvillers and Mont-Saint-Éloi",
-            "Vimy Ridge, Canadian National Vimy Memorial and Cabaret-Rouge British Cemetery"
-          ],
-          "facts": [
-            "Meals included: Breakfast",
-            "Accommodation: Arras (four-star hotel)"
-          ]
-        },
-        {
-          "heading": "Day 3 (Wednesday): The Dieppe Raid, 1942",
-          "note": "Travel from Arras to the Channel coast in the morning, then spend the afternoon on the battlefields of the raid of 19 August 1942.",
-          "isPrefaceNote": true,
-          "items": [
-            "Morning transfer from Arras to Dieppe",
-            "Blue Beach at Puys and the landing of the Royal Regiment of Canada",
-            "Green Beach and the Pourville battlefield",
-            "Surviving Atlantic Wall defences",
-            "Free time to explore Dieppe later in the afternoon"
-          ],
-          "facts": [
-            "Meals included: Breakfast",
-            "Accommodation: Dieppe (four-star hotel)"
-          ]
-        },
-        {
-          "heading": "Day 4 (Thursday): Airborne D-Day",
-          "note": "Pay your respects at Dieppe Canadian War Cemetery, then travel to Normandy to follow the Canadian and British airborne troops of 6 June 1944.",
-          "isPrefaceNote": true,
-          "items": [
-            "Dieppe Canadian War Cemetery",
-            "Canadian parachute memorial at Varaville",
-            "Pegasus Bridge and the British glider assault",
-            "Mémorial Pegasus museum",
-            "Afternoon free to explore historic Bayeux"
-          ],
-          "facts": [
-            "Meals included: Breakfast",
-            "Accommodation: Caen (four-star hotel)"
-          ]
-        },
-        {
-          "heading": "Day 5 (Friday): Juno Beach to Caen",
-          "note": "Follow the Canadians from the D-Day beaches inland to the battle for Caen, finishing at the Abbaye d’Ardenne.",
-          "isPrefaceNote": true,
-          "items": [
-            "Juno Beach, surviving German bunkers and coastal defences",
-            "Juno Beach Centre",
-            "Canada House at Bernières-sur-Mer, subject to access and timing",
-            "Bény-sur-Mer Canadian War Cemetery",
-            "Authie, Carpiquet airfield and Hill 67 Canadian Memorial",
-            "Abbaye d’Ardenne"
-          ],
-          "facts": [
-            "Meals included: Breakfast",
-            "Tour concludes: Caen, approx. 5:00 PM"
-          ]
-        }
-      ],
-      "name": "The Signature Tour: Canadian Western Front, Dieppe & Juno Beach",
-      "slug": "western-front-normandy-5day",
-      "appointmentOnly": false,
-      "intro": [
-        "Follow Canadians through two world wars on a five-day battlefield tour of Belgium and France. Beginning in historic Arras, spend a day in Flanders and a day on the Somme and Vimy Ridge before travelling west to Dieppe, the airborne battlefields of D-Day and Juno Beach.",
-        "Walk preserved First World War trenches at Beaumont-Hamel and Vimy Ridge, and hear the Last Post beneath the Menin Gate. At Dieppe, see the ground where Canadians landed on 19 August 1942. In Normandy, follow the 1st Canadian Parachute Battalion at Varaville, British glider troops at Pegasus Bridge, and Canadian soldiers from Juno Beach to the edge of Caen. Four-star hotel accommodation throughout, small-group transportation and expert battlefield interpretation are included."
-      ],
-      "combo": true,
-      "tagline": "From Passchendaele and Vimy Ridge to Dieppe, Pegasus Bridge and Juno Beach.",
-      "heroAlt": "Juno Beach in Normandy on a five-day Canadian battlefield tour of France and Belgium",
-      "duration": "5 days / 4 nights",
-      "enquiryNote": "",
-      "schedule": "Every Monday",
-      "inclusions": [
-        "Expert English-speaking First and Second World War battlefield guide",
-        "Comfortable, air-conditioned touring vehicle throughout the five-day journey",
-        "Four nights in four-star hotels: two nights in Arras, one in Dieppe and one in Caen",
-        "Four buffet breakfasts, one lunch and one group dinner",
-        "All scheduled battlefield, museum and attraction admission fees",
-        "Pick-up in Arras and final drop-off in Caen"
-      ],
-      "cardAlt": "A guide leading guests through the D-Day story at the Juno Beach Centre",
-      "bookingMethod": "calendar",
-      "departureCity": "Arras",
-      "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour.",
-      "minNoticeDays": 7,
-      "heritage": "both",
-      "sharesDatesWith": "western-front-omaha-5day"
-    },
-    {
-      "footnote": "The order and content of the itinerary may be adjusted because of traffic, weather, museum opening times, battlefield access, commemorative events or other operational requirements. Accommodation is based on double or twin occupancy. Prices are per person, with no single supplement for solo travellers. Private and customised versions of this tour are available on request.",
       "heroImage": "/photos/web/pointe-du-hoc.jpg",
       "cardDesc": "Journey from Passchendaele, the Somme and Vimy Ridge to Honfleur, Pegasus Bridge and the D-Day beaches of Omaha, Gold and Juno.",
       "singleSupplement": null,
@@ -525,7 +343,7 @@
       "badge": "5 Day Tour",
       "scheduleFull": "Departs Arras every Monday and concludes in Bayeux on Friday. Please book at least 7 days ahead.",
       "shortName": "Western Front to Normandy (5 Day)",
-      "price": 3685,
+      "price": 2895,
       "galleryImages": [
         {
           "src": "/photos/web/thumbs/2-2.jpg",
@@ -696,7 +514,191 @@
       "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour.",
       "minNoticeDays": 7,
       "heritage": "both",
-      "sharesDatesWith": "western-front-normandy-5day"
+      "sharesDatesWith": "western-front-normandy-5day",
+      "minGuests": 2
+    },
+    {
+      "footnote": "The order and content of the itinerary may be adjusted because of traffic, weather, museum opening times, battlefield access, commemorative events or other operational requirements. Accommodation is based on double or twin occupancy. Prices are per person, with no single supplement for solo travellers. Private and customised versions of this tour are available on request.",
+      "heroImage": "/photos/web/normandy5day-normandy5day-cover.jpg",
+      "cardDesc": "Journey from Passchendaele, Vimy Ridge and the Somme to Dieppe, Pegasus Bridge and Juno Beach on a five-day battlefield tour through Belgium and France.",
+      "singleSupplement": null,
+      "runDays": [
+        1
+      ],
+      "badge": "5 Day Tour",
+      "scheduleFull": "Departs Arras every Monday and concludes in Caen on Friday. Please book at least 7 days ahead.",
+      "shortName": "The Signature Tour: Vimy, Dieppe & Juno (5 Day)",
+      "price": 2995,
+      "galleryImages": [
+        {
+          "src": "/photos/web/thumbs/2-2.jpg",
+          "alt": "Beaumont-Hamel Newfoundland Memorial on the Somme battlefield in France",
+          "caption": "The preserved battlefield at Beaumont-Hamel, a UNESCO World Heritage site"
+        },
+        {
+          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-07-15-54.jpg",
+          "alt": "Courcelette Canadian Memorial on the Somme battlefield",
+          "caption": "The Courcelette Canadian Memorial on the Somme"
+        },
+        {
+          "src": "/photos/web/thumbs/4-2.jpg",
+          "alt": "The Canadian National Vimy Memorial lit up at night",
+          "caption": "The Canadian National Vimy Memorial by night, a UNESCO World Heritage site"
+        },
+        {
+          "src": "/photos/web/thumbs/fb-img-1787318515773.jpg",
+          "alt": "Menin Gate memorial in Ypres Belgium at sunset",
+          "caption": "The Menin Gate and the rooftops of Ypres at sunset"
+        },
+        {
+          "src": "/photos/web/thumbs/chatgpt-image-14-sept-2026-11-51-14.jpg",
+          "alt": "Essex Farm Advanced Dressing Station near Ypres Belgium",
+          "caption": "Essex Farm, where John McCrae served near Ypres"
+        },
+        {
+          "src": "/photos/web/thumbs/flanders-flanders-cover.jpg",
+          "alt": "The Canada Gate memorial arch at Passchendaele, Belgium",
+          "caption": "The Canada Gate at Crest Farm, Passchendaele"
+        },
+        {
+          "src": "/photos/web/thumbs/dieppe-dieppe-cover.jpg",
+          "alt": "The shingle beach, seafront and town of Dieppe seen from the clifftop",
+          "caption": "Dieppe and its beach, seen from the clifftop"
+        },
+        {
+          "src": "/photos/web/thumbs/dieppe-dieppe-02.jpg",
+          "alt": "Rows of Commonwealth war graves at Dieppe Canadian War Cemetery",
+          "caption": "Dieppe Canadian War Cemetery"
+        },
+        {
+          "alt": "Pegasus Bridge in Normandy, captured by British glider troops on D-Day",
+          "src": "/photos/web/thumbs/normandy5day-normandy5day-06.jpg",
+          "caption": "Pegasus Bridge, where British glider troops landed in the first minutes of D-Day"
+        },
+        {
+          "src": "/photos/web/thumbs/image-chatgpt-27-sept-2026-19-16-31.jpg",
+          "alt": "The Bayeux cathedral in Bayeux Normandy",
+          "caption": "Bayeux Cathedral, in the heart of the old town"
+        },
+        {
+          "src": "/photos/web/thumbs/image-chatgpt-27-sept-2026-19-17-50.jpg",
+          "alt": "Juno Beach Canadian D-Day landing sector in Normandy",
+          "caption": "Juno Beach from above"
+        }
+      ],
+      "cardImage": "/photos/web/thumbs/juno-bayeux-juno-bayeux-02.jpg",
+      "itinerary": [
+        {
+          "heading": "Day 1 (Monday): Flanders Fields & Passchendaele",
+          "note": "Depart Arras at noon and travel north into Belgium, following the Canadian story from Hill 70 to Passchendaele and Ypres.",
+          "isPrefaceNote": true,
+          "items": [
+            "Hill 70 Canadian Memorial and the 1917 battlefield",
+            "Christmas Truce Memorial",
+            "Passchendaele Memorial Museum and the Canadian Memorial at Crest Farm (time permitting)",
+            "St Julien Canadian Memorial, the “Brooding Soldier”",
+            "Essex Farm Advanced Dressing Station and the story of John McCrae",
+            "Evening in Ypres and the Last Post ceremony at the Menin Gate"
+          ],
+          "facts": [
+            "Departure: Arras, 12:00 PM",
+            "Accommodation: Arras (four-star hotel)"
+          ]
+        },
+        {
+          "heading": "Day 2 (Tuesday): Vimy Ridge & The Somme",
+          "note": "Begin on the Somme battlefields of 1916 before following the Canadian Corps north to Vimy Ridge and one of the defining Canadian victories of the First World War.",
+          "isPrefaceNote": true,
+          "items": [
+            "Beaumont-Hamel Newfoundland Memorial and preserved First World War trenches",
+            "Courcelette Canadian battlefield and ADANAC Military Cemetery",
+            "Lunch in Auchonvillers and Mont-Saint-Éloi",
+            "Vimy Ridge, Canadian National Vimy Memorial and Cabaret-Rouge British Cemetery"
+          ],
+          "facts": [
+            "Meals included: Breakfast",
+            "Accommodation: Arras (four-star hotel)"
+          ]
+        },
+        {
+          "heading": "Day 3 (Wednesday): The Dieppe Raid, 1942",
+          "note": "Travel from Arras to the Channel coast in the morning, then spend the afternoon on the battlefields of the raid of 19 August 1942.",
+          "isPrefaceNote": true,
+          "items": [
+            "Morning transfer from Arras to Dieppe",
+            "Blue Beach at Puys and the landing of the Royal Regiment of Canada",
+            "Green Beach and the Pourville battlefield",
+            "Surviving Atlantic Wall defences",
+            "Free time to explore Dieppe later in the afternoon"
+          ],
+          "facts": [
+            "Meals included: Breakfast",
+            "Accommodation: Dieppe (four-star hotel)"
+          ]
+        },
+        {
+          "heading": "Day 4 (Thursday): Airborne D-Day",
+          "note": "Pay your respects at Dieppe Canadian War Cemetery, then travel to Normandy to follow the Canadian and British airborne troops of 6 June 1944.",
+          "isPrefaceNote": true,
+          "items": [
+            "Dieppe Canadian War Cemetery",
+            "Canadian parachute memorial at Varaville",
+            "Pegasus Bridge and the British glider assault",
+            "Mémorial Pegasus museum",
+            "Afternoon free to explore historic Bayeux"
+          ],
+          "facts": [
+            "Meals included: Breakfast",
+            "Accommodation: Caen (four-star hotel)"
+          ]
+        },
+        {
+          "heading": "Day 5 (Friday): Juno Beach to Caen",
+          "note": "Follow the Canadians from the D-Day beaches inland to the battle for Caen, finishing at the Abbaye d’Ardenne.",
+          "isPrefaceNote": true,
+          "items": [
+            "Juno Beach, surviving German bunkers and coastal defences",
+            "Juno Beach Centre",
+            "Canada House at Bernières-sur-Mer, subject to access and timing",
+            "Bény-sur-Mer Canadian War Cemetery",
+            "Authie, Carpiquet airfield and Hill 67 Canadian Memorial",
+            "Abbaye d’Ardenne"
+          ],
+          "facts": [
+            "Meals included: Breakfast",
+            "Tour concludes: Caen, approx. 5:00 PM"
+          ]
+        }
+      ],
+      "name": "The Signature Tour: Vimy, Dieppe & Juno Beach",
+      "slug": "western-front-normandy-5day",
+      "appointmentOnly": false,
+      "intro": [
+        "Follow Canadians through two world wars on a five-day battlefield tour of Belgium and France. Beginning in historic Arras, spend a day in Flanders and a day on the Somme and Vimy Ridge before travelling west to Dieppe, the airborne battlefields of D-Day and Juno Beach.",
+        "Walk preserved First World War trenches at Beaumont-Hamel and Vimy Ridge, and hear the Last Post beneath the Menin Gate. At Dieppe, see the ground where Canadians landed on 19 August 1942. In Normandy, follow the 1st Canadian Parachute Battalion at Varaville, British glider troops at Pegasus Bridge, and Canadian soldiers from Juno Beach to the edge of Caen. Four-star hotel accommodation throughout, small-group transportation and expert battlefield interpretation are included."
+      ],
+      "combo": true,
+      "tagline": "From Passchendaele and Vimy Ridge to Dieppe, Pegasus Bridge and Juno Beach.",
+      "heroAlt": "Juno Beach in Normandy on a five-day Canadian battlefield tour of France and Belgium",
+      "duration": "5 days / 4 nights",
+      "enquiryNote": "",
+      "schedule": "Every Monday",
+      "inclusions": [
+        "Expert English-speaking First and Second World War battlefield guide",
+        "Comfortable, air-conditioned touring vehicle throughout the five-day journey",
+        "Four nights in four-star hotels: two nights in Arras, one in Dieppe and one in Caen",
+        "Four buffet breakfasts, one lunch and one group dinner",
+        "All scheduled battlefield, museum and attraction admission fees",
+        "Pick-up in Arras and final drop-off in Caen"
+      ],
+      "cardAlt": "A guide leading guests through the D-Day story at the Juno Beach Centre",
+      "bookingMethod": "calendar",
+      "departureCity": "Arras",
+      "meetingPoint": "Meet at the Arras train station. We will confirm your departure time by email before your tour.",
+      "minNoticeDays": 7,
+      "heritage": "both",
+      "sharesDatesWith": "western-front-omaha-5day",
+      "minGuests": 2
     },
     {
       "footnote": "Tour itineraries may be adjusted to accommodate weather, traffic, site availability, commemorative events or the interests of guests. Private and customised battlefield tours are available upon request.",

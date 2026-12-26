@@ -60,8 +60,8 @@ permalink: "/tours.html"
     } %}
     <div class="journeys" data-reveal>
       {% for tour in tours %}{% if tour.combo and not tour.normandyRegion %}
-      <article class="journey-card">
-        <a href="/tours/{{ tour.slug }}.html" class="journey-card-media"><img src="{{ tour.cardImage }}" alt="{{ tour.cardAlt }}" width="1200" height="750"><span class="tour-card-badge tour-card-badge--combo">{{ tour.duration }}</span></a>
+      <article class="journey-card{% if tour.slug == "western-front-normandy-5day" %} journey-card--wide{% endif %}">
+        <a href="/tours/{{ tour.slug }}.html" class="journey-card-media"><img src="{% if tour.slug == "western-front-normandy-5day" %}{{ tour.cardImage | replace("/thumbs/", "/") }}{% else %}{{ tour.cardImage }}{% endif %}" alt="{{ tour.cardAlt }}" width="1200" height="750"><span class="tour-card-badge tour-card-badge--combo">{{ tour.duration }}</span></a>
         <div class="journey-card-body">
           <h3><a href="/tours/{{ tour.slug }}.html">{{ tour.shortName }}</a></h3>
           {% if routes[tour.slug] %}<ol class="journey-route" aria-label="Main stops">{% for stop in routes[tour.slug] %}<li>{{ stop }}</li>{% endfor %}</ol>{% endif %}

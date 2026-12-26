@@ -1941,6 +1941,12 @@ html.js [data-reveal="true"] {
 .journey-route { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; font-weight: 600; font-size: 15px; color: var(--red); }
 .journey-route li:not(:last-child)::after { content: "\2192"; margin-inline: 8px; color: var(--foreground-faint); font-weight: 400; }
 .journey-card-when { font-size: 15px; font-weight: 600; margin: 0; }
+@media (min-width: 900px) {
+  .journey-card--wide { grid-column: 1 / -1; flex-direction: row; }
+  .journey-card--wide .journey-card-media { flex: 0 0 52%; aspect-ratio: auto; min-height: 420px; }
+  .journey-card--wide .journey-card-body { justify-content: center; padding: var(--space-5); }
+  .journey-card--wide .tour-card-footer { margin-top: 0; }
+}
 
 .included { margin-top: var(--space-5); padding-top: var(--space-4); border-top: 1px solid var(--line); }
 .included ul { list-style: none; margin: var(--space-2) 0; padding: 0; display: grid; gap: var(--space-2) var(--space-4); }
