@@ -249,7 +249,7 @@ if (bookingForm) {
   const TOURS = {};
   const RUN_DAYS = {};
   TOUR_LIST.forEach((t) => {
-    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [], minNoticeDays: t.minNoticeDays || 0, otherDaysOnRequest: /on request/i.test(t.scheduleFull || "") };
+    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisSurcharge: t.parisSurcharge, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [], minNoticeDays: t.minNoticeDays || 0, otherDaysOnRequest: /on request/i.test(t.scheduleFull || "") };
     RUN_DAYS[t.slug] = t.runDays;
   });
 
@@ -344,7 +344,7 @@ if (bookingForm) {
     const tour = TOURS[tourKey];
     const departure = getSelectedDeparture();
     const isParis = tour.parisAvailable && departure === "paris";
-    const perPerson = tour.price + (isParis ? PARIS_SURCHARGE_CAD : 0);
+    const perPerson = tour.price + (isParis ? (tour.parisSurcharge || PARIS_SURCHARGE_CAD) : 0);
     // Same sums as netlify/functions/lib/pricing.js, which sets the real charge.
     const veterans = Math.max(0, parseInt(veteransInput?.value || "0", 10) || 0);
     const youth = Math.max(0, parseInt(youthInput?.value || "0", 10) || 0);

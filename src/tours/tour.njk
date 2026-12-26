@@ -94,7 +94,7 @@ eleventyComputed:
           {% if tour.parisAvailable %}
           <div class="departure-toggle">
             <span class="departure-toggle-option is-active">Departs Arras</span>
-            <a class="departure-toggle-option" href="/tours-from-paris.html">Departs Paris (+$100 CAD)</a>
+            <a class="departure-toggle-option" href="/tours-from-paris.html">Departs Paris (+${{ tour.parisSurcharge or 100 }} CAD)</a>
           </div>
           {% endif %}
           <div class="info-panel-price">

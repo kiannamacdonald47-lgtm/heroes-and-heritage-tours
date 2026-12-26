@@ -14,7 +14,7 @@ permalink: "/tours-from-paris.html"
     <div class="hero-content">
       <span class="eyebrow">Departing from Paris</span>
       <h1>Canadian Battlefield Tours from Paris.</h1>
-      <p class="lede">See Vimy Ridge and the Somme in a single day, or spend five days travelling from the Western Front to Normandy. Take the train from Paris Gare du Nord for a flat $100 CAD on top of our Arras pricing, and your guide will meet you in Arras.</p>
+      <p class="lede">See Vimy Ridge and the Somme in a single day, or spend five days travelling from the Western Front to Normandy. Take the train from Paris Gare du Nord for a small supplement on top of our Arras pricing, and your guide will meet you in Arras.</p>
     </div>
   </div>
 </header>
@@ -42,7 +42,7 @@ permalink: "/tours-from-paris.html"
           <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Depart every Monday, the same day as from Arras.</li>
           <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Take a morning train from Paris Gare du Nord. Your guide meets you at the main entrance of Arras station for the 12:00 PM departure.</li>
           <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>On Friday, take an evening train back to Paris from Caen (The Signature Tour) or Bayeux (Western Front to Normandy).</li>
-          <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>The same flat $100 CAD supplement covers both train fares. We&rsquo;ll email your train details before your tour.</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10.5l4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>A flat $150 CAD supplement covers both train fares. We&rsquo;ll email your train details before your tour.</li>
         </ul>
       </div>
     </div>
@@ -82,7 +82,7 @@ permalink: "/tours-from-paris.html"
           <p class="tour-card-desc">{{ parisTourDescriptions[tour.slug] }}</p>
           <div class="tour-card-footer">
             <div class="tour-card-price">
-              <span class="amount">${{ (tour.price + 100) | currency }}</span><span class="unit">CAD / person</span>
+              <span class="amount">${{ (tour.price + (tour.parisSurcharge or 100)) | currency }}</span><span class="unit">CAD / person</span>
             </div>
             <a href="/tours/{{ tour.slug }}.html" class="btn btn-ghost btn-sm">Full Itinerary</a>
           </div>

@@ -60,7 +60,7 @@ permalink: "/book-paris.html"
                   <span class="radio-card-body">
                     <strong>{{ tour.shortName }}</strong>
                     <span>{{ tour.badge }} · Departs Paris · {% if tour.parisRunDays %}Tuesdays only{% else %}{{ tour.schedule }}{% endif %}{% if not tour.combo %} · {{ tour.duration }}{% endif %}</span>
-                    <span class="radio-card-price" data-tour-price-slug="{{ tour.slug }}">${{ (tour.price + 100) | currency }} CAD / person</span>
+                    <span class="radio-card-price" data-tour-price-slug="{{ tour.slug }}">${{ (tour.price + (tour.parisSurcharge or 100)) | currency }} CAD / person</span>
                   </span>
                 </label>
                 {% endfor %}

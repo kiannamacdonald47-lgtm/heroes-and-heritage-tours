@@ -16,7 +16,7 @@ function priceBooking({ tour, isParis, guests, veterans, youth }) {
   const veteranCount = toCount(veterans);
   const youthCount = toCount(youth);
   if (veteranCount + youthCount > guests) return null;
-  const perPerson = tour.price + (isParis ? PARIS_SURCHARGE_CAD : 0);
+  const perPerson = tour.price + (isParis ? (tour.parisSurcharge || PARIS_SURCHARGE_CAD) : 0);
   const fullPrice = perPerson * guests;
   const discount = Math.ceil((perPerson * (veteranCount + youthCount) * DISCOUNT_PERCENT) / 100);
   return { perPerson, fullPrice, discount, subtotal: fullPrice - discount, veterans: veteranCount, youth: youthCount };
