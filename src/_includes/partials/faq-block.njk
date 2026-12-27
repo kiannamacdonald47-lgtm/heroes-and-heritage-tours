@@ -1,0 +1,17 @@
+{# Visible questions and answers. Set "faqBlock" to an entry of _data/tourFaqs.json before including. #}
+<section class="section">
+  <div class="container container--text">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Before you book</span>
+      <h2>{{ faqBlock.heading }}</h2>
+    </div>
+    <div class="qa-list" data-reveal>
+      {% for item in faqBlock.items %}
+      <div class="qa-item">
+        <h3>{{ item.q }}</h3>
+        <p class="body-text">{{ item.a | md | safe }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

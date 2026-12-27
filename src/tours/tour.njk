@@ -163,7 +163,12 @@ eleventyComputed:
   </button>
 </div>
 
-<section class="section">
+{% if tourFaqs[tour.slug] %}
+{% set faqBlock = tourFaqs[tour.slug] %}
+{% include "partials/faq-block.njk" %}
+{% endif %}
+
+<section class="section{% if tourFaqs[tour.slug] %} section--alt{% endif %}">
   <div class="container">
     <div class="section-head" data-reveal>
       <span class="eyebrow">Continue your journey</span>

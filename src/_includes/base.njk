@@ -22,7 +22,7 @@
   <meta property="og:title" content="{{ title }}" />
   <meta property="og:description" content="{{ description }}" />
   <meta property="og:url" content="{{ canonical }}" />
-  <meta property="og:image" content="https://heroesandheritagetours.ca{{ tour.heroImage if tour and tour.heroImage else "/photos/web/normandy5day-normandy5day-cover.jpg" }}" />
+  <meta property="og:image" content="https://heroesandheritagetours.ca{{ ogImage or (tour.heroImage if tour and tour.heroImage else "/photos/web/normandy5day-normandy5day-cover.jpg") }}" />
   <meta name="twitter:card" content="summary_large_image" />
   {% include "partials/schema.njk" %}
   <link rel="icon" href="/favicon.ico" sizes="any">

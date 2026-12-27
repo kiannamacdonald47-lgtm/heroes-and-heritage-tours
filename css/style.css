@@ -2115,3 +2115,22 @@ html.js [data-reveal="true"] {
   .special-split .special-strip { flex-wrap: nowrap; }
   .special-split .special-strip .btn { flex-shrink: 0; }
 }
+
+/* ============================================================
+   Vimy guide and tour questions
+   ============================================================ */
+.qa-item { padding-block: var(--space-3); border-top: 1px solid var(--line); }
+.qa-item:first-child { border-top: none; padding-top: 0; }
+.qa-item h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.qa-item a, .article a:not(.btn) { color: var(--red); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.article h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin: var(--space-6) 0 var(--space-2); }
+.article h3 { font-size: 1.25rem; margin: var(--space-4) 0 8px; }
+.article ul { list-style: disc; padding-left: 1.3em; margin-top: var(--space-2); }
+.article li { font-size: 1.0625rem; line-height: 1.7; color: var(--foreground-muted); margin-top: 6px; }
+.article figure { margin: var(--space-5) 0; }
+.article figure img { width: 100%; height: auto; border-radius: var(--radius-lg); }
+.article figcaption { font-size: 14px; color: var(--foreground-faint); margin-top: 8px; }
+.article .btn { margin-top: var(--space-3); }
+.article-table { overflow-x: auto; margin-top: var(--space-3); }
+.article-table table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.5; }
+.article-table th, .article-table td { text-align: left; vertical-align: top; padding: 12px 14px 12px 0; border-bottom: 1px solid var(--line); }

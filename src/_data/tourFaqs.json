@@ -1,0 +1,60 @@
+{
+  "vimy-to-victory": {
+    "heading": "Your questions about the Vimy Ridge and Somme tour",
+    "items": [
+      {
+        "q": "How long is the tour?",
+        "a": "It is a full day. We leave Arras at 9:00 AM and return at about 5:00 PM. The morning is spent on the Somme at Beaumont-Hamel and Courcelette, and the afternoon at Vimy Ridge. From Paris, plan on 7:30 AM to about 8:00 PM, including the train."
+      },
+      {
+        "q": "Do we go into the tunnels at Vimy Ridge?",
+        "a": "When it is possible. The Grange Subway can only be entered with a Veterans Affairs Canada student guide, on a tour of about 30 minutes. Places are first come, first served and cannot be reserved, so we can’t promise one. The tunnel has uneven ground, enclosed spaces and a descent of up to 10 metres. You can see the preserved trenches and mine craters without going underground."
+      },
+      {
+        "q": "Do tours run when the visitor centre is closed?",
+        "a": "The memorial grounds stay open all winter, but the visitor centre and the guided tunnel tours close for part of it. In 2027 they are open from January 29 to December 10. Check the [Veterans Affairs Canada bulletin board](https://www.veterans.gc.ca/en/remembrance/memorials/visit-canadian-memorials-europe/bulletin-board) for current hours, or [ask us](/contact.html) about your date."
+      },
+      {
+        "q": "How do I get to Arras?",
+        "a": "Direct TGV trains from Paris Gare du Nord take about 50 minutes. We pick you up in front of Arras train station at 9:00 AM, or at your Arras accommodation. If you are staying in Paris, you can [book this tour from Paris](/tours-from-paris.html) with the return train included for $100 CAD more."
+      },
+      {
+        "q": "How much walking is there?",
+        "a": "Gentle to moderate walking at a relaxed pace, on grass, gravel paths and some uneven battlefield ground. Wear sturdy, weatherproof shoes, and dress in layers because most of the day is outdoors. If you have a mobility concern, tell us when you book and we’ll help you plan."
+      },
+      {
+        "q": "Can you help me find a relative’s name on the Vimy Memorial?",
+        "a": "Yes. The memorial carries the names of 11,285 Canadians who died in France and have no known grave. Send us the name before your tour through our [family research page](/family-research.html) and we’ll look into where your relative served."
+      },
+      {
+        "q": "Can I visit Vimy Ridge without a tour?",
+        "a": "Yes, and entry is free. Our guide on [how to visit Vimy Ridge](/how-to-visit-vimy-ridge.html) covers trains, driving, opening hours and what to see."
+      }
+    ]
+  },
+  "paris": {
+    "heading": "Your questions about visiting Vimy from Paris",
+    "items": [
+      {
+        "q": "Can you visit Vimy Ridge from Paris in a day?",
+        "a": "Yes. Vimy Ridge is about 10 kilometres north of Arras, and direct TGV trains from Paris Gare du Nord to Arras take about 50 minutes. On this tour you see Vimy Ridge and the Somme and are back in Paris by about 8:00 PM."
+      },
+      {
+        "q": "What does the price include?",
+        "a": "The $400 CAD price is our $300 Arras price plus a $100 supplement for your return TGV fare and the earlier start. It includes your guide, transport from Arras and all entry fees. Lunch is not included."
+      },
+      {
+        "q": "Do we go into the tunnels?",
+        "a": "When it is possible. Tunnel tours are run by Veterans Affairs Canada student guides, first come, first served, and cannot be reserved. They do not run when the visitor centre is closed for the winter. In 2027 it is open from January 29 to December 10. See the [current hours](https://www.veterans.gc.ca/en/remembrance/memorials/visit-canadian-memorials-europe/bulletin-board)."
+      },
+      {
+        "q": "How much walking is there?",
+        "a": "Gentle to moderate walking at a relaxed pace, on grass, gravel paths and some uneven ground. Wear sturdy, weatherproof shoes and dress in layers."
+      },
+      {
+        "q": "Would I be better off staying in Arras?",
+        "a": "If you have the time, a night in Arras gives you a later start and a shorter day. The [same tour from Arras](/tours/vimy-to-victory.html) leaves at 9:00 AM and costs $300 CAD."
+      }
+    ]
+  }
+}
