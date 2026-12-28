@@ -50,7 +50,6 @@ function bookingConfirmationEmail(metadata) {
   const subtotal = parseInt(metadata.subtotalCad, 10) || 0;
   const paid = parseInt(metadata.depositCad, 10) || 0;
   const discount = parseInt(metadata.discountCad, 10) || 0;
-  const fixedDate = Array.isArray(tour.fixedDates) && tour.fixedDates.length > 0;
 
   const details = [
     row("Tour", tourName),
@@ -71,7 +70,7 @@ function bookingConfirmationEmail(metadata) {
   const html = `<div style="font-family: -apple-system, Helvetica, Arial, sans-serif; max-width: 560px; margin: 0 auto; color: #211C15; line-height: 1.6;">
     <h1 style="font-size: 20px; color: #8A1C24; margin-bottom: 16px;">Thank you for your booking</h1>
     <p>Hi ${escapeHtml(metadata.fullName)},</p>
-    <p>We have received your payment and your booking details are below.${fixedDate ? "" : " Our team will confirm your exact date by email within one business day."}</p>
+    <p>We have received your payment and your booking details are below.</p>
     <table style="width: 100%; border-collapse: collapse; margin: 24px 0;">${details}</table>
     <h2 style="font-size: 16px; margin-bottom: 8px;">Meeting details</h2>
     <p style="background: #F4EEE1; border-left: 3px solid #8A1C24; padding: 14px 18px; font-weight: 600;">${escapeHtml(meetingInstructions(metadata))}</p>
