@@ -99,22 +99,35 @@ permalink: "/index.html"
   </div>
 </section>
 
+{% for tour in tours %}{% if tour.slug == "western-front-normandy-5day" %}
 <section class="section">
   <div class="container">
     <div class="special-split">
       <div class="special-split-photo" data-reveal>
-        <img src="{{ home.specialToursImage }}" alt="{{ home.specialToursImageAlt }}" loading="lazy" width="1800" height="1350">
+        <img src="/photos/web/dieppe-dieppe-02.jpg" alt="Rows of Canadian graves among flowers at Dieppe Canadian War Cemetery" loading="lazy" width="1800" height="1200">
       </div>
       <div>
         <div class="section-head" data-reveal>
-          <span class="eyebrow">14-day coach journeys</span>
-          <h2>Fourteen days, two world wars.</h2>
+          <span class="eyebrow">The Signature Tour</span>
+          <h2>Five days, from Vimy to Dieppe and Juno Beach.</h2>
         </div>
-        {% include "partials/special-strips.njk" %}
+        <ol class="day-list" data-reveal>
+          <li><span>Monday</span><div><strong>Flanders Fields &amp; Passchendaele</strong><p>Hill 70, Passchendaele and the Last Post at the Menin Gate</p></div></li>
+          <li><span>Tuesday</span><div><strong>Vimy Ridge &amp; the Somme</strong><p>Beaumont-Hamel, Courcelette and the Vimy Memorial</p></div></li>
+          <li><span>Wednesday</span><div><strong>The Dieppe Raid</strong><p>The landing beaches at Puys and Pourville</p></div></li>
+          <li><span>Thursday</span><div><strong>Airborne D-Day</strong><p>Varaville, Pegasus Bridge and historic Bayeux</p></div></li>
+          <li><span>Friday</span><div><strong>Juno Beach to Caen</strong><p>The Juno Beach Centre, Bény-sur-Mer and the Abbaye d’Ardenne</p></div></li>
+        </ol>
+        <p class="body-text" style="margin-top: var(--space-3);"><strong>${{ tour.price | currency }} CAD per person.</strong> Departs Arras every Monday, with four nights in four-star hotels and no single supplement.</p>
+        <div class="hero-actions" style="margin-top: var(--space-3);">
+          <a href="/booking/?tour={{ tour.slug }}" class="btn btn-primary btn-lg">Book This Tour</a>
+          <a href="/tours/{{ tour.slug }}.html" class="btn btn-ghost btn-lg">See the Full Itinerary</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
+{% endif %}{% endfor %}
 
 <section class="section section--alt" id="testimonials">
   <div class="container">
