@@ -2142,3 +2142,11 @@ html.js [data-reveal="true"] {
 .day-list span { color: var(--red); font-weight: 700; font-size: 16px; line-height: 1.6; }
 .day-list strong { font-family: var(--font-display); font-size: 1.25rem; line-height: 1.3; }
 .day-list p { margin: 2px 0 0; font-size: 16px; line-height: 1.5; color: var(--foreground-muted); }
+
+/* Homepage: Signature Tour photo collage */
+.photo-collage { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.photo-collage figure { position: relative; margin: 0; overflow: hidden; border-radius: 14px; aspect-ratio: 4 / 3; }
+.photo-collage figure:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
+.photo-collage img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-collage figure:first-child img { object-position: center top; }
+.photo-collage figcaption { position: absolute; inset: auto 0 0 0; padding: 28px 14px 10px; color: #fff; font-size: 16px; font-weight: 600; line-height: 1.3; background: linear-gradient(transparent, rgba(0, 0, 0, 0.72)); }
