@@ -249,7 +249,7 @@ if (bookingForm) {
   const TOURS = {};
   const RUN_DAYS = {};
   TOUR_LIST.forEach((t) => {
-    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisSurcharge: t.parisSurcharge, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [], minNoticeDays: t.minNoticeDays || 0, otherDaysOnRequest: /on request/i.test(t.scheduleFull || "") };
+    TOURS[t.slug] = { name: t.name, price: t.price, departureCity: t.departureCity, parisAvailable: t.parisAvailable, parisSurcharge: t.parisSurcharge, parisRunDays: t.parisRunDays, fixedDates: t.fixedDates || [], extraDates: t.extraDates || [], minNoticeDays: t.minNoticeDays || 0, otherDaysOnRequest: /on request/i.test(t.scheduleFull || "") };
     RUN_DAYS[t.slug] = t.runDays;
   });
 
@@ -518,7 +518,7 @@ if (bookingForm) {
         const isClosedDate = closedDates.includes(iso);
         const onSchedule = (tour && tour.fixedDates && tour.fixedDates.length)
           ? tour.fixedDates.includes(iso)
-          : runDays.includes(date.getDay());
+          : runDays.includes(date.getDay()) || !!(tour && tour.extraDates.includes(iso));
         const available = onSchedule && !isPast && !isClosedDate;
 
         const btn = document.createElement("button");

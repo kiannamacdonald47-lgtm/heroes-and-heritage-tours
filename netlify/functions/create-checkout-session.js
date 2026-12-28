@@ -65,7 +65,9 @@ exports.handler = async (event) => {
   }
   const effectiveRunDays = (isParis && tour.parisRunDays && tour.parisRunDays.length) ? tour.parisRunDays : tour.runDays;
   const isFixedDate = Array.isArray(tour.fixedDates) && tour.fixedDates.length > 0;
-  if (!isFixedDate && effectiveRunDays && effectiveRunDays.length && !effectiveRunDays.includes(parsedDate.getDay())) {
+  // One-off dates opened outside the weekly schedule.
+  const isExtraDate = Array.isArray(tour.extraDates) && tour.extraDates.includes(data.preferredDateISO);
+  if (!isFixedDate && !isExtraDate && effectiveRunDays && effectiveRunDays.length && !effectiveRunDays.includes(parsedDate.getDay())) {
     return { statusCode: 400, body: "This tour doesn't run on the selected date for this departure city." };
   }
 
