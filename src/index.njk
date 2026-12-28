@@ -67,7 +67,7 @@ permalink: "/index.html"
     <div class="section-head" data-reveal>
       <span class="eyebrow">Most popular</span>
       <h2>Most Popular Tours</h2>
-      <p class="lede">Explore our most popular battlefield experiences, from focused day tours to complete multi-day journeys across the Western Front and Normandy.</p>
+      <p class="lede">Our most popular day tours, to Vimy Ridge and the Somme, Juno Beach and Dieppe.</p>
     </div>
 
     <div class="tours-grid" data-reveal>
@@ -79,6 +79,55 @@ permalink: "/index.html"
     </div>
   </div>
 </section>
+
+{% for tour in tours %}{% if tour.slug == "western-front-normandy-5day" %}
+<section class="section">
+  <div class="container">
+    <div class="special-split">
+      <div class="photo-collage" data-reveal>
+        <figure>
+          <img src="/photos/web/pxl-20260720-105305657-2.jpg" alt="The twin pillars of the Canadian National Vimy Memorial" loading="lazy">
+          <figcaption>Vimy Ridge</figcaption>
+        </figure>
+        <figure>
+          <img src="/photos/web/thumbs/7-3.jpg" alt="Buglers and visitors gathered for the Last Post beneath the Menin Gate in Ypres" loading="lazy">
+          <figcaption>Menin Gate</figcaption>
+        </figure>
+        <figure>
+          <img src="/photos/web/thumbs/2-2.jpg" alt="The path through the preserved trenches at Beaumont-Hamel, with the caribou memorial behind" loading="lazy">
+          <figcaption>Beaumont-Hamel</figcaption>
+        </figure>
+        <figure>
+          <img src="/photos/web/thumbs/dieppe-dieppe-cover.jpg" alt="The beach, seafront and town of Dieppe seen from the clifftop" loading="lazy">
+          <figcaption>Dieppe</figcaption>
+        </figure>
+        <figure>
+          <img src="/photos/web/thumbs/juno-bayeux-juno-bayeux-02.jpg" alt="A guide speaking with guests beneath a Canadian flag at the Juno Beach Centre" loading="lazy">
+          <figcaption>Juno Beach</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">The Signature Tour</span>
+          <h2>Five days, from Vimy to Dieppe and Juno Beach.</h2>
+        </div>
+        <ol class="day-list" data-reveal>
+          <li><span>Monday</span><strong>Flanders Fields &amp; Passchendaele</strong></li>
+          <li><span>Tuesday</span><strong>Vimy Ridge &amp; the Somme</strong></li>
+          <li><span>Wednesday</span><strong>The Dieppe Raid</strong></li>
+          <li><span>Thursday</span><strong>Airborne D-Day</strong></li>
+          <li><span>Friday</span><strong>Juno Beach to Caen</strong></li>
+        </ol>
+        <p class="body-text" style="margin-top: var(--space-3);"><strong>${{ tour.price | currency }} CAD per person.</strong> Departs Arras every Monday, with four nights in four-star hotels and no single supplement.</p>
+        <div class="hero-actions" style="margin-top: var(--space-3);">
+          <a href="/booking/?tour={{ tour.slug }}" class="btn btn-primary btn-lg">Book This Tour</a>
+          <a href="/tours/{{ tour.slug }}.html" class="btn btn-ghost btn-lg">See the Full Itinerary</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}{% endfor %}
 
 <section class="section">
   <div class="container">
@@ -98,55 +147,6 @@ permalink: "/index.html"
     </div>
   </div>
 </section>
-
-{% for tour in tours %}{% if tour.slug == "western-front-normandy-5day" %}
-<section class="section">
-  <div class="container">
-    <div class="special-split">
-      <div class="photo-collage" data-reveal>
-        <figure>
-          <img src="/photos/web/pxl-20260720-105305657-2.jpg" alt="The twin pillars of the Canadian National Vimy Memorial" loading="lazy">
-          <figcaption>Vimy Ridge</figcaption>
-        </figure>
-        <figure>
-          <img src="/photos/web/thumbs/7-3.jpg" alt="Buglers and visitors gathered for the Last Post beneath the Menin Gate in Ypres" loading="lazy">
-          <figcaption>Menin Gate</figcaption>
-        </figure>
-        <figure>
-          <img src="/photos/web/thumbs/dieppe-dieppe-cover.jpg" alt="The beach, seafront and town of Dieppe seen from the clifftop" loading="lazy">
-          <figcaption>Dieppe</figcaption>
-        </figure>
-        <figure>
-          <img src="/photos/web/thumbs/dieppe-dieppe-02.jpg" alt="Rows of Canadian graves among flowers at Dieppe Canadian War Cemetery" loading="lazy">
-          <figcaption>Canadian War Cemetery</figcaption>
-        </figure>
-        <figure>
-          <img src="/photos/web/thumbs/juno-bayeux-juno-bayeux-cover.jpg" alt="The À tous nos morts memorial beside the sand at Juno Beach" loading="lazy">
-          <figcaption>Juno Beach</figcaption>
-        </figure>
-      </div>
-      <div>
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">The Signature Tour</span>
-          <h2>Five days, from Vimy to Dieppe and Juno Beach.</h2>
-        </div>
-        <ol class="day-list" data-reveal>
-          <li><span>Monday</span><div><strong>Flanders Fields &amp; Passchendaele</strong><p>Hill 70, Passchendaele and the Last Post at the Menin Gate</p></div></li>
-          <li><span>Tuesday</span><div><strong>Vimy Ridge &amp; the Somme</strong><p>Beaumont-Hamel, Courcelette and the Vimy Memorial</p></div></li>
-          <li><span>Wednesday</span><div><strong>The Dieppe Raid</strong><p>The landing beaches at Puys and Pourville</p></div></li>
-          <li><span>Thursday</span><div><strong>Airborne D-Day</strong><p>Varaville, Pegasus Bridge and historic Bayeux</p></div></li>
-          <li><span>Friday</span><div><strong>Juno Beach to Caen</strong><p>The Juno Beach Centre, Bény-sur-Mer and the Abbaye d’Ardenne</p></div></li>
-        </ol>
-        <p class="body-text" style="margin-top: var(--space-3);"><strong>${{ tour.price | currency }} CAD per person.</strong> Departs Arras every Monday, with four nights in four-star hotels and no single supplement.</p>
-        <div class="hero-actions" style="margin-top: var(--space-3);">
-          <a href="/booking/?tour={{ tour.slug }}" class="btn btn-primary btn-lg">Book This Tour</a>
-          <a href="/tours/{{ tour.slug }}.html" class="btn btn-ghost btn-lg">See the Full Itinerary</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-{% endif %}{% endfor %}
 
 <section class="section section--alt" id="testimonials">
   <div class="container">
