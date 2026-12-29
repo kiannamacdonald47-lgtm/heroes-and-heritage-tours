@@ -924,7 +924,7 @@
         5
       ],
       "badge": "Special Event Day Tour",
-      "scheduleFull": "Friday, April 9, 2027, 9:00 AM to 6:00 PM, from Arras.",
+      "scheduleFull": "Friday, April 9, 2027, from Arras at 9:00 AM, returning around 6:00 to 7:00 PM.",
       "shortName": "Vimy 110 Anniversary",
       "price": 249,
       "galleryImages": [
@@ -973,8 +973,8 @@
         },
         {
           "isPrefaceNote": false,
-          "heading": "6:00 PM: Return to Arras",
-          "note": "After the ceremony, take the official shuttle back and return to Arras, arriving around 6:00 PM."
+          "heading": "6:00 to 7:00 PM: Return to Arras",
+          "note": "After the ceremony, take the official shuttle back and return to Arras, arriving around 6:00 to 7:00 PM, depending on the shuttles."
         }
       ],
       "name": "Vimy 110 Anniversary Day Tour",
@@ -991,7 +991,7 @@
         "2027-04-09"
       ],
       "normandyRegion": false,
-      "duration": "9 AM – 6 PM",
+      "duration": "9 AM to 6–7 PM",
       "enquiryNote": "",
       "schedule": "April 9, 2027 only",
       "inclusions": [
