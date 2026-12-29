@@ -236,7 +236,7 @@
         1
       ],
       "badge": "2 Day Tour",
-      "scheduleFull": "Departs Arras every Sunday and Monday. Monday departures visit Flanders on day 1, and Vimy Ridge and the Somme on day 2. Accommodation and meals are not included.",
+      "scheduleFull": "Departs Arras every Sunday and Monday. Sunday departures run in the reverse order, with Vimy Ridge and the Somme on day 1 and Flanders on day 2. Accommodation and meals are not included.",
       "shortName": "Footsteps on the Western Front (2 Day)",
       "price": 575,
       "galleryImages": [
@@ -284,22 +284,7 @@
       "cardImage": "/photos/web/thumbs/whatsapp-image-2026-08-24-at-15-09-26.jpg",
       "itinerary": [
         {
-          "heading": "Day 1: Vimy Ridge & The Somme",
-          "note": "From the Somme battlefields of 1916 to Vimy Ridge in 1917, follow the evolution of the Canadians through two of the most important chapters in the biggest battles of the First World War.",
-          "isPrefaceNote": true,
-          "items": [
-            "Beaumont-Hamel Newfoundland Memorial and preserved First World War trenches",
-            "Courcelette Canadian battlefield and ADANAC Military Cemetery",
-            "Lunch in the Somme village of Auchonvillers",
-            "Vimy Ridge, Canadian National Vimy Memorial and Cabaret-Rouge British Cemetery"
-          ],
-          "facts": [
-            "Departure: Arras, 9:00 AM",
-            "Return: Arras, approx. 5:00 PM"
-          ]
-        },
-        {
-          "heading": "Day 2: Flanders Fields & Passchendaele",
+          "heading": "Day 1: Flanders Fields & Passchendaele",
           "note": "Travel north into Belgium and follow Canada’s story through the Ypres Salient to the terrible battlefields of Passchendaele.",
           "isPrefaceNote": true,
           "items": [
@@ -313,13 +298,28 @@
             "Departure: Arras, 12:00 PM",
             "Return: Arras, approx. 9:00 PM"
           ]
+        },
+        {
+          "heading": "Day 2: Vimy Ridge & The Somme",
+          "note": "From the Somme battlefields of 1916 to Vimy Ridge in 1917, follow the evolution of the Canadians through two of the most important chapters in the biggest battles of the First World War.",
+          "isPrefaceNote": true,
+          "items": [
+            "Beaumont-Hamel Newfoundland Memorial and preserved First World War trenches",
+            "Courcelette Canadian battlefield and ADANAC Military Cemetery",
+            "Lunch in the Somme village of Auchonvillers",
+            "Vimy Ridge, Canadian National Vimy Memorial and Cabaret-Rouge British Cemetery"
+          ],
+          "facts": [
+            "Departure: Arras, 9:00 AM",
+            "Return: Arras, approx. 5:00 PM"
+          ]
         }
       ],
       "name": "Footsteps on the Western Front: 2-Day Vimy, Somme & Flanders Tour",
       "slug": "signature-2-day",
       "intro": [
         "Discover the essential Canadian battlefields of the First World War on a two-day journey across northern France and Belgium. Based in historic Arras, this tour combines our Vimy Ridge & The Somme and Flanders Fields & Passchendaele tours into one comprehensive small-group experience.",
-        "Walk preserved trenches at Beaumont-Hamel and Vimy Ridge, follow Canadian soldiers onto the Somme at Courcelette, and stand beneath the Canadian National Vimy Memorial. On the second day, travel north through Hill 70 and the Christmas Truce battlefields to Ypres, before exploring Essex Farm, Passchendaele, and Saint Julian. Across two days, personal stories, original landscapes and battlefield archaeology bring Canada’s Western Front experience to life."
+        "Travel north through Hill 70 and the Christmas Truce battlefields to Ypres, before exploring Essex Farm, Passchendaele, and Saint Julian. On the second day, walk preserved trenches at Beaumont-Hamel and Vimy Ridge, follow Canadian soldiers onto the Somme at Courcelette, and stand beneath the Canadian National Vimy Memorial. Across two days, personal stories, original landscapes and battlefield archaeology bring Canada’s Western Front experience to life."
       ],
       "combo": true,
       "tagline": "Experience Canada’s essential Western Front battlefields across France and Belgium in two unforgettable days.",
