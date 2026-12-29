@@ -228,6 +228,9 @@
       "footnote": "Accommodation and meals are not included. Tour itineraries may be adjusted to accommodate museum opening times, traffic, commemorative events, site accessibility or the interests of guests travelling on the day. Private and customised battlefield tours are available on request.",
       "heroImage": "/photos/web/4-3.jpg",
       "cardDesc": "Explore the Somme, Vimy Ridge, Ypres and Passchendaele on a two-day Canadian battlefield tour from Arras, covering the essential Canadian battlefields of France and Belgium.",
+      "extraDates": [
+        "2027-03-10"
+      ],
       "runDays": [
         0,
         1
