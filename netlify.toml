@@ -123,3 +123,19 @@
   from = "/special-tours/vimy-110.html"
   to = "/tours/vimy-110-day-tour"
   status = 301
+
+# "Why Travel With Us" is hidden for now (December 2026). To bring it back:
+# remove these two redirects, set permalink: "/why-travel-with-us.html" in
+# src/guide.njk (and drop eleventyExcludeFromCollections), and restore the
+# links in the nav and footer partials.
+[[redirects]]
+  from = "/why-travel-with-us"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/why-travel-with-us.html"
+  to = "/"
+  status = 302
+  force = true
