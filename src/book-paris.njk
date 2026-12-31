@@ -107,7 +107,8 @@ permalink: "/book-paris.html"
                 </div>
                 <div class="form-field">
                   <label for="guests">Number of guests <span class="required-mark">*</span></label>
-                  <input type="number" id="guests" name="guests" min="1" value="1" required>
+                  <input type="number" id="guests" name="guests" min="1" max="25" value="1" required>
+                  <span class="hint">Your price includes train tickets, so we'll ask for each traveller's name and date of birth in the next step. More than 25 people? <a href="/contact.html" style="color: var(--red); font-weight: 600;">Contact us</a>.</span>
                 </div>
               </div>
               {% include "partials/discount-fields.njk" %}
@@ -127,7 +128,7 @@ permalink: "/book-paris.html"
           <div data-step>
             <div class="form-fieldset">
               <legend>Your details</legend>
-              <p class="body-text" style="font-size: 14px;">These details are for the lead booker. If you're travelling with others, we'll follow up by email for their names before the tour.</p>
+              <p class="body-text" style="font-size: 14px;">These details are for the lead booker.</p>
               <div class="form-grid form-grid--2">
                 <div class="form-field">
                   <label for="fullName">Full name <span class="required-mark">*</span></label>
@@ -163,6 +164,11 @@ permalink: "/book-paris.html"
                   </select>
                   <span class="hint">Outside Canada? Choose International.</span>
                 </div>
+              </div>
+              <div id="travellerFields">
+                <h3 class="h4">Travellers, for the train tickets</h3>
+                <p class="body-text" style="font-size: 14px;">We need the name and date of birth of everyone travelling, including you, to buy your train tickets. Please enter names exactly as they appear on each passport or ID.</p>
+                <div id="travellerRows"></div>
               </div>
               <div class="form-field">
                 <label for="notes">Anything else we should know?</label>

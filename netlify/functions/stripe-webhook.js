@@ -1,6 +1,7 @@
 const Stripe = require("stripe");
 const { Resend } = require("resend");
 const { discountLabel } = require("./lib/pricing");
+const { travellersFromMetadata } = require("./lib/travellers");
 const { bookingConfirmationEmail, sendEmail } = require("./lib/emails");
 const { bookingsStore, addBooking, balanceStore, createBalanceRecord, markBalancePaid, tourReminderStore, createTourReminderRecord } = require("./lib/bookings");
 
@@ -39,6 +40,7 @@ async function notifyBooking(siteUrl, metadata) {
     guests: metadata.guests || "",
     province: metadata.province || "",
     departureCity: metadata.departureCity || "",
+    travellers: travellersFromMetadata(metadata).map((t) => `${t.name}, born ${t.birthDate}`).join(" | "),
     specialRequest,
   });
 }
@@ -130,6 +132,7 @@ exports.handler = async (event) => {
       fullName: metadata.fullName || "",
       email: metadata.email || "",
       departureCity: departureCity || "",
+      travellers: travellersFromMetadata(metadata),
       sessionId: session.id,
       bookedAt: new Date().toISOString(),
     });

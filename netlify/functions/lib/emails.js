@@ -2,6 +2,7 @@ const currentTours = require("../../../src/_data/tours.js");
 const retiredTours = require("./retired-tours.js");
 
 const { discountLabel } = require("./pricing");
+const { travellersFromMetadata } = require("./travellers");
 
 const tours = [...currentTours, ...retiredTours];
 
@@ -67,6 +68,9 @@ function bookingConfirmationEmail(metadata) {
 
   const inclusions = (tour.inclusions || []).map((item) => `<li>${escapeHtml(item)}</li>`).join("");
 
+  // Names only: dates of birth are left out of email to guests.
+  const travellers = travellersFromMetadata(metadata).map((t) => `<li>${escapeHtml(t.name)}</li>`).join("");
+
   const html = `<div style="font-family: -apple-system, Helvetica, Arial, sans-serif; max-width: 560px; margin: 0 auto; color: #211C15; line-height: 1.6;">
     <h1 style="font-size: 20px; color: #8A1C24; margin-bottom: 16px;">Thank you for your booking</h1>
     <p>Hi ${escapeHtml(metadata.fullName)},</p>
@@ -74,6 +78,7 @@ function bookingConfirmationEmail(metadata) {
     <table style="width: 100%; border-collapse: collapse; margin: 24px 0;">${details}</table>
     <h2 style="font-size: 16px; margin-bottom: 8px;">Meeting details</h2>
     <p style="background: #F4EEE1; border-left: 3px solid #8A1C24; padding: 14px 18px; font-weight: 600;">${escapeHtml(meetingInstructions(metadata))}</p>
+    ${travellers ? `<h2 style="font-size: 16px; margin-bottom: 8px;">Names for your train tickets</h2><ul style="padding-left: 20px;">${travellers}</ul><p>Please check these match each traveller's passport or ID. If anything needs correcting, just reply to this email.</p>` : ""}
     ${inclusions ? `<h2 style="font-size: 16px; margin-bottom: 8px;">What's included</h2><ul style="padding-left: 20px;">${inclusions}</ul>` : ""}
     ${paidInFull ? "" : "<p>We will email you a secure link to pay your balance before it is due.</p>"}
     <p><a href="${SITE_URL}/tours/${encodeURIComponent(metadata.tourSlug)}" style="color: #8A1C24;">View the full tour itinerary</a><br>

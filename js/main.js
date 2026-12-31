@@ -417,6 +417,44 @@ if (bookingForm) {
   updateDepartureVisibility();
   updateSummary();
 
+  // Paris page only: one name + date of birth row per guest, for the
+  // train tickets. Rows are added or removed as the guest count changes,
+  // so anything already typed is kept.
+  const travellerRows = document.getElementById("travellerRows");
+  if (travellerRows) {
+    const MAX_TRAVELLERS = 25;
+    const now = new Date();
+    const todayISO = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+    const syncTravellers = () => {
+      const count = Math.min(MAX_TRAVELLERS, Math.max(1, parseInt(guestsInput?.value || "1", 10) || 1));
+      while (travellerRows.children.length > count) travellerRows.lastElementChild.remove();
+      while (travellerRows.children.length < count) {
+        const n = travellerRows.children.length + 1;
+        const row = document.createElement("fieldset");
+        row.className = "traveller-row";
+        row.innerHTML = `
+          <legend>Traveller ${n}</legend>
+          <div class="form-grid form-grid--3">
+            <div class="form-field">
+              <label for="travellerFirst${n}">First name <span class="required-mark">*</span></label>
+              <input type="text" id="travellerFirst${n}" name="travellerFirst" maxlength="80" pattern=".*\\S.*" autocomplete="off" required>
+            </div>
+            <div class="form-field">
+              <label for="travellerLast${n}">Last name <span class="required-mark">*</span></label>
+              <input type="text" id="travellerLast${n}" name="travellerLast" maxlength="80" pattern=".*\\S.*" autocomplete="off" required>
+            </div>
+            <div class="form-field">
+              <label for="travellerBirth${n}">Date of birth <span class="required-mark">*</span></label>
+              <input type="date" id="travellerBirth${n}" name="travellerBirth" min="1900-01-01" max="${todayISO}" autocomplete="off" required>
+            </div>
+          </div>`;
+        travellerRows.appendChild(row);
+      }
+    };
+    guestsInput?.addEventListener("input", syncTravellers);
+    syncTravellers();
+  }
+
   // Returning from a canceled Stripe Checkout: let the guest know their
   // details weren't lost and they can pick up where they left off.
   if (searchParams.get("canceled") === "true") {
@@ -659,6 +697,9 @@ if (bookingForm) {
     const status = document.getElementById("bookingStatus");
     const submitBtn = bookingForm.querySelector('button[type="submit"]');
     const formData = new FormData(bookingForm);
+    const lastNames = formData.getAll("travellerLast");
+    const birthDates = formData.getAll("travellerBirth");
+    const travellers = formData.getAll("travellerFirst").map((firstName, i) => ({ firstName, lastName: lastNames[i], birthDate: birthDates[i] }));
 
     if (submitBtn) submitBtn.disabled = true;
     if (status) {
@@ -686,6 +727,7 @@ if (bookingForm) {
           province: formData.get("province"),
           departureCity: formData.get("departureCity"),
           notes: formData.get("notes"),
+          travellers,
         }),
       });
 

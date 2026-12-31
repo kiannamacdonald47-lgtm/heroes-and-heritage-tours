@@ -3,6 +3,7 @@ const tours = require("../../src/_data/tours.js");
 const { bookingsStore, getRecord, isClosed, isTakenByPartner } = require("./lib/bookings");
 
 const { priceBooking, discountLabel } = require("./lib/pricing");
+const { parseTravellers, travellersToMetadata } = require("./lib/travellers");
 
 exports.handler = async (event) => {
   if (event.httpMethod !== "POST") {
@@ -50,6 +51,12 @@ exports.handler = async (event) => {
   // valid values; anything else falls back to the tour's default city.
   const departureCity = (data.departureCity === "Paris" && tour.parisAvailable) ? "Paris" : (tour.departureCity || "Arras");
   const isParis = departureCity === "Paris";
+
+  // Paris departures include train tickets, which are bought by name.
+  const travellers = isParis ? parseTravellers(data.travellers, guests) : [];
+  if (!travellers) {
+    return { statusCode: 400, body: "Please give the name and date of birth of every traveller for the train tickets." };
+  }
 
   const parsedDate = new Date(`${data.preferredDateISO}T00:00:00`);
   if (isNaN(parsedDate)) {
@@ -132,6 +139,7 @@ exports.handler = async (event) => {
         subtotalCad: String(subtotal),
         depositCad: String(deposit),
         fullPaymentRequired: String(fullPaymentRequired),
+        ...travellersToMetadata(travellers),
       },
       // Session metadata above doesn't automatically appear on the
       // resulting Payment — Stripe's Payments list and payment detail

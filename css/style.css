@@ -2085,6 +2085,10 @@ html.js [data-reveal="true"] {
 #bookingForm .form-grid { grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 700px) { #bookingForm .form-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 #bookingForm .form-field { min-width: 0; }
+@media (min-width: 700px) { #bookingForm .traveller-row .form-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#travellerFields { margin: var(--space-3) 0; }
+.traveller-row { border: 0; padding: 0; margin: var(--space-2) 0 0; min-width: 0; }
+.form-fieldset .traveller-row legend { font-size: 15px; font-weight: 700; margin-bottom: 8px; padding: 0; }
 #bookingForm input:not([type="radio"]):not([type="checkbox"]), #bookingForm select { width: 100%; min-width: 0; }
 .booking-summary-row { gap: var(--space-2); }
 .booking-summary-row strong { text-align: right; }

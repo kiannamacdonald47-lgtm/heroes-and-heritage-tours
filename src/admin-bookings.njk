@@ -98,7 +98,7 @@ eleventyExcludeFromCollections: true
       const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
       const rows = data.entries.map((e) => {
         const guestList = e.bookings.length
-          ? '<div class="guest-list">' + e.bookings.map((b) => `<div>${esc(b.fullName || "—")} · ${esc(b.email || "—")} · ${esc(b.guests)} guest${b.guests === 1 ? "" : "s"}</div>`).join("") + "</div>"
+          ? '<div class="guest-list">' + e.bookings.map((b) => `<div>${esc(b.fullName || "—")} · ${esc(b.email || "—")} · ${esc(b.guests)} guest${b.guests === 1 ? "" : "s"}${(b.travellers || []).map((t) => `<br>&nbsp;&nbsp;Train ticket: ${esc(t.name)}, born ${esc(t.birthDate)}`).join("")}</div>`).join("") + "</div>"
           : "—";
         return `
           <tr>
