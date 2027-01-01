@@ -787,6 +787,16 @@ if (contactForm) {
         status.textContent = "Thank you, your message has been sent. We'll reply within one business day.";
         status.dataset.visible = "true";
       }
+      // Google Ads conversion "Contact form enquiry": only after Netlify accepts
+      // the message, and not for bots that fill the hidden field. No customer
+      // details are sent.
+      if (typeof gtag === "function" && !data.botField) {
+        gtag("event", "conversion", {
+          send_to: "AW-18441015433/5GQjCPb0p9odEImhrtlE",
+          value: 1.0,
+          currency: "CAD",
+        });
+      }
       contactForm.reset();
     } catch (err) {
       console.error("Contact form submission error:", err);
