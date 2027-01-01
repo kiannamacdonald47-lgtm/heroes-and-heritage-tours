@@ -1,76 +1,184 @@
 {
   "faq": [
     {
-      "section": "On tour",
-      "heading": "Group size, fitness & what to bring",
+      "section": "Choosing a tour",
+      "heading": "Dates, group size & private tours",
       "items": [
         {
           "q": "How many people are on each tour?",
-          "a": "All tours are small-group, join-in tours. Bookings are on a non-exclusive, shared basis; you may be travelling alongside other guests unless you book a private tour."
+          "a": "Usually eight or fewer. On our two-day tours we typically have three or four guests, and quieter months can be smaller still. Tours are shared, so you may be travelling with other guests unless you book a private tour. If you are bringing a larger group, tell us and we can arrange a small bus so everyone travels together."
         },
         {
-          "q": "How fit do I need to be?",
-          "a": "Our tours involve gentle-to-moderate walking on grass, gravel paths and occasionally uneven battlefield ground, including preserved trenches and cemeteries. Most guests of all ages and mobility levels manage comfortably at a relaxed pace. If you have specific mobility concerns, let us know when booking and we'll help you plan accordingly."
+          "q": "Will my tour still run if I'm the only one booked?",
+          "a": "Yes, for our one-day and two-day tours from Arras, and for Juno Beach from Bayeux. Solo travellers are very welcome, and a small group often leaves time for extra stops. The Dieppe Raid and our five-day tours need at least two guests."
         },
         {
-          "q": "What should I bring or wear?",
-          "a": "Comfortable, weatherproof walking shoes are essential, since much of the ground is grass or gravel and can be uneven or wet. Dress in layers for changeable weather, and bring a hat, sunscreen and water bottle in warmer months. A camera or phone for photographs is always welcome."
+          "q": "Can you run a tour on a day that isn't on your calendar?",
+          "a": "Often, yes. If your dates don't match our regular departure days, [send us your dates](/contact.html) and the number of people in your group, and we'll tell you what we can do."
+        },
+        {
+          "q": "Can I request a private or customised tour?",
+          "a": "Yes. We can build a day around a relative, a regiment or the places you most want to see, and half-day tours can be arranged too. As a guide, private day tours are priced for a minimum of four travellers: groups of four or more pay the same per-person rate as our regular tour, and smaller groups can book at the four-person price. [Contact us](/contact.html) for a quote."
+        },
+        {
+          "q": "Can I see both Vimy Ridge and Juno Beach on one trip?",
+          "a": "Yes. Our five-day tours cover the Western Front and Normandy, starting in Arras every Monday. If you have less time, we can arrange a private two-day trip that combines the two. [Tell us your dates](/contact.html) and we'll suggest a plan."
+        },
+        {
+          "q": "Can we visit Vimy Ridge and Flanders Fields in one day?",
+          "a": "Each is a full day on our regular tours, so we recommend [Footsteps on the Western Front](/tours/signature-2-day.html), which covers both over two days. If you only have one day, ask us about a private tour."
+        },
+        {
+          "q": "Are your tours suitable for children and teenagers?",
+          "a": "Yes. Teenagers get a great deal out of them, especially when the tour follows a relative's story. Tell us their ages and interests and we'll adapt the day. Guests 16 and under save 10%."
+        },
+        {
+          "q": "Can you help me trace a family member who served?",
+          "a": "Yes, and it is one of the most meaningful parts of what we do. Send us a name and anything else you know, such as a regiment, hometown, service number or date of birth. Even one detail is often enough to start. We'll look into where they served and, wherever we can, add a stop where they fought, are buried or are commemorated. See [Trace Your Family's Footsteps](/family-research.html)."
+        }
+      ]
+    },
+    {
+      "section": "On tour",
+      "heading": "Your guide, walking & what to bring",
+      "items": [
+        {
+          "q": "Who will be my guide?",
+          "a": "Every tour has an expert, English-speaking battlefield guide. Some are led by our founder, Joe MacDonald, and others by guides we work with. Juno Beach from Bayeux is operated by a partner and led by their guide, and longer trips may have a different guide for part of the route. If you'd like to know who will be guiding your date, just ask."
         },
         {
           "q": "What language are the tours conducted in?",
           "a": "All Heroes and Heritage Tours are conducted in English. Private tours in French may be booked upon request."
         },
         {
-          "q": "Can I request a private or customised tour?",
-          "a": "Yes. Itineraries may also be varied based on the wishes and consensus of the guests travelling on any particular day. Contact us to arrange a private or fully customised tour."
+          "q": "How fit do I need to be?",
+          "a": "Our tours involve gentle-to-moderate walking on grass, gravel paths and occasionally uneven battlefield ground, including preserved trenches and cemeteries. Most guests of all ages and mobility levels manage comfortably at a relaxed pace. If you use a cane, need regular rests or have any other mobility concern, tell us before you book and we'll help you plan the day."
+        },
+        {
+          "q": "I have trouble hearing. Can you help?",
+          "a": "Yes. We have tour headsets, so let us know when you book and we'll have one ready for you."
+        },
+        {
+          "q": "What should I bring or wear?",
+          "a": "Comfortable, weatherproof walking shoes are essential, since much of the ground is grass or gravel and can be uneven or wet. Expect a mix of driving, walking and indoor stops. Dress in layers and bring a waterproof jacket, as the weather in northern France can change quickly. In warmer months, add a hat, sunscreen and a water bottle."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "Not on our regular day tours. On the Vimy Ridge and Somme tour we stop for lunch in the village of Auchonvillers. Our Flanders tour leaves Arras at noon, so please eat beforehand; there is time for dinner in Ypres before the Last Post. Lunch is included on the Vimy 110 tour, and our five-day tours include four breakfasts, one lunch and one dinner."
+        },
+        {
+          "q": "Can I bring my luggage on the tour?",
+          "a": "Yes. Many guests travel on by train afterwards, and there is room for your bags on board. Tell us when you book how many you'll have. If you have a flight the same evening, check the timing with us first."
+        },
+        {
+          "q": "Can we go into the tunnels at Vimy Ridge?",
+          "a": "When it is possible. The tunnels can only be entered with a Veterans Affairs Canada guide, places are first come, first served, and they close for part of the winter. More on the [Vimy Ridge and Somme tour page](/tours/vimy-to-victory.html)."
         }
       ]
     },
     {
-      "section": "Logistics",
-      "heading": "Departure, pricing & what's included",
+      "section": "Getting here",
+      "heading": "Trains, pick-up & hotels",
       "items": [
         {
           "q": "Where do tours depart from?",
-          "a": "All Western Front tours are based in Arras, the historic heart of Canada's Great War, and just 45 minutes from Paris by train. We provide pick-up and drop-off at Arras Train Station or your Arras accommodation. We're happy to recommend hotels and guest houses our clients have stayed at. For Normandy tours, please refer to the information on the specific tour you are interested in."
+          "a": "Our Western Front tours depart from Arras, in the heart of Canada's Great War battlefields and about 50 minutes from Paris by direct train. We pick you up and drop you off at Arras train station or your Arras accommodation. Juno Beach tours depart from Bayeux, and the Dieppe Raid departs from Dieppe."
         },
         {
+          "q": "Can I join a tour from Paris?",
+          "a": "Yes. Our [Vimy Ridge and Somme tour from Paris](/tours-from-paris.html) costs $100 CAD more than starting in Arras and includes your return train. You leave Gare du Nord at about 7:30 AM and are back by about 8:00 PM. Our five-day tours can also be booked with the trains from and back to Paris included."
+        },
+        {
+          "q": "Can I visit Juno Beach from Paris in a day?",
+          "a": "It can be done, but it is a long day. Our Juno Beach tour starts in Bayeux at about 8:30 AM and finishes around 6:00 PM, and direct trains from Paris Saint-Lazare take a little over two hours. That means leaving Paris at about 6:00 AM and getting back at about 9:00 PM, depending on the timetable. We can meet you at Bayeux station. Staying a night in Bayeux gives you an easier start."
+        },
+        {
+          "q": "Do you book the train tickets?",
+          "a": "If you book a tour with trains from Paris included, yes: we'll email your tickets or train details before the tour. For other trips, we can book your trains for you, or you can buy them yourself from [SNCF Connect](https://www.sncf-connect.com/en-en/). High-speed trains need a reservation and can fill up, so book early. Tickets may not go on sale until a few months before you travel."
+        },
+        {
+          "q": "Which hotels do you recommend in Arras?",
+          "a": "Our guests often stay at the Mercure Arras Centre Gare or the Holiday Inn Express, both beside the station and about a ten-minute walk from the main squares. Hôtel Les Trois Luppars is simpler, with a lovely location right on the Grand-Place. We aren't affiliated with any of them, and we'll pick you up wherever you stay in Arras."
+        },
+        {
+          "q": "Can you arrange extra nights or help plan the rest of our trip?",
+          "a": "Yes. We can add nights before or after your tour, book hotels and trains, and put together a custom trip. You don't need a travel agent to book with us, though you're welcome to use one. [Tell us what you have in mind](/contact.html)."
+        }
+      ]
+    },
+    {
+      "section": "Booking",
+      "heading": "Prices, payment, cancellations & changes",
+      "items": [
+        {
           "q": "What's included in the price?",
-          "a": "Every tour includes an expert, English-speaking battlefield guide; a comfortable, air-conditioned 8/9 seat minibus; pick-up and drop-off, and all entry fees."
+          "a": "Every tour includes an expert battlefield guide, comfortable air-conditioned transport, pick-up and drop-off in your departure town, and all scheduled entry fees. Hotels are included on our five-day tours, with no single supplement if you're travelling alone. Each tour page lists exactly what is covered."
         },
         {
           "q": "What currency are prices in?",
           "a": "All Heroes and Heritage Tours prices are quoted in CAD (Canadian Dollars)."
         },
         {
-          "q": "Do I need travel insurance or a passport?",
-          "a": "Yes. All guests must have valid, comprehensive travel insurance at the time of the tour and should carry emergency contact information at all times. Anyone legally required to carry a passport must carry it during any tour."
-        }
-      ]
-    },
-    {
-      "section": "Booking",
-      "heading": "Deposits, cancellations & changes",
-      "items": [
+          "q": "Do you offer discounts?",
+          "a": "Yes. Canadian Armed Forces veterans and youth 16 and under save 10% on their own place. Enter the number of veterans and youth on the booking form and the discount is applied for you."
+        },
         {
           "q": "How do deposits work?",
-          "a": "A 30% deposit secures your booking. The remaining balance must be received at least 21 days before your tour begins."
+          "a": "A 30% deposit secures your booking, and the balance is due at least 21 days before your tour begins. If you book less than 21 days ahead, the full amount is due when you book."
+        },
+        {
+          "q": "How can I pay?",
+          "a": "You can pay securely by credit card when you book online. If you'd rather pay by Interac e-Transfer, [contact us](/contact.html) before you book and we'll arrange it."
         },
         {
           "q": "What is your cancellation and refund policy?",
-          "a": "A full refund is available for cancellations up to 21 days before your tour date. A 50% refund is available for cancellations 14–21 days before. No refund is available for cancellations under 14 days before the tour date."
+          "a": "Cancel 21 days or more before your tour and you get a full refund, including your deposit. Cancel 14 to 20 days before and you get 50% back. There is no refund for cancellations less than 14 days before. Custom trips can have different terms, which we'll confirm in your quote. See our [Terms & Conditions](/terms.html)."
         },
         {
           "q": "Can I change my tour date after booking?",
           "a": "Yes. If you're unable to attend on your booked date, you may move to an alternate available date, provided at least two full days' notice is given."
         },
         {
+          "q": "Can I add more people to my booking later?",
+          "a": "Usually, yes. [Contact us](/contact.html) with your booking name, your tour date and the number of extra guests, and we'll confirm whether there is room."
+        },
+        {
           "q": "What happens if the tour can't run?",
           "a": "If we are unable to deliver a booked tour, our liability is limited to a full refund of the tour fee. No refund applies where a tour is prevented by Force Majeure. See our full [Terms & Conditions](/terms.html) for details."
         },
         {
-          "q": "Can you help me trace a family member who served?",
-          "a": "Yes, this is one of our most requested and meaningful services. Visit [Trace Your Family's Footsteps](/family-research.html) to learn how it works, then mention it when you book."
+          "q": "Do I need travel insurance or a passport?",
+          "a": "Yes. All guests must have valid, comprehensive travel insurance at the time of the tour and should carry emergency contact information at all times. Anyone legally required to carry a passport must carry it during any tour. We recommend a policy that includes trip cancellation and interruption cover, in case illness or a change of plans gets in the way."
+        },
+        {
+          "q": "Do you work with travel agents?",
+          "a": "Yes, and we pay commission on bookings. [Get in touch](/contact.html) for details, or to plan a private tour for your clients."
+        }
+      ]
+    },
+    {
+      "section": "April 9, 2027",
+      "heading": "The Vimy 110 anniversary",
+      "items": [
+        {
+          "q": "Do I need to register for the Vimy 110 ceremony?",
+          "a": "Yes. Only people who have registered in advance can attend. If you book our [Vimy 110 tour](/tours/vimy-110-day-tour.html), we'll send you the official form to complete once we receive your deposit, and we'll look after the arrangements from there. If you have already registered yourself, tell us when you book."
+        },
+        {
+          "q": "What do I need to bring to the ceremony?",
+          "a": "Your e-ticket and government-issued photo ID, such as your passport. You can't enter without both. The ceremony is outdoors, and April weather in northern France is unpredictable, so dress for anything."
+        },
+        {
+          "q": "Is there seating at the ceremony?",
+          "a": "Most people will be standing. There is limited seating for people with mobility limitations, so tell us when you book if you need a seat and we'll ask Veterans Affairs Canada. We can't guarantee one."
+        },
+        {
+          "q": "What time will we be back in Arras?",
+          "a": "We expect to return between 6:00 and 7:00 PM, depending on the official shuttle buses. If you're booking dinner, we suggest 7:30 PM or later."
+        },
+        {
+          "q": "Should I plan a second day to see Vimy Ridge?",
+          "a": "Yes, if you can. On April 9 the visitor centre, tunnels and trenches are closed, and from April 5 to 8 the area right around the monument is reserved for preparations, though you can still see it from designated areas. If you can visit Vimy before April 5, you'll have more time and space to explore. Check the [Veterans Affairs Canada bulletin board](https://www.veterans.gc.ca/en/remembrance/memorials/visit-canadian-memorials-europe/bulletin-board) for updates."
         }
       ]
     }
